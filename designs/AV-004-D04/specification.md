@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 0.1 · In review · 2026-12-08 · Parent AV-004
+Version 0.1 · Approved visual and functional design · 2026-12-08 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -29,3 +29,6 @@ The sample catalog is fictional. Filters, search, sort, empty state and reset wo
 4. Continue restores a valid saved workspace, Project Start explicitly opens the start, fallback is safe, New Project uses the existing common flow. Preserve project approvals, locks, timeline and source assets.
 5. Business capabilities use existing shared UI/MCP services; expose/verify new or modified operations as needed, not UI-only controls. Verify focused cases rather than repeat broad audits.
 6. Review against actual desktop before approval. No production implementation, new engines or branding-wide changes in this prototype.
+
+## Approval record
+2026-12-08: explicit user approval of the Projects prototype, both design and intended functionality, following desktop review. Approved prototype source commit: `ba0746daf04594f3464b639f95790f717e959e60`. This is creative and functional-design acceptance, not evidence of production implementation or exhaustive runtime tests. Project destinations and persistence remain illustrative. No preview PNG has been published. Preserve the approved Home header and shared visual foundations.
