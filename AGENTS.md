@@ -11,4 +11,5 @@ This repository is the public design-reference workspace for Audiovisual Studio,
 - Keep prototypes self-contained where reasonable. Document intended behavior, constraints, acceptance, and the difference between illustrative and working controls. Codex should reuse real production components and verify the actual implementation, not transplant prototype code blindly.
 - Public repository: no credentials, private chat links, personal information or internal operational documents. Public viewing does not authorize public writing.
 - Validate changed links, catalog consistency and the affected rendering; stop when acceptance is met. Do not use Codex for routine design publishing when direct repository tools suffice.
+- Before new Audiovisual Studio screen prototypes, read docs/visual-style.md and reuse assets/studio-visual.css. Keep shared visual foundations consistent: readable type, light weights, blue-gray surfaces, semantic states, no duplicate labels. These foundations are distinct from gallery chrome; preserve approved design versions and review visual changes.
 - See docs/naming-conventions.md and docs/publishing-workflow.md.

@@ -1,0 +1,36 @@
+/* A+ Studio visual foundations · derived from AV-DS-001 and Home v1.5.
+   Reuse in prototypes; not a production stylesheet or final system approval. */
+:root {
+  color-scheme: dark;
+  --base: #151A24;
+  --panel: #1F2431;
+  --section: #303A4B;
+  --accent: #EBCF59;
+  --text: #F1F3F7;
+  --muted: #AAB6C8;
+  --border: #485365;
+  --success: #85CEAA;
+  --success-bg: #233B35;
+  --warning: #F0B35A;
+  --warning-bg: #3A3123;
+  --error: #E58A84;
+  --error-bg: #3B2528;
+  --font-ui: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-min: 14px;
+  --font-body: 16px;
+  --font-card: 17px;
+  --font-heading: 20px;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-heading: 600;
+  --radius-card: 12px;
+  --radius-control: 8px;
+}
+body {font-family:var(--font-ui);font-size:var(--font-body);font-weight:var(--weight-regular);line-height:1.45;color:var(--text);background:var(--panel)}
+button,a,input,select,textarea {font-family:inherit}
+button {font-weight:var(--weight-medium);font-size:var(--font-min)}
+small {font-size:var(--font-min);font-weight:var(--weight-regular)}
+.status-success,.project-state.complete {color:var(--success)}
+.status-pending,.project-state.in-progress {color:var(--warning)}
+.status-error,.project-state.blocked {color:var(--error)}
+.status-neutral,.project-state.laboratory {color:var(--muted)}

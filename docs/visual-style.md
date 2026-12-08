@@ -1,0 +1,24 @@
+# A+ Studio · Visual foundations
+Working shared reference — 2026-12-08, derived from AV-DS-001 v0.1 and AV-004-D01 v1.5. Direction agreed; exact rendered result pending visual review. Use the reusable CSS in [assets/studio-visual.css](../assets/studio-visual.css) for future Studio prototypes, without altering the Design Lab gallery or existing production workflows.
+
+## Surface hierarchy
+#151A24 compact header; #1F2431 broad workspace; #303A4B cards and selected navigation; #EBCF59 primary action, focus and selected accents. Avoid a nearly black dominant workspace. Neutral text #F1F3F7, secondary text #AAB6C8, border #485365. Use color in proportion, not decoration.
+
+## Typography and components
+Prefer Inter when available, with native system sans-serif fallbacks. No external font downloads are required by the prototype; the exact installed face is not guaranteed. Default 16 CSS px; card titles 17 px, primary navigation 16 px, headings 20 px, all operational text/metadata/counts/buttons at least 14 CSS px. Do not shrink typography to fit above the fold; let the layout reflow and scroll naturally. Weights 400 for text, 500 for controls/card titles, 600 for headings; avoid blanket bold. Soft card radius 12 px and control radius 8 px, lighter outline icons (~1.5 stroke). Keep comfortable click targets and visible keyboard focus. Apply these as a baseline for review, not a rigid limit on larger text where needed.
+
+## Semantic colors
+| Meaning | Foreground | Subtle background |
+| --- | --- | --- |
+| Completed / Verified / Approved | #85CEAA | #233B35 |
+| In Progress / Pending / Needs review | #F0B35A | #3A3123 |
+| Error / Failed / Blocked | #E58A84 | #3B2528 |
+| Neutral / Laboratory | #AAB6C8 | existing neutral surface |
+
+Yellow is the primary action accent, not an ordinary warning indicator. Orange indicates normal unfinished work; red is reserved for actual problems, not mere incompletion. Use visible text labels with color, never color alone. Laboratory is a project type/environment marker, not a failure or completion state.
+
+## Information density
+Show information once: a project name, production format, actual status and local Open Project action. Include descriptions only if they provide genuinely distinct useful information. Avoid repeating a state in a subtitle. Remove redundant content before reducing text sizes. Keep approved Home, project editing layouts, navigation and behavior intact.
+
+## Reuse and review
+Read these foundations before designing a new Studio screen. Use the shared tokens and compare with the current approved Home reference. Keep visual refinements separate from functional changes and preserve earlier approved versions. AV-DS-001 remains in review until explicitly finalized. Exact font and visual fidelity must be reviewed on the intended desktop before production implementation.
