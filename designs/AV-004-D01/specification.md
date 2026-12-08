@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 1.5 · Typography and semantic color refinement in review; functional layout approved, 2026-12-08 · Parent AV-004
+Version 1.5 · Approved Home visual and functional design, 2026-12-08 · Parent AV-004
 
 ## Purpose
 Desktop-first operational entry point before any project is opened. Home is the Production Center concept, not a marketing hero. Keep the approved visual hierarchy, meaningful icons, generous readable cards and three working sections. Remove the redundant “Production Center” heading and “Create, edit and manage your audiovisual productions” tagline. No promotional copy. Above the fold is a preference, never a constraint that forces reduced text, controls or spacing. A little vertical scroll is acceptable.
@@ -36,9 +36,12 @@ The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, i
 6. This is a design reference, not production implementation. Use the exact approved commit for handoff and preserve previous versions. Actual render and desktop acceptance should be checked in the target browser before implementation.
 
 ## Revision history
-- v1.5 (2026-12-08): lighter typography, 14 px minimum operational text, larger format/status/tool counts, distinct semantic colors and no redundant project subtitles. Use Laboratory rather than LAB. Shared reusable visual foundations recorded in repository; visual review pending. v1.4 surface hierarchy accepted by user; v1.4 preserved at commit `c46697c53ff79fffd34b205b39a43258993cd34b`.
-- v1.4 (2026-12-08): visual-only refinement following feedback that the Home looked too dark. Same core palette, more blue-gray visible area, clearer card separation, primary yellow Open Project actions. Functional layout remains approved from v1.3; visual fidelity awaiting desktop review. v1.3 preserved at commit `8d838aaa1031fff1ae090fbd9a446ff369da0e9b`.
+- v1.5 (2026-12-08): lighter typography, 14 px minimum operational text, larger format/status/tool counts, distinct semantic colors and no redundant project subtitles. Use Laboratory rather than LAB. Shared reusable visual foundations recorded in repository; user approved the rendered Home in the desktop browser on 2026-12-08. v1.4 surface hierarchy accepted by user; v1.4 preserved at commit `c46697c53ff79fffd34b205b39a43258993cd34b`.
+- v1.4 (2026-12-08): visual-only refinement following feedback that the Home looked too dark. Same core palette, more blue-gray visible area, clearer card separation, primary yellow Open Project actions. Functional layout remains approved from v1.3; surface hierarchy accepted on desktop and retained in v1.5. v1.3 preserved at commit `8d838aaa1031fff1ae090fbd9a446ff369da0e9b`.
 - v1.3 (2026-12-08): approved grouped header, production navigation beside identity, Libraries subtly separated, Data and Studio Guide at far right. Retain the approved three-column Recent Projects from v1.2 and inline Tools from v1.1. v1.2 preserved at commit `a0466aabb216de8d96fce55f9e5784ba7d40362f`.
 - v1.2 (2026-12-08): desktop feedback confirmed v1.1 inline disclosure; change Recent Projects from full-width rows to three equal desktop columns with locally positioned Open Project actions. Responsive reflow and fixed card width under filtering; no other interaction changes. v1.1 preserved at commit `fd166e0bffbce0998ba086e53c03aae53595566d`.
 - v1.1 (2026-12-08): approved interaction correction after desktop review. Inline family disclosure below Tools, exclusive selection, close on format changes, no automatic scrolling, distinct full-directory navigation. No change to Home layout, iconography, taxonomy or palette.
 - v1.0 (2026-12-08): original approved Home reference, preserved at commit `2f990922d4a8aea47223fd2c913ec37d1e97e285`.
+
+## Approval record
+2026-12-08: explicit user acceptance of the rendered Home v1.5 on the iMac, supported by a browser screenshot. Approved prototype and shared stylesheet source commit: `4507ebca83cc697d2323c566d638aa233c51f491`. This is creative approval, not production implementation or exhaustive runtime testing. The exact installed font was not inspected; the font stack has an Inter preference and native fallback. AV-DS-001 remains in review. No PNG preview has been published.
