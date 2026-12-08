@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D04",
+  "parent": "AV-004",
+  "title": "Projects — Project Catalog",
+  "category": "Architecture",
+  "subcategory": "Navigation",
+  "version": "0.1",
+  "status": "in-review",
+  "path": "designs/AV-004-D04/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-08",
+  "description": "Desktop project catalog · combined filters, three-column cards and resume last workspace."
+}

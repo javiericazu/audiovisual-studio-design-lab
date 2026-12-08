@@ -1,0 +1,31 @@
+# AV-004-D04 · Projects — Project Catalog
+Version 0.1 · In review · 2026-12-08 · Parent AV-004
+
+## Purpose
+Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
+
+## Common global header — invariant
+Reuse the exact approved Home v1.5 header, source commit 4507ebca83cc697d2323c566d638aa233c51f491, including identity, grouped Home/Projects/Tools, divider before Libraries, right-aligned Data and outlined Studio Guide with book icon and secondary surface. Only the active destination changes. Same geometry, typography, spacing, responsive behavior and colors. Do not redesign individual menus per screen. This prototype copies the approved header markup and stylesheet rules to preserve the appearance; production should use one shared component. Future prototypes must inherit the same header; do not modify approved Home to match a later mockup.
+
+## Workspace
+- Desktop-first, left sidebar of 235 CSS px, results on right. Three equal project-card columns at wide desktop viewports (above 1390 CSS px), two at intermediate widths, one when necessary; no font shrinking. Keep column widths fixed under filtering; natural scroll is acceptable.
+- Top heading Projects and + New Project. Search by name, brand and format. Results count and Recently Updated / Name A–Z sort.
+- Production Formats: All Projects and the six approved formats. Counts show the entire illustrative catalog per format; filters combine with AND semantics. Brand, Status, Environment (All / Production / Laboratory), Clear Filters. Laboratory is an environment, not a status. Empty state with reset. No fake production data.
+- Cards: project name, production format, optional brand, actual status, explicit Laboratory label where applicable. Show last workspace only when a valid saved destination exists. No duplicate descriptions or status.
+- Continue (primary) opens saved last valid workspace; Project Start (secondary) provides direct access to start. When no valid last workspace exists, Open Project takes the user to the existing start/default. Completed projects remain accessible. Persist existing context where available; do not create a second state store unnecessarily. Exact persistence contract to be agreed with contextual-return design; invalid/deleted context falls back safely, without altering editorial state.
+- + New Project opens existing format selection/creation flow shared with Home. Do not add a separate creation service. Filtered catalog does not implicitly create projects.
+- No deletion, archive, statistics, task management or new project lifecycle operations requested in this design.
+
+## Visual foundations
+Use ../../assets/studio-visual.css and ../../docs/visual-style.md. Home v1.5 is the approved baseline; 14 CSS px minimum operational text, 400/500/600 weights, 17 px card titles, 20 px section heading, approved blue-gray surfaces and yellow primary actions. Completed mint, incomplete orange, real errors red, lab neutral. Font stack prefers Inter with native fallback.
+
+## Prototype interaction
+The sample catalog is fictional. Filters, search, sort, empty state and reset work locally. Home opens the existing Home prototype; Libraries disclosure matches Home; Tools, Data, Studio Guide and project destinations are illustrative dialogs pending their own designs. New Project allows a format choice then shows an illustrative dialog. Continue/Project Start/Open Project demonstrate intent, not actual persistence or production actions. Home's existing approved prototype is unchanged; its Projects action remains an illustrative destination until cross-screen prototype integration is agreed.
+
+## Acceptance for later implementation
+1. Header is one reusable component with only active state changing; preserve exact Home appearance and separate Studio Guide treatment.
+2. On the iMac, three columns when comfortably wide, visible left filters, readable cards and no unnecessary horizontal scrolling. At smaller widths reflow, not compression.
+3. Combined filters, search, count, sorting, clearing and empty state operate on real project data. No fabricated statuses, brands or counts. Preserve status/environment distinction and existing IDs.
+4. Continue restores a valid saved workspace, Project Start explicitly opens the start, fallback is safe, New Project uses the existing common flow. Preserve project approvals, locks, timeline and source assets.
+5. Business capabilities use existing shared UI/MCP services; expose/verify new or modified operations as needed, not UI-only controls. Verify focused cases rather than repeat broad audits.
+6. Review against actual desktop before approval. No production implementation, new engines or branding-wide changes in this prototype.

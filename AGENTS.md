@@ -12,4 +12,5 @@ This repository is the public design-reference workspace for Audiovisual Studio,
 - Public repository: no credentials, private chat links, personal information or internal operational documents. Public viewing does not authorize public writing.
 - Validate changed links, catalog consistency and the affected rendering; stop when acceptance is met. Do not use Codex for routine design publishing when direct repository tools suffice.
 - Before new Audiovisual Studio screen prototypes, read docs/visual-style.md and reuse assets/studio-visual.css. Keep shared visual foundations consistent: readable type, light weights, blue-gray surfaces, semantic states, no duplicate labels. These foundations are distinct from gallery chrome; preserve approved design versions and review visual changes.
+- Treat the approved AV-004-D01 v1.5 global header as invariant across Studio screens: exact grouping, spacing, identity and outlined Studio Guide with book icon; only active navigation changes. Reuse one shared component in production. Do not independently redesign headers.
 - See docs/naming-conventions.md and docs/publishing-workflow.md.
