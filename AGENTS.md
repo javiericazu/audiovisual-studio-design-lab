@@ -1,0 +1,14 @@
+# Design Lab — agent instructions
+
+This repository is the public design-reference workspace for Audiovisual Studio, not production code.
+
+- Use existing evidence and components. Keep work proportionate: one coherent change, focused validation, no redundant checks, speculative refactors or unnecessary external calls.
+- Preserve permanent IDs and existing URLs. Read catalog.json before allocating an ID; the development inventory in private documentation owns AV-NNN parent IDs. Do not invent parent IDs.
+- Use AV-DS-NNN for global design-system references and AV-NNN-DNN for designs attached to a development subject. Keep category independent of path.
+- Publish under designs/<ID>/ with index.html (shared detail shell), prototype.html (HTML/CSS/optional JS), specification.md and metadata.json. Include preview.png when an actual render is available; otherwise use null in catalog and say pending.
+- Register one entry per design in catalog.json; metadata must match its catalog entry. Use shared assets/lab.css, assets/catalog.js and assets/detail.js. No hardcoded gallery entries.
+- Preserve approved versions with exact commit references; never silently replace an approved reference. Draft, in-review, approved, implemented, superseded are distinct states. Only record approval after explicit human approval; implementation requires evidence.
+- Keep prototypes self-contained where reasonable. Document intended behavior, constraints, acceptance, and the difference between illustrative and working controls. Codex should reuse real production components and verify the actual implementation, not transplant prototype code blindly.
+- Public repository: no credentials, private chat links, personal information or internal operational documents. Public viewing does not authorize public writing.
+- Validate changed links, catalog consistency and the affected rendering; stop when acceptance is met. Do not use Codex for routine design publishing when direct repository tools suffice.
+- See docs/naming-conventions.md and docs/publishing-workflow.md.

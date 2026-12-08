@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "designs": [
+    {
+      "id": "AV-DS-001",
+      "parent": null,
+      "title": "Visual Identity",
+      "category": "Design System",
+      "subcategory": "Branding",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-DS-001/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-08",
+      "description": "Global visual language · color palette, cards, actions and review states."
+    }
+  ]
+}
