@@ -1,0 +1,36 @@
+# AV-004-D01 · Production Center — Home
+Version 1.0 · Approved creative reference, 2026-12-08 · Parent AV-004
+
+## Purpose
+Desktop-first operational entry point before any project is opened. Home is the Production Center concept, not a marketing hero. Keep the approved visual hierarchy, meaningful icons, generous readable cards and three working sections. Remove the redundant “Production Center” heading and “Create, edit and manage your audiovisual productions” tagline. No promotional copy. Above the fold is a preference, never a constraint that forces reduced text, controls or spacing. A little vertical scroll is acceptable.
+
+## Layout
+- One compact horizontal global header: A+ / AUDIOVISUAL STUDIO, Home, Projects, Tools, Libraries, Data, Studio Guide.
+- Production Formats immediately below the header; six equal icon cards, one row at sufficiently wide desktop widths and a three-column fallback where needed. Responsive reflow rather than shrinking legibility. Retain the visual character of the approved chat design.
+- Recent Projects: three recent entries by default, full-width readable rows, format filter and View All Projects. Selecting a format card toggles the recent-list filter; + New Project is a separate action and must never accidentally filter or create a project from a filter click. Clear selection returns All Formats. Display a meaningful empty state.
+- Tools: five family cards, ordered as below, View All Tools. Family access opens the selected family in the tool directory. Libraries, Data and Studio Guide stay in the top navigation; no duplicate home sections. No separate Quick Tools or Quick Access category.
+- Palette: base #151A24, panel #1F2431, section #303A4B, accent #EBCF59; neutral secondary text; semantic colors separate. This reference does not approve or replace the global branding specification AV-DS-001.
+
+## Approved catalog
+Production Formats: Multicam Interview; Video Summary; Editorial Video; Audio to Video; Music Video; Featured Presentation. Formats determine workflow and applicable tools, not separate processing engines.
+
+Tools (16, five families):
+- Content Tools: Content Research; Script & Narrative; Cut Editor; Hook Studio.
+- Layout Tools: Multicam Editor; Aspect Ratio Adapter; Layout Composer; Auto Reframe.
+- Visual Tools: Generate B-roll; Graphics; Reframe + Content.
+- Audio Tools: Sound Design.
+- Media & Delivery Tools: Subtitles; Voice Isolator; Media Converter; Video Patcher.
+
+Libraries (six): Templates & Presets; Brand Library; B-roll Library; Graphics Library; Sound Library; Skills Library.
+Existing UI/technical IDs, services and data are preserved. Graphics is the approved visible name; Static and Motion are modes of that tool, not separate tools. Final Assembly remains in Delivery. Libraries are not a Tools family. Do not equate catalog membership with a deployed capability.
+
+## Prototype behavior and boundaries
+The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, Tools and Libraries disclosure, family selection and an illustrative destination dialog for project creation/opening and other unimplemented destinations. It does not create projects, write data, connect to Resolve or execute processing. Recent project rows are fictional examples substituted to keep the public repository free of private production details. Directory interiors are exploratory previews; AV-004-D01 approves the Home structure, not the detailed Projects, Tools or Libraries screens. No production status is inferred from mock data or catalog counts. The small Local workspace footer is illustrative, not connection telemetry. Open full preview for JS interaction; the standard detail-page iframe is a restricted static preview.
+
+## Future implementation acceptance
+1. Global navigation is horizontal and stable. Home shows only the three sections and no redundant hero. At actual iMac viewport and browser zoom, retain comfortable size and show all six format cards in one row when space permits; scroll naturally rather than compressing content.
+2. All six production formats and all five tool families match the catalog; use the existing registry and stable IDs, and show truthful availability. Preserve existing New Project and Projects access, existing filters, recent ordering and saved projects; no dummy projects or duplicated services.
+3. Filter selection, clearing, recent list limit, empty state and separate creation action behave independently; Projects opens the complete project list with relevant filter where applicable. Family entry reaches the same tool directory as top-level Tools, without duplicate engines. Libraries top-level exposes existing libraries without destructive migration.
+4. Preserve Project Start → Storyboard → Visual Edit → Sound Design → Delivery and their editing layouts, original assets, data, approvals and editorial locks. No wholesale refactor, branding sweep or implementation of planned tools in this scope. Contextual return is a subsequent reference in the same architecture work.
+5. For changed business capabilities preserve UI/MCP shared services, validation, permissions, state and history; UI-only visual controls do not require new MCP endpoints. Use focused verification, not a global audit.
+6. This is a design reference, not production implementation. Use the exact approved commit for handoff and preserve previous versions. Actual render and desktop acceptance should be checked in the target browser before implementation.

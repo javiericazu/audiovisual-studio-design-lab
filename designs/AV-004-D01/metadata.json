@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D01",
+  "parent": "AV-004",
+  "title": "Production Center — Home",
+  "category": "Architecture",
+  "subcategory": "Navigation",
+  "version": "1.0",
+  "status": "approved",
+  "path": "designs/AV-004-D01/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-08",
+  "description": "Desktop-first Home · six production formats, recent projects and five tool families."
+}
