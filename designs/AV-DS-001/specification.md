@@ -1,5 +1,5 @@
 # AV-DS-001 · Visual Identity
-Version 1.0 · In review · 2026-12-13
+Version 1.0 · Approved · 2026-12-13
 
 ## Scope and authority
 Consolidated visual reference, not production implementation. Derived from the approved Home v1.6 (`9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`), its invariant v1.5 global header (`4507ebca83cc697d2323c566d638aa233c51f491`), approved Projects v0.1 (`ba0746daf04594f3464b639f95790f717e959e60`), [visual foundations](../../docs/visual-style.md) and [shared CSS](../../assets/studio-visual.css). No new brand direction or production architecture. v0.1 remains in Git history at `31cf2507ae48cf02f7597ff1deba2317016e0f8c`.
@@ -37,8 +37,11 @@ Reuse the exact Home header grouping, identity, spacing and outlined Studio Guid
 Desktop-first panoramic layout, use width before height. Above the fold is desirable, never mandatory. Reflow and scroll rather than compress typography. Remove redundancy and decorative elements; show distinct useful information only. Results appear close to triggering action except explicit navigation. Preserve existing effective editing layouts and workflows.
 
 ## Prototype and acceptance
-[Prototype](prototype.html) demonstrates the shared tokens, typography, semantic states, sample cards, controls and approved header. Samples are fictional; controls are illustrative (local sample filter/search feedback; Home and Projects links open approved prototypes). No business operations, data changes or external calls. The specimen's layout and sample content are presentation choices for this reference, not new production requirements. Review rendered appearance on the intended iMac and explicitly approve this version. In future implementation, verify legibility, keyboard focus, contrast and fidelity using existing components and shared services; preserve behavior, data and editorial protections. No production certification. Preview PNG pending.
+[Prototype](prototype.html) demonstrates the shared tokens, typography, semantic states, sample cards, controls and approved header. Samples are fictional; controls are illustrative (local sample filter/search feedback; Home and Projects links open approved prototypes). No business operations, data changes or external calls. The specimen's layout and sample content are presentation choices for this reference, not new production requirements. Rendered appearance reviewed on the intended iMac and explicitly approved on 2026-12-13. In future implementation, verify legibility, keyboard focus, contrast and fidelity using existing components and shared services; preserve behavior, data and editorial protections. No production certification. Preview PNG pending.
 
 ## History
-- v1.0, 2026-12-13: consolidate approved design foundations, real header and components; pending creative review.
+- v1.0, 2026-12-13: consolidate approved design foundations, real header and components; approved after desktop review.
 - v0.1, 2026-12-08: initial reconstructed branding prototype; preserved in Git history, not approved as final identity.
+
+## Approval record
+2026-12-13: explicit creative acceptance following desktop screenshots of the palette, typography, semantic states, components and usability principles. Reviewed prototype commit: `2b67123bff93edeebafdbb677d57f45f49cd4f2a`. Approval does not certify production implementation.

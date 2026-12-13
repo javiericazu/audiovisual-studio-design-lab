@@ -8,7 +8,7 @@
       "category": "Design System",
       "subcategory": "Branding",
       "version": "1.0",
-      "status": "in-review",
+      "status": "approved",
       "path": "designs/AV-DS-001/",
       "prototype": "prototype.html",
       "specification": "specification.md",
@@ -45,6 +45,21 @@
       "preview": null,
       "updated": "2026-12-08",
       "description": "Desktop project catalog · combined filters, three-column cards and resume last workspace."
+    },
+    {
+      "id": "AV-004-D05",
+      "parent": "AV-004",
+      "title": "Tools — Universal Tool Catalog",
+      "category": "Architecture",
+      "subcategory": "Navigation",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D05/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-13",
+      "description": "Desktop tool catalog · five families, 16 tools, combined filters and local capability details."
     }
   ]
 }
