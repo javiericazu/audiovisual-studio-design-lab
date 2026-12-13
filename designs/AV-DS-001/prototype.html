@@ -1,26 +1,119 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AV-DS-001 · Visual Identity</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AV-DS-001 · Visual Identity · v1.0</title>
 <style>
-:root{color-scheme:dark;--base:#151A24;--panel:#1F2431;--section:#303A4B;--accent:#EBCF59;--text:#F1F3F7;--muted:#AAB6C8;--border:#485365;--verified-bg:#233B35;--verified-text:#85CEAA;--pending-bg:#3B3526;--pending-text:#EBCF59;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-*{box-sizing:border-box}body{margin:0;background:#101319;color:var(--text);padding:24px 12px}.identity{max-width:760px;margin:auto;background:var(--base);border-radius:16px;padding:18px 16px;display:grid;gap:18px}header{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:650}header strong{color:var(--accent);font-size:23px}nav{display:flex;justify-content:space-between;gap:12px;padding:20px 0 0;border-top:1px solid var(--section);color:var(--muted);font-size:13px;flex-wrap:wrap}nav span:first-child{color:var(--accent)}.eyebrow{font-size:12px;color:var(--muted);font-weight:400;margin:0}h2{font-size:17px;font-weight:650;margin:0 0 14px}.palette{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.swatch{height:68px;border:1px solid var(--border);border-radius:8px;background:var(--swatch)}.color-name{font-size:13px;margin:6px 0 3px}.hex{font-size:12px;color:var(--muted)}.production-card{background:var(--panel);border-radius:12px;padding:12px;display:grid;gap:12px}.card-header{display:flex;gap:10px;align-items:center}.icon-tile{background:var(--section);color:var(--accent);width:48px;height:48px;border-radius:8px;display:grid;place-items:center;flex-shrink:0}.card-title{font-size:17px;font-weight:650;margin:0 0 5px}.subtitle{font-size:13px;color:var(--muted);margin:0}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.action{font:600 14px/1.3 inherit;font-family:inherit;font-size:14px;font-weight:600;text-align:center;padding:11px 8px;border-radius:7px;background:var(--section);color:var(--text)}.action.primary{background:var(--accent);color:var(--base)}.statuses{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.status{border-radius:5px;padding:8px;font-size:12px;display:flex;align-items:center;gap:5px}.status svg{width:14px;height:14px}.verified{background:var(--verified-bg);color:var(--verified-text)}.pending{background:var(--pending-bg);color:var(--pending-text)}footer{border-top:1px solid var(--section);padding-top:18px;color:#8996A9;font-size:12px}.lab-note{max-width:760px;margin:14px auto;color:var(--muted);font-size:12px}.lab-note a{color:var(--accent)}@media(max-width:480px){.palette{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style></head>
-<body>
-<main class="identity" aria-label="Audiovisual Studio visual identity prototype">
-<header><strong>A+</strong><span>AUDIOVISUAL STUDIO</span></header>
-<nav aria-label="Illustrative navigation"><span>Production Center</span><span>Projects</span><span>Tools</span><span>Libraries</span></nav>
-<p class="eyebrow">VISUAL IDENTITY · DESIGN SYSTEM</p>
-<section><h2>Color palette</h2><div class="palette">
-<div><div class="swatch" style="--swatch:var(--base)"></div><div class="color-name">Base</div><div class="hex">#151A24</div></div>
-<div><div class="swatch" style="--swatch:var(--panel)"></div><div class="color-name">Panel</div><div class="hex">#1F2431</div></div>
-<div><div class="swatch" style="--swatch:var(--section)"></div><div class="color-name">Section</div><div class="hex">#303A4B</div></div>
-<div><div class="swatch" style="--swatch:var(--accent)"></div><div class="color-name">Accent</div><div class="hex">#EBCF59</div></div>
-</div></section>
-<section><h2>Components &amp; typography</h2><div class="production-card"><div class="card-header"><div class="icon-tile"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg></div><div style="flex:1"><p class="card-title">Multicam Interview</p><p class="subtitle">Multi-camera production workflow</p></div><span aria-hidden="true" style="color:var(--muted);font-size:24px">›</span></div><div class="actions"><span class="action primary">Continue</span><span class="action">Preview</span></div></div></section>
-<section><p class="eyebrow">STATUS INDICATORS</p><div class="statuses"><span class="status verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Verified</span><span class="status pending"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Pending review</span></div></section>
-<footer>A+ STUDIO — VISUAL DESIGN LANGUAGE</footer>
-</main>
-<p class="lab-note">AV-DS-001 · v0.1 · Reconstructed prototype, pending fidelity review. Controls are illustrative. <a href="../../index.html">Design Lab</a></p>
-</body></html>
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--text);font:15px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,a{font:inherit}
+button{cursor:pointer;color:inherit}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+button:hover{border-color:var(--accent)}
+svg{width:24px;height:24px;flex-shrink:0}
+header{background:var(--base);border-bottom:1px solid var(--section)}
+.header-inner{max-width:1800px;margin:auto;padding:17px 30px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;background:none;border:0;text-align:left;padding:0}
+.logo{border:1px solid #566173;border-radius:7px;display:grid;place-items:center;width:49px;height:49px;color:var(--accent);font-size:25px;font-weight:800;letter-spacing:-1px}
+.brand-label{font-size:13px;font-weight:700;letter-spacing:.065em;line-height:1.28}
+.brand-label small{display:block;color:var(--muted);font-size:12px;letter-spacing:.12em;font-weight:500}
+nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+nav button{background:transparent;border:1px solid transparent;border-radius:6px;padding:8px 11px;color:#CFD5DF;font-size:14px;white-space:nowrap}
+nav button[aria-current="page"],nav button[aria-expanded="true"]{color:var(--accent);background:var(--panel)}
+nav button svg{width:13px;height:13px;vertical-align:middle;margin-left:4px}
+@media(max-width:900px){.header-inner{align-items:flex-start;flex-direction:column;gap:10px;padding:15px 20px}
+}
+@media(max-width:570px){nav{gap:2px}
+nav button{padding:6px}
+}
+.header-inner{justify-content:flex-start;gap:22px}
+.header-inner .brand{flex-shrink:0}
+.header-inner nav{display:flex;flex:1;min-width:0;gap:16px;flex-wrap:nowrap}
+.nav-group{display:flex;align-items:center;gap:9px;min-height:42px}
+.nav-production,.nav-resources,.nav-support{border-left:1px solid var(--border);padding-left:16px}
+.nav-support{margin-left:auto}
+.nav-production button,.nav-resources button{font-size:16px;padding:10px 13px;font-weight:550}
+.nav-support button{font-size:14px;padding:9px 12px;color:var(--muted)}
+.nav-support button:last-child{display:flex;align-items:center;gap:7px;background:var(--panel);border-color:var(--border)}
+.nav-support button:last-child:hover{border-color:var(--accent)}
+.nav-support .guide-icon{width:17px;height:17px;margin:0}
+@media(max-width:1100px){.header-inner{gap:14px}
+.header-inner nav{gap:10px}
+.nav-group{gap:3px}
+.nav-production,.nav-resources,.nav-support{padding-left:10px}
+.nav-production button,.nav-resources button{padding:9px 8px}
+.nav-support button{padding:8px}
+}
+@media(max-width:900px){.header-inner nav{width:100%;flex-wrap:wrap;gap:10px}
+.nav-production{border-left:0;padding-left:0}
+.nav-support{margin-left:auto}
+}
+@media(max-width:570px){.header-inner nav{gap:8px}
+.nav-group{min-height:36px}
+.nav-production button,.nav-resources button{font-size:14px;padding:7px}
+.nav-support{margin-left:0}
+.nav-support button{padding:7px}
+}
+body{background:var(--panel)}
+header{background:var(--base);border-bottom-color:var(--border)}
+.logo{background:var(--section);border-color:var(--border)}
+nav button[aria-current="page"],nav button[aria-expanded="true"]{background:var(--section)}
+body{font-family:var(--font-ui);font-size:var(--font-body);font-weight:400}
+.logo{font-weight:600}
+.brand-label{font-size:14px;font-weight:600;letter-spacing:.045em}
+.brand-label small{font-size:14px;font-weight:400;letter-spacing:.08em}
+nav button,.nav-production button,.nav-resources button{font-size:16px;font-weight:500}
+.nav-support button{font-size:14px;font-weight:500}
+@media(max-width:570px){.nav-production button,.nav-resources button{font-size:14px}
+}
+
+/* Reference-only examples; shared tokens are loaded below. */
+body{margin:0;background:var(--panel);color:var(--text);font:400 var(--font-body)/1.45 var(--font-ui)}
+main{max-width:1800px;margin:auto;padding:26px 30px 32px}
+.page-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+h1,h2{font-size:var(--font-heading);font-weight:600;line-height:1.3;margin:0}
+h3{font-size:var(--font-card);font-weight:500;line-height:1.35;margin:0}
+p{margin:0}.muted,small{color:var(--muted)}
+section+section{margin-top:24px;padding-top:22px;border-top:1px solid var(--border)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.palette{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+.token,.sample,.state-card,.rule{background:var(--section);border:1px solid var(--border);border-radius:var(--radius-card);padding:14px;min-width:0}
+.swatch{height:64px;background:var(--swatch);border:1px solid var(--border);border-radius:var(--radius-control);margin-bottom:10px}
+.token h3{margin-bottom:3px}.token code{font:400 14px/1.5 var(--font-ui);color:var(--muted)}
+.token p{font-size:14px;color:var(--muted);margin-top:6px}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.type-list{display:grid;gap:12px}.type-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--border);flex-wrap:wrap}.type-row:last-child{padding-bottom:0;border-bottom:0}
+.type-row small{white-space:nowrap}.type-heading{font-size:20px;font-weight:600}.type-card{font-size:17px;font-weight:500}.type-body{font-size:16px;font-weight:400}.type-meta{font-size:14px;font-weight:400}
+.states{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.state-card{display:grid;gap:6px}.state-label{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500}.state-label svg{width:20px;height:20px}.state-card p{font-size:14px;color:var(--muted)}.state-card.success .state-label{color:var(--success)}.state-card.warning .state-label{color:var(--warning)}.state-card.error .state-label{color:var(--error)}.state-card.neutral .state-label{color:var(--muted)}.state-card.success{background:var(--success-bg)}.state-card.warning{background:var(--warning-bg)}.state-card.error{background:var(--error-bg)}
+.examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.sample{display:flex;flex-direction:column;gap:14px}.sample-head{display:flex;align-items:center;gap:12px}.icon-tile{background:var(--panel);border-radius:var(--radius-control);display:grid;place-items:center;min-width:46px;height:46px;color:var(--accent)}.sample .actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:auto}.action{font:500 14px/1.4 var(--font-ui);border-radius:var(--radius-control);border:1px solid var(--border);padding:9px 13px;background:var(--panel);color:var(--text);cursor:pointer}.primary{background:var(--accent);color:var(--base);border-color:transparent}.primary:hover{filter:brightness(1.06)}.action:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.controls{display:grid;gap:10px}.controls label{font-size:14px;color:var(--muted)}.controls input{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:var(--radius-control);background:var(--base);color:var(--text);font-size:16px}.control-row{display:flex;flex-wrap:wrap;gap:8px}.selection{background:var(--section);color:var(--accent);border-color:var(--accent)}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.rule h3{margin-bottom:6px}.rule p{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--border);margin-top:24px;padding-top:14px;color:var(--muted);font-size:14px}a{color:var(--accent)}
+#demo-feedback{min-height:1.45em;font-size:14px;color:var(--muted);margin-top:10px}
+@media(max-width:1300px){.palette{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){main{padding:20px}.two-col{grid-template-columns:1fr}.examples,.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){main{padding:14px}.palette{grid-template-columns:repeat(2,minmax(0,1fr))}.states,.examples,.rules{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="../../assets/studio-visual.css"></head>
+<body><header><div class="header-inner"><button class="brand" type="button" data-nav="Home" aria-label="Audiovisual Studio Home"><span class="logo">A+</span><span class="brand-label">AUDIOVISUAL<small>STUDIO</small></span></button><nav aria-label="Global navigation"><div class="nav-group nav-production"><button type="button" data-nav="Home" aria-current="page">Home</button><button type="button" data-demo="Projects">Projects</button><button type="button" data-nav="Tools" aria-controls="tool-panel">Tools</button></div><div class="nav-group nav-resources"><button type="button" data-nav="Libraries" aria-expanded="false" aria-controls="library-panel">Libraries <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></div><div class="nav-group nav-support"><button type="button" data-demo="Data">Data</button><button type="button" data-demo="Studio Guide"><svg class="guide-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 3 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2zm0 0v15"/></svg>Studio Guide</button></div></nav></div></header>
+<main aria-label="Audiovisual Studio visual identity reference">
+<div class="page-title"><h1>Visual Identity</h1><small>AV-DS-001 · v1.0 · In review</small></div>
+<section aria-labelledby="color-title"><div class="section-head"><h2 id="color-title">Color &amp; surface hierarchy</h2><small>Use color in proportion, not decoration.</small></div>
+<div class="palette"><article class="token"><div class="swatch" style="--swatch:var(--base)"></div><h3>Base</h3><code>#151A24</code><p>Compact header, dark accents</p></article><article class="token"><div class="swatch" style="--swatch:var(--panel)"></div><h3>Panel</h3><code>#1F2431</code><p>Main workspace</p></article><article class="token"><div class="swatch" style="--swatch:var(--section)"></div><h3>Section</h3><code>#303A4B</code><p>Cards, selected surfaces</p></article><article class="token"><div class="swatch" style="--swatch:var(--accent)"></div><h3>Accent</h3><code>#EBCF59</code><p>Primary actions, selection</p></article><article class="token"><div class="swatch" style="--swatch:var(--text)"></div><h3>Text</h3><code>#F1F3F7</code><p>Primary text</p></article><article class="token"><div class="swatch" style="--swatch:var(--muted)"></div><h3>Muted</h3><code>#AAB6C8</code><p>Secondary text</p></article><article class="token"><div class="swatch" style="--swatch:var(--border)"></div><h3>Border</h3><code>#485365</code><p>Dividers and outlines</p></article></div></section>
+<section class="two-col" aria-label="Typography and semantic colors">
+<div><div class="section-head"><h2>Typography</h2><small>Inter / native sans-serif</small></div><div class="sample type-list"><div class="type-row"><span class="type-heading">Section heading</span><small>20 px · 600</small></div><div class="type-row"><span class="type-card">Card title</span><small>17 px · 500</small></div><div class="type-row"><span class="type-body">Body &amp; primary navigation</span><small>16 px · 400 / 500</small></div><div class="type-row"><span class="type-meta">Metadata, controls &amp; status</span><small>14 px minimum · 400 / 500</small></div></div></div>
+<div><div class="section-head"><h2>Semantic states</h2><small>Text and icon, not color alone</small></div><div class="states"><article class="state-card success"><div class="state-label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Completed · Verified · Approved</span></div><p>#85CEAA · Correct or validated</p></article><article class="state-card warning"><div class="state-label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>In Progress · Pending</span></div><p>#F0B35A · Normal unfinished work</p></article><article class="state-card error"><div class="state-label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 4h.01"/></svg><span>Error · Blocked</span></div><p>#E58A84 · Actual problem</p></article><article class="state-card neutral"><div class="state-label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v7l-6 10h16l-6-10V3M7 15h10"/></svg><span>Laboratory</span></div><p>#AAB6C8 · Neutral project environment</p></article></div></div>
+</section>
+<section aria-labelledby="component-title"><div class="section-head"><h2 id="component-title">Components &amp; actions</h2><small>Cards 12 px · Controls 8 px · Outline icons 1.5</small></div>
+<div class="examples"><article class="sample"><div class="sample-head"><span class="icon-tile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 17-5 1 4L4 12zM3 12h18v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM8 7l4 4M14 5l4 4"/></svg></span><div><h3>Editorial Project 001</h3><small>Editorial Video</small></div></div><div class="actions"><span class="status-success">Completed</span><button type="button" class="action primary" data-example="Open Project">Open Project</button></div></article>
+<article class="sample"><div class="sample-head"><span class="icon-tile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="m16 10 6-4v12l-6-4z"/></svg></span><div><h3>Multicam Interview</h3><small>Production format</small></div></div><div class="actions"><button type="button" class="action" data-example="New Project">+ New Project</button><button type="button" class="action" data-example="Preview">Preview</button></div></article>
+<article class="sample"><div class="controls"><label for="sample-search">Search &amp; filters</label><input id="sample-search" placeholder="Search projects…"><div class="control-row"><button type="button" class="action selection" id="sample-all" aria-pressed="true">All Formats</button><button type="button" class="action" id="sample-editorial" aria-pressed="false">Editorial Video</button></div></div></article></div>
+<p id="demo-feedback" aria-live="polite">Illustrative controls · No production operations.</p>
+<div class="control-row" aria-label="Icon examples" style="margin-top:12px;color:var(--accent)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="m16 10 6-4v12l-6-4z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 17-5 1 4L4 12zM3 12h18v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM8 7l4 4M14 5l4 4"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 16 6-6 4 4 3-3 5 5"/><circle cx="15" cy="8" r="1"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h2m2-5v10m4-15v20m4-16v12m4-10v8m2-4h2"/></svg></div></section>
+<section aria-labelledby="rules-title"><div class="section-head"><h2 id="rules-title">Usability principles</h2></div><div class="rules"><article class="rule"><h3>Desktop first</h3><p>Use available width before adding height.</p></article><article class="rule"><h3>Readability first</h3><p>Reflow and scroll naturally rather than shrinking text.</p></article><article class="rule"><h3>Clear hierarchy</h3><p>Show information once; remove decorative and redundant content.</p></article><article class="rule"><h3>Local interaction</h3><p>Show results near the action, except for explicit navigation.</p></article><article class="rule"><h3>Consistent workspace</h3><p>Preserve working editing layouts and global navigation.</p></article><article class="rule"><h3>Accessible controls</h3><p>Use readable labels, comfortable targets and visible keyboard focus.</p></article></div></section>
+<footer>Design reference · <a href="../AV-004-D01/prototype.html">Approved Home v1.6</a> · <a href="../AV-004-D04/prototype.html">Approved Projects</a> · <a href="../../index.html">Design Lab</a></footer>
+</main><script>
+"use strict";
+const feedback=document.getElementById("demo-feedback");
+document.querySelectorAll("[data-example]").forEach(b=>b.addEventListener("click",()=>feedback.textContent=b.dataset.example+" · Illustrative action only."));
+const all=document.getElementById("sample-all"), editorial=document.getElementById("sample-editorial");
+for(const b of [all,editorial])b.addEventListener("click",()=>{for(const x of [all,editorial]){x.classList.toggle("selection",x===b);x.setAttribute("aria-pressed",String(x===b))}feedback.textContent="Sample filter: "+b.textContent});
+document.getElementById("sample-search").addEventListener("input",e=>feedback.textContent=e.target.value?"Sample search: "+e.target.value:"Illustrative controls · No production operations.");
+document.querySelectorAll("header button").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.nav==="Home")location.href="../AV-004-D01/prototype.html";else if(b.dataset.demo==="Projects")location.href="../AV-004-D04/prototype.html";else feedback.textContent=b.textContent.trim()+" · Header reference only."}));
+</script></body></html>
