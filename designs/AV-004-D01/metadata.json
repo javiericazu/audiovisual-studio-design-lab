@@ -4,12 +4,12 @@
   "title": "Production Center — Home",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "1.5",
-  "status": "approved",
+  "version": "1.6",
+  "status": "in-review",
   "path": "designs/AV-004-D01/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
-  "updated": "2026-12-08",
-  "description": "Desktop-first Home · six production formats, recent projects and five tool families."
+  "updated": "2026-12-13",
+  "description": "Desktop-first Home · seven production formats, Format Builder entry, recent projects and five tool families."
 }
