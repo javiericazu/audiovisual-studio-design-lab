@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 0.4 · In review · 2026-12-13 · Parent AV-004
+Version 0.5 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -41,3 +41,7 @@ Tools now opens the real AV-004-D05 directory prototype; all v0.2 behavior and l
 
 ## Libraries navigation alignment · 0.4
 Preserve layout and prior approvals. Existing Libraries dropdown now links to AV-004-D06 Resource Center and six scoped previews; visible B-roll Library becomes Visual Library (no ID, media or service migration). Prior revision preserved at e1a448463bea918770e8404b8ae318215d037aec. No other behavior changed.
+
+## Brand context alignment · 0.5
+Brand and series filters use fictional shared brand registry values; Unassigned distinguished. Combined filters and inbound brand/format/series. New Project chooser inherits and allows changing optional brand and series; music setup displays context, no real project creation. Actual version pinning belongs to Project Start.
+Approved conceptual requirement: zero/one/many associated brands for resources; project identity optional and pinned version when implemented. No exclusive tool assignment, physical duplication or automatic rebranding. Sample data only. Previous revision 0.4 preserved at 8e7abf6e0b8f408f6b4ff309d9b334d9abac493e. Review visual behavior separately.

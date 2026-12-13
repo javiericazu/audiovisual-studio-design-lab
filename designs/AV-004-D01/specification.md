@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 1.9 · In review, 2026-12-13 · Parent AV-004
+Version 2.0 · In review, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -68,3 +68,7 @@ The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, i
 
 ## Libraries navigation alignment · 1.9
 Preserve layout and prior approvals. Existing Libraries dropdown now links to AV-004-D06 Resource Center and six scoped previews; visible B-roll Library becomes Visual Library (no ID, media or service migration). Prior revision preserved at e1a448463bea918770e8404b8ae318215d037aec. No other behavior changed.
+
+## Brand context alignment · 2.0
+Recent Projects combines format and optional brand; Unassigned covers no brand. View All Projects passes both filters; other navigation carries selected brand only. Music setup displays optional inherited brand, editable later in Project Start. Existing three fictional recent cards retained; lab unassigned.
+Approved conceptual requirement: zero/one/many associated brands for resources; project identity optional and pinned version when implemented. No exclusive tool assignment, physical duplication or automatic rebranding. Sample data only. Previous revision 1.9 preserved at 8e7abf6e0b8f408f6b4ff309d9b334d9abac493e. Review visual behavior separately.
