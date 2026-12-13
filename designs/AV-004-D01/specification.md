@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 2.0 · In review, 2026-12-13 · Parent AV-004
+Version 2.1 · In review, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -72,3 +72,6 @@ Preserve layout and prior approvals. Existing Libraries dropdown now links to AV
 ## Brand context alignment · 2.0
 Recent Projects combines format and optional brand; Unassigned covers no brand. View All Projects passes both filters; other navigation carries selected brand only. Music setup displays optional inherited brand, editable later in Project Start. Existing three fictional recent cards retained; lab unassigned.
 Approved conceptual requirement: zero/one/many associated brands for resources; project identity optional and pinned version when implemented. No exclusive tool assignment, physical duplication or automatic rebranding. Sample data only. Previous revision 1.9 preserved at 8e7abf6e0b8f408f6b4ff309d9b334d9abac493e. Review visual behavior separately.
+
+## Recent Projects filter consistency · v2.1
+Javier reviewed Home v2.0 on desktop and accepted its layout except the inconsistent Format indicator and Brand selector. Replace Format chip with matching labeled Format and Brand selects (same typography, height, surface, focus). Format offers all seven formats plus All Formats, synchronized bidirectionally with upper format cards; both filters combine and transfer to View All Projects. Single Clear Filters resets both, visible only when active. Preserve header, format cards, music setup, recent cards and tool families. v2.0 reviewed source 33c9c0a1ff3aa20c28377aeeed4f702eaa7ec424; v2.1 pending visual confirmation.

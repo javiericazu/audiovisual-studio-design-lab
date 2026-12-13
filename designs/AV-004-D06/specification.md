@@ -1,5 +1,5 @@
 # AV-004-D06 · Libraries — Resource Center
-Version 0.2 · In review · 2026-12-13 · Parent AV-004
+Version 0.2 · Approved · 2026-12-13 · Parent AV-004
 
 ## Purpose
 One resource center for six shared libraries, preserving the approved global header and visual identity. Libraries accumulate reusable material and knowledge, not separate project copies. No seventh library or new engine.
@@ -27,3 +27,6 @@ Check desktop 3-column card grid, header, six labels, filter/search/clear, profi
 ## Brand context alignment · 0.2
 Brand Workspace exposes identity scope, links to Projects, Tools, Series filter and New Project with selected brand, plus five scoped library links. Include universal toggle, multi-association and Unassigned remain distinct. Return from resource preview to exact tool card. Actual identity editor, series registry, resources and permissions pending.
 Approved conceptual requirement: zero/one/many associated brands for resources; project identity optional and pinned version when implemented. No exclusive tool assignment, physical duplication or automatic rebranding. Sample data only. Previous revision 0.1 preserved at 8e7abf6e0b8f408f6b4ff309d9b334d9abac493e. Review visual behavior separately.
+
+## Visual approval · 13/12/2026
+Javier reviewed Libraries v0.2 in the published site and approved its design. Exact reviewed source commit 33c9c0a1ff3aa20c28377aeeed4f702eaa7ec424. Approval covers Resource Center and brand-context example navigation design, not actual library interiors, resource operations, implementation or exhaustive interaction testing.
