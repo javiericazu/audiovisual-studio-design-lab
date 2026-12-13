@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 0.1 · Approved visual and functional design · 2026-12-08 · Parent AV-004
+Version 0.2 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -9,18 +9,21 @@ Reuse the exact approved Home v1.5 header, source commit 4507ebca83cc697d2323c56
 
 ## Workspace
 - Desktop-first, left sidebar of 235 CSS px, results on right. Three equal project-card columns at wide desktop viewports (above 1390 CSS px), two at intermediate widths, one when necessary; no font shrinking. Keep column widths fixed under filtering; natural scroll is acceptable.
-- Top heading Projects and + New Project. Search by name, brand and format. Results count and Recently Updated / Name A–Z sort.
-- Production Formats: All Projects and the six approved formats. Counts show the entire illustrative catalog per format; filters combine with AND semantics. Brand, Status, Environment (All / Production / Laboratory), Clear Filters. Laboratory is an environment, not a status. Empty state with reset. No fake production data.
-- Cards: project name, production format, optional brand, actual status, explicit Laboratory label where applicable. Show last workspace only when a valid saved destination exists. No duplicate descriptions or status.
+- Top heading Projects and + New Project. Search by name, brand, format and known creative approach. Results count and Recently Updated / Name A–Z sort.
+- Production Formats: All Projects and the seven approved conceptual formats, including Image Showcase. Counts show the entire illustrative catalog per format; filters combine with AND semantics. Brand, Status, Environment (All / Production / Laboratory), Clear Filters. Laboratory is an environment, not a status. Empty state with reset. No fake production data.
+- Cards: project name, production format, optional brand, creative approach when recorded, actual status, explicit Laboratory label where applicable. Show last workspace only when a valid saved destination exists. No duplicate descriptions or status.
 - Continue (primary) opens saved last valid workspace; Project Start (secondary) provides direct access to start. When no valid last workspace exists, Open Project takes the user to the existing start/default. Completed projects remain accessible. Persist existing context where available; do not create a second state store unnecessarily. Exact persistence contract to be agreed with contextual-return design; invalid/deleted context falls back safely, without altering editorial state.
 - + New Project opens existing format selection/creation flow shared with Home. Do not add a separate creation service. Filtered catalog does not implicitly create projects.
 - No deletion, archive, statistics, task management or new project lifecycle operations requested in this design.
+
+## v0.2 — Align with Home v1.7
+Retain the approved v0.1 visual layout and filter behavior. Add Image Showcase to the format filter and + New Project chooser. Existing six fictional project examples remain unchanged except for a fictional Thematic Music Video approach on Music Project 001; Image Showcase has zero examples. Do not invent a missing mode for real projects. Display and search a known music approach without making it an independent production format. The Music Video selection in + New Project opens the same approved four approaches and six editable creative components as Home v1.7 (reviewed source commit dda6c4011155a53b217f637787a6480da7ef4960). Hybrid starts with none selected, Master Audio is the protected reference; Continue shows simulated summary, Back preserves choices. This prototype reuses the Home dialog markup/styles/logic; production must use one shared component/service. Other six creation paths remain illustrative; no real Project Start routing or project operations. Preserve previous approval at ba0746daf04594f3464b639f95790f717e959e60. No lifecycle expansion (archive, duplicate, delete) decided in this revision. Existing library preview remains pending synchronization after Libraries review.
 
 ## Visual foundations
 Use ../../assets/studio-visual.css and ../../docs/visual-style.md. Home v1.5 is the approved baseline; 14 CSS px minimum operational text, 400/500/600 weights, 17 px card titles, 20 px section heading, approved blue-gray surfaces and yellow primary actions. Completed mint, incomplete orange, real errors red, lab neutral. Font stack prefers Inter with native fallback.
 
 ## Prototype interaction
-The sample catalog is fictional. Filters, search, sort, empty state and reset work locally. Home opens the existing Home prototype; Libraries disclosure matches Home; Tools, Data, Studio Guide and project destinations are illustrative dialogs pending their own designs. New Project allows a format choice then shows an illustrative dialog. Continue/Project Start/Open Project demonstrate intent, not actual persistence or production actions. Home's existing approved prototype is unchanged; its Projects action remains an illustrative destination until cross-screen prototype integration is agreed.
+The sample catalog is fictional. Filters, search, sort, empty state and reset work locally. Home opens the existing Home prototype; Libraries disclosure matches Home; Tools, Data, Studio Guide and project destinations are illustrative dialogs pending their own designs. New Project allows a format choice; Music Video opens the approved initial setup and local summary, while other formats retain illustrative dialogs. Continue/Project Start/Open Project demonstrate intent, not actual persistence or production actions. Home's existing approved prototype is unchanged; its Projects action remains an illustrative destination until cross-screen prototype integration is agreed.
 
 ## Acceptance for later implementation
 1. Header is one reusable component with only active state changing; preserve exact Home appearance and separate Studio Guide treatment.
