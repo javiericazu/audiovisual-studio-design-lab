@@ -1,5 +1,5 @@
 # AV-004-D06 · Libraries — Resource Center
-Version 0.2 · Approved · 2026-12-13 · Parent AV-004
+Version 0.3 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 One resource center for six shared libraries, preserving the approved global header and visual identity. Libraries accumulate reusable material and knowledge, not separate project copies. No seventh library or new engine.
@@ -30,3 +30,6 @@ Approved conceptual requirement: zero/one/many associated brands for resources; 
 
 ## Visual approval · 13/12/2026
 Javier reviewed Libraries v0.2 in the published site and approved its design. Exact reviewed source commit 33c9c0a1ff3aa20c28377aeeed4f702eaa7ec424. Approval covers Resource Center and brand-context example navigation design, not actual library interiors, resource operations, implementation or exhaustive interaction testing.
+
+## Data navigation alignment · 0.3
+Only Data navigation changes: opens AV-004-D07 Resource Center (Operations Center), global by default. Preserve all prior visual approvals and unchanged behavior. Previous revision 0.2 at 396546751e57e31df180301f416ceb5e2e315e0b; Home filter visual confirmation still pending. No production changes.

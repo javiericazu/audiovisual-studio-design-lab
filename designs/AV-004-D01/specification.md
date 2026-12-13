@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 2.1 · In review, 2026-12-13 · Parent AV-004
+Version 2.2 · In review, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -75,3 +75,6 @@ Approved conceptual requirement: zero/one/many associated brands for resources; 
 
 ## Recent Projects filter consistency · v2.1
 Javier reviewed Home v2.0 on desktop and accepted its layout except the inconsistent Format indicator and Brand selector. Replace Format chip with matching labeled Format and Brand selects (same typography, height, surface, focus). Format offers all seven formats plus All Formats, synchronized bidirectionally with upper format cards; both filters combine and transfer to View All Projects. Single Clear Filters resets both, visible only when active. Preserve header, format cards, music setup, recent cards and tool families. v2.0 reviewed source 33c9c0a1ff3aa20c28377aeeed4f702eaa7ec424; v2.1 pending visual confirmation.
+
+## Data navigation alignment · 2.2
+Only Data navigation changes: opens AV-004-D07 Resource Center (Operations Center), global by default. Preserve all prior visual approvals and unchanged behavior. Previous revision 2.1 at 396546751e57e31df180301f416ceb5e2e315e0b; Home filter visual confirmation still pending. No production changes.
