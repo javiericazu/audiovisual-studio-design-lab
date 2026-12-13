@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 0.6 · In review · 2026-12-13 · Parent AV-004
+Version 0.7 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -48,3 +48,6 @@ Approved conceptual requirement: zero/one/many associated brands for resources; 
 
 ## Data navigation alignment · 0.6
 Only Data navigation changes: opens AV-004-D07 Resource Center (Operations Center), global by default. Preserve all prior visual approvals and unchanged behavior. Previous revision 0.5 at 396546751e57e31df180301f416ceb5e2e315e0b; Home filter visual confirmation still pending. No production changes.
+
+## Studio Guide navigation alignment · 0.7
+Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual approvals, features and pending visual checks. Previous revision 0.6 at 89ccec70b7e6970a52388a08d767ad68fb4eb9da. No production changes.

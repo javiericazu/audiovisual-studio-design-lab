@@ -1,5 +1,5 @@
 # AV-004-D05 · Tools — Universal Tool Catalog
-Version 0.5 · In review · 2026-12-13 · Parent AV-004
+Version 0.6 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 One universal catalog for independent and contextual access, not a second production workflow. Retain five approved families, extend to 23 conceptual tools and preserve existing service identities (Audio Separation evolves Voice Isolator). Format determines workflow; tools use shared engines; libraries retain reusable resources; Data supports connections and references. No new provider cards or tool families. Home v1.8 and Projects v0.3 synchronize catalog access without redesigning approved layouts. Use approved AV-DS-001 v1.0, shared visual CSS and invariant global header.
@@ -59,3 +59,6 @@ Approved conceptual requirement: zero/one/many associated brands for resources; 
 
 ## Data navigation alignment · 0.5
 Only Data navigation changes: opens AV-004-D07 Resource Center (Operations Center), global by default. Preserve all prior visual approvals and unchanged behavior. Previous revision 0.4 at 396546751e57e31df180301f416ceb5e2e315e0b; Home filter visual confirmation still pending. No production changes.
+
+## Studio Guide navigation alignment · 0.6
+Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual approvals, features and pending visual checks. Previous revision 0.5 at 89ccec70b7e6970a52388a08d767ad68fb4eb9da. No production changes.

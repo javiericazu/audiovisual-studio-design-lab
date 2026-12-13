@@ -1,0 +1,21 @@
+# AV-004-D08 · Studio Guide — Living User Documentation
+Version 0.1 · In review · 2026-12-14 · Parent AV-004
+
+## Approved concept
+Preserve the existing Studio Guide and editable revision/history/restore capabilities. Reorganize practical English documentation around the approved horizontal architecture and production phases. Do not replace the real guide with these sample articles. Reconcile existing operational content in implementation, preserving stable references and history.
+
+## Organization
+- Getting Started: Welcome to Studio; Navigation; Production Formats; Your First Project.
+- Production: Project Start; Storyboard; Visual Edit; Sound Design; Delivery.
+- Studio Resources: Projects; Tools; Libraries; Brand Workspace.
+- Operations: Data; File Management; Integrations & Agents; Troubleshooting.
+Vertical navigation, broad reading surface, search, Previous/Next, related workspace links where a corresponding prototype exists. No unsupported links to undesigned project interiors. Each article explains purpose, practical steps and readiness criterion. Planned functionality remains distinct from verified current capabilities.
+
+## My Project
+Separate general instructions from live project state. Production phases, current approvals, actual blockers and suggested next action must derive from project services. Example status in this prototype is fictional.
+
+## Maintenance
+Studio Guide is the practical English user manual; My Project is live project status; Skills Library is reusable creative knowledge; private coordination documentation preserves architecture/decisions/history; Design Lab preserves visual design; AGENTS.md preserves development contracts. ChatGPT maintains guide/documentation at verified functional milestones; implementation agents report changes, no duplicate maintenance. Preserve previous revisions; restore creates a new version. Edit/History/Restore are session-only demonstrations; no production writes, persistence, real author identities or authorization changes.
+
+## Navigation and verification
+All five prior global screens link to Studio Guide; invariant header except active item. 17 illustrative articles, four groups, search, navigation, related links, My Project example and local edit/history/restore. Design concept explicitly approved; rendered review pending. No actual guide migration, project reads or PNG. Implement using real shared services; preserve prior approvals.

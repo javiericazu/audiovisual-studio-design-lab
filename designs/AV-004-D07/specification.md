@@ -1,5 +1,5 @@
 # AV-004-D07 · Data — Operations Center
-Version 0.1 · In review · 2026-12-13 · Parent AV-004
+Version 0.2 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Global technical operations center, not a creative Tool, Library, project phase or duplicate engine. Six areas, invariant global header, approved visual foundations; concise overview and technical depth on demand. All compatible authorized capabilities, shared UI/MCP services/state/permissions, proportionate autonomy. Conceptual scope approved by Javier; rendered prototype awaits review.
@@ -17,3 +17,6 @@ Global by default. Optional brand filter for known associations of files and job
 
 ## Acceptance and limits
 Six cards, active Data header and working links, local section navigation, combined example filters and empty states, explanatory dialogs, responsive fallback. All accounts, files, progress and labels explicitly illustrative; no local access, external calls, credential handling, actual processing or background activity. No production implementation. No PNG until rendered. Verify desktop visual appearance and interaction separately.
+
+## Studio Guide navigation alignment · 0.2
+Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual approvals, features and pending visual checks. Previous revision 0.1 at 89ccec70b7e6970a52388a08d767ad68fb4eb9da. No production changes.

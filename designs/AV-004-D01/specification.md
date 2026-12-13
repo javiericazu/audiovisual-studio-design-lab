@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 2.2 · In review, 2026-12-13 · Parent AV-004
+Version 2.3 · In review, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -78,3 +78,6 @@ Javier reviewed Home v2.0 on desktop and accepted its layout except the inconsis
 
 ## Data navigation alignment · 2.2
 Only Data navigation changes: opens AV-004-D07 Resource Center (Operations Center), global by default. Preserve all prior visual approvals and unchanged behavior. Previous revision 2.1 at 396546751e57e31df180301f416ceb5e2e315e0b; Home filter visual confirmation still pending. No production changes.
+
+## Studio Guide navigation alignment · 2.3
+Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual approvals, features and pending visual checks. Previous revision 2.2 at 89ccec70b7e6970a52388a08d767ad68fb4eb9da. No production changes.

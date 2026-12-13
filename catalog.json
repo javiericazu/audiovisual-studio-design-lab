@@ -22,14 +22,14 @@
       "title": "Production Center — Home",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "2.2",
+      "version": "2.3",
       "status": "in-review",
       "path": "designs/AV-004-D01/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
-      "updated": "2026-12-13",
-      "description": "Desktop-first Home · seven production formats, Music Video setup, 23 tools, matching format and brand filters · Linked Data."
+      "updated": "2026-12-14",
+      "description": "Desktop-first Home · seven production formats, Music Video setup, 23 tools, matching format and brand filters · Linked Data · Linked Studio Guide."
     },
     {
       "id": "AV-004-D04",
@@ -37,14 +37,14 @@
       "title": "Projects — Project Catalog",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "0.6",
+      "version": "0.7",
       "status": "in-review",
       "path": "designs/AV-004-D04/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
-      "updated": "2026-12-13",
-      "description": "Desktop project catalog · seven formats, shared Music Video setup, combined filters and linked Tools catalog. · Optional brand context · Linked Data."
+      "updated": "2026-12-14",
+      "description": "Desktop project catalog · seven formats, shared Music Video setup, combined filters and linked Tools catalog. · Optional brand context · Linked Data · Linked Studio Guide."
     },
     {
       "id": "AV-004-D05",
@@ -52,14 +52,14 @@
       "title": "Tools — Universal Tool Catalog",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "0.5",
+      "version": "0.6",
       "status": "in-review",
       "path": "designs/AV-004-D05/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
-      "updated": "2026-12-13",
-      "description": "Desktop tool catalog · 23 tools, five families, New Tool and provisional capability details. · Optional brand context · Linked Data."
+      "updated": "2026-12-14",
+      "description": "Desktop tool catalog · 23 tools, five families, New Tool and provisional capability details. · Optional brand context · Linked Data · Linked Studio Guide."
     },
     {
       "id": "AV-004-D06",
@@ -67,14 +67,14 @@
       "title": "Libraries — Resource Center",
       "category": "Libraries",
       "subcategory": "Navigation",
-      "version": "0.3",
+      "version": "0.4",
       "status": "in-review",
       "path": "designs/AV-004-D06/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
-      "updated": "2026-12-13",
-      "description": "Six shared libraries · brand associations, resource filters and living visual collections. · Optional brand context · Linked Data."
+      "updated": "2026-12-14",
+      "description": "Six shared libraries · brand associations, resource filters and living visual collections. · Optional brand context · Linked Data · Linked Studio Guide."
     },
     {
       "id": "AV-004-D07",
@@ -82,14 +82,29 @@
       "title": "Data — Operations Center",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D07/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
-      "updated": "2026-12-13",
-      "description": "Six technical areas · files, jobs, integrations, engines, agents and system diagnostics."
+      "updated": "2026-12-14",
+      "description": "Six technical areas · files, jobs, integrations, engines, agents and system diagnostics · Linked Studio Guide."
+    },
+    {
+      "id": "AV-004-D08",
+      "parent": "AV-004",
+      "title": "Studio Guide — Living User Documentation",
+      "category": "Architecture",
+      "subcategory": "Navigation",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D08/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-14",
+      "description": "Practical English guide · grouped chapters, search, My Project and revision history previews."
     }
   ]
 }
