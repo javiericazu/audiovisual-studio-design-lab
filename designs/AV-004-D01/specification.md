@@ -1,7 +1,7 @@
 # AV-004-D01 · Production Center — Home
-Version 1.6 · Approved, 2026-12-13 · Parent AV-004
+Version 1.7 · In review, 2026-12-13 · Parent AV-004
 
-Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Current approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
+Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
 ## Purpose
 Desktop-first operational entry point before any project is opened. Home is the Production Center concept, not a marketing hero. Keep the approved visual hierarchy, meaningful icons, generous readable cards and three working sections. Remove the redundant “Production Center” heading and “Create, edit and manage your audiovisual productions” tagline. No promotional copy. Above the fold is a preference, never a constraint that forces reduced text, controls or spacing. A little vertical scroll is acceptable.
@@ -26,6 +26,17 @@ Tools (16, five families):
 Libraries (six): Templates & Presets; Brand Library; B-roll Library; Graphics Library; Sound Library; Skills Library.
 Existing UI/technical IDs, services and data are preserved. Graphics is the approved visible name; Static and Motion are modes of that tool, not separate tools. Final Assembly remains in Delivery. Libraries are not a Tools family. Do not equate catalog membership with a deployed capability.
 
+## Music Video project setup — v1.7
+Conceptual choice approved on 2026-12-13; rendered revision awaits desktop review. Preserve all seven top-level production formats and the approved Home header, layout, filters and other interactions. Music Video remains one format. Its independent + New Project action opens a local modal with four selectable creative starting points, not four separate formats or rigid workflows:
+- Cinematic Music Video — narrative and cinematic sequences.
+- Thematic Music Video — coherent visual themes and collections, independent of whether the song has vocals.
+- Lyric Video — synchronized on-screen lyrics.
+- Hybrid Music Video — unrestricted starting configuration; choose any combination of components.
+
+Suggested defaults, freely editable: Cinematic = Narrative Storyboard, Visual Collections, Motion & Transitions; Thematic = Visual Collections, Motion & Transitions; Lyric = Visual Collections, Motion & Transitions, Synchronized Lyrics; Hybrid = no optional components preselected. All approaches may enable/disable narrative, collections, motion/transitions, lyrics, alpha overlays and audio visualizer. Changing approach resets suggestions in this setup dialog only; Back from review preserves the current choices. Master Audio is the protected synchronization reference, not a removable component. A new opening resets to Cinematic as a neutral starting example; this is a design choice, not a production default requirement. Continue shows a local read-only summary and explains the future shared Project Start route; Cancel/Close/Escape dismisses, no project created. Format-card click remains a recent-project filter only. No audio, provider or processing calls. Reuse shared project-creation flow from Projects in later design; do not make a parallel creation service. A project may later change creative approach or component choices without losing media, timings or previous versions. Keep future definitions extensible; no hardcoded production registry implied by this prototype.
+
+The embedded tool and library previews still reflect the previous approved catalog and will be synchronized after the Tools/Libraries review; not a new approval of that taxonomy. All previous Home approvals remain tied to their recorded commits.
+
 ## Prototype behavior and boundaries
 The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, inline family disclosure, separate global Tools directory preview and Libraries disclosure and an illustrative destination dialog for project creation/opening and other unimplemented destinations. It does not create projects, write data, connect to Resolve or execute processing. New Production Format opens a clearly labelled illustrative Format Builder dialog, not a working editor; Image Showcase supports the same simulated filter and New Project interactions as the other cards. No format is created or activated. Recent project rows are fictional examples substituted to keep the public repository free of private production details. Directory interiors are exploratory previews; AV-004-D01 approves the Home structure, not the detailed Projects, Tools or Libraries screens. No production status is inferred from mock data or catalog counts. The small Local workspace footer is illustrative, not connection telemetry. Open full preview for JS interaction; the standard detail-page iframe is a restricted static preview.
 
@@ -38,6 +49,7 @@ The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, i
 6. This is a design reference, not production implementation. Use the exact approved commit for handoff and preserve previous versions. Actual render and desktop acceptance should be checked in the target browser before implementation.
 
 ## Revision history
+- v1.7 (2026-12-13, in review): add the four approved conceptual music approaches and configurable components in a local Music Video creation dialog. Preserve the approved v1.6 Home geometry and all other sections. No production changes.
 - v1.6 (2026-12-13, approved): add Image Showcase as the seventh conceptual format and a persistent New Production Format entry to the planned Format Builder. Reflow the format grid; preserve the approved global header, Recent Projects, Tools and previous approval record. No production changes.
 - v1.5 (2026-12-08): lighter typography, 14 px minimum operational text, larger format/status/tool counts, distinct semantic colors and no redundant project subtitles. Use Laboratory rather than LAB. Shared reusable visual foundations recorded in repository; user approved the rendered Home in the desktop browser on 2026-12-08. v1.4 surface hierarchy accepted by user; v1.4 preserved at commit `c46697c53ff79fffd34b205b39a43258993cd34b`.
 - v1.4 (2026-12-08): visual-only refinement following feedback that the Home looked too dark. Same core palette, more blue-gray visible area, clearer card separation, primary yellow Open Project actions. Functional layout remains approved from v1.3; surface hierarchy accepted on desktop and retained in v1.5. v1.3 preserved at commit `8d838aaa1031fff1ae090fbd9a446ff369da0e9b`.
