@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 1.7 · In review, 2026-12-13 · Parent AV-004
+Version 1.7 · Approved (Home and initial Music Video setup only), 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -27,7 +27,7 @@ Libraries (six): Templates & Presets; Brand Library; B-roll Library; Graphics Li
 Existing UI/technical IDs, services and data are preserved. Graphics is the approved visible name; Static and Motion are modes of that tool, not separate tools. Final Assembly remains in Delivery. Libraries are not a Tools family. Do not equate catalog membership with a deployed capability.
 
 ## Music Video project setup — v1.7
-Conceptual choice approved on 2026-12-13; rendered revision awaits desktop review. Preserve all seven top-level production formats and the approved Home header, layout, filters and other interactions. Music Video remains one format. Its independent + New Project action opens a local modal with four selectable creative starting points, not four separate formats or rigid workflows:
+Conceptual choice and rendered initial setup approved on 2026-12-13 after desktop review; approval is limited to this entry dialog and preserved Home layout. Preserve all seven top-level production formats and the approved Home header, layout, filters and other interactions. Music Video remains one format. Its independent + New Project action opens a local modal with four selectable creative starting points, not four separate formats or rigid workflows:
 - Cinematic Music Video — narrative and cinematic sequences.
 - Thematic Music Video — coherent visual themes and collections, independent of whether the song has vocals.
 - Lyric Video — synchronized on-screen lyrics.
@@ -49,7 +49,7 @@ The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, i
 6. This is a design reference, not production implementation. Use the exact approved commit for handoff and preserve previous versions. Actual render and desktop acceptance should be checked in the target browser before implementation.
 
 ## Revision history
-- v1.7 (2026-12-13, in review): add the four approved conceptual music approaches and configurable components in a local Music Video creation dialog. Preserve the approved v1.6 Home geometry and all other sections. No production changes.
+- v1.7 (2026-12-13, approved within scope): add the four approved conceptual music approaches and configurable components in a local Music Video creation dialog. Preserve the approved v1.6 Home geometry and all other sections. No production changes.
 - v1.6 (2026-12-13, approved): add Image Showcase as the seventh conceptual format and a persistent New Production Format entry to the planned Format Builder. Reflow the format grid; preserve the approved global header, Recent Projects, Tools and previous approval record. No production changes.
 - v1.5 (2026-12-08): lighter typography, 14 px minimum operational text, larger format/status/tool counts, distinct semantic colors and no redundant project subtitles. Use Laboratory rather than LAB. Shared reusable visual foundations recorded in repository; user approved the rendered Home in the desktop browser on 2026-12-08. v1.4 surface hierarchy accepted by user; v1.4 preserved at commit `c46697c53ff79fffd34b205b39a43258993cd34b`.
 - v1.4 (2026-12-08): visual-only refinement following feedback that the Home looked too dark. Same core palette, more blue-gray visible area, clearer card separation, primary yellow Open Project actions. Functional layout remains approved from v1.3; surface hierarchy accepted on desktop and retained in v1.5. v1.3 preserved at commit `8d838aaa1031fff1ae090fbd9a446ff369da0e9b`.
@@ -59,6 +59,8 @@ The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, i
 - v1.0 (2026-12-08): original approved Home reference, preserved at commit `2f990922d4a8aea47223fd2c913ec37d1e97e285`.
 
 ## Approval record
+2026-12-13: Javier explicitly approves Home v1.7 within the scope of the initial Music Video setup, after desktop screenshots confirmed the four approaches, Cinematic suggested components and Hybrid with all six optional components cleared. Reviewed prototype commit: `dda6c4011155a53b217f637787a6480da7ef4960`. Continue is a simulated summary; the actual Project Start destination and internal production workspaces, the other six New Project entry flows, and unreviewed interactions are not approved or certified. Design these progressively using common project services and existing production workspaces. No production implementation is certified.
+
 2026-12-13: explicit user approval after desktop screenshots showed all seven cards in one row and the New Production Format dialog opening correctly. Approved prototype source commit: `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. This supersedes v1.5 as the current Home reference without altering its history. Format Builder remains planned; no production implementation is certified.
 
 2026-12-08: explicit user acceptance of the rendered Home v1.5 on the iMac, supported by a browser screenshot. Approved prototype and shared stylesheet source commit: `4507ebca83cc697d2323c566d638aa233c51f491`. This is creative approval, not production implementation or exhaustive runtime testing. The exact installed font was not inspected; the font stack has an Inter preference and native fallback. AV-DS-001 remains in review. No PNG preview has been published.
