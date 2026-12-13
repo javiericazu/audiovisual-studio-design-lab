@@ -4,12 +4,12 @@
   "title": "Production Center — Home",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "1.8",
+  "version": "1.9",
   "status": "in-review",
   "path": "designs/AV-004-D01/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-13",
-  "description": "Desktop-first Home · seven production formats, Music Video setup, 23 tools across five families and linked catalogs."
+  "description": "Desktop-first Home · seven production formats, Music Video setup, 23 tools across five families and linked catalogs. Linked Libraries."
 }

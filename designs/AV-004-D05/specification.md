@@ -1,5 +1,5 @@
 # AV-004-D05 · Tools — Universal Tool Catalog
-Version 0.2 · In review · 2026-12-13 · Parent AV-004
+Version 0.3 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 One universal catalog for independent and contextual access, not a second production workflow. Retain five approved families, extend to 23 conceptual tools and preserve existing service identities (Audio Separation evolves Voice Isolator). Format determines workflow; tools use shared engines; libraries retain reusable resources; Data supports connections and references. No new provider cards or tool families. Home v1.8 and Projects v0.3 synchronize catalog access without redesigning approved layouts. Use approved AV-DS-001 v1.0, shared visual CSS and invariant global header.
@@ -49,3 +49,6 @@ Standalone requires actual inputs; contextual access preserves originating proje
 
 ## Review criteria
 Confirm legibility and stable global header on iMac; three columns when width permits, all 23 names and family counts, combined filters/search/reset and empty state, local detail expansion and close, no misleading execution actions. Actual live capability and integration acceptance are later and independent. No production changes. Preview PNG pending. v0.1 preserved at 769f3451dd2bdcdb62d2f9df6263fa9ad093e639; v0.2 conceptual catalog approved, rendered revision awaits review. Video Patcher and Delivery Manager are independent operations; never require a full project or bypass source protection. Delivery Manager shares Delivery and Data transfer/QA/receipt services; Dropbox requires actual configured authorization, not assumed live.
+
+## Libraries navigation alignment · 0.3
+Preserve layout and prior approvals. Existing Libraries dropdown now links to AV-004-D06 Resource Center and six scoped previews; visible B-roll Library becomes Visual Library (no ID, media or service migration). Prior revision preserved at e1a448463bea918770e8404b8ae318215d037aec. No other behavior changed.

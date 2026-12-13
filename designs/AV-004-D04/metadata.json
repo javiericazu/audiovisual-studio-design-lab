@@ -4,12 +4,12 @@
   "title": "Projects — Project Catalog",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "0.3",
+  "version": "0.4",
   "status": "in-review",
   "path": "designs/AV-004-D04/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-13",
-  "description": "Desktop project catalog · seven formats, shared Music Video setup, combined filters and linked Tools catalog."
+  "description": "Desktop project catalog · seven formats, shared Music Video setup, combined filters and linked Tools catalog. Linked Libraries."
 }

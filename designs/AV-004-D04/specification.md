@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 0.3 · In review · 2026-12-13 · Parent AV-004
+Version 0.4 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -17,7 +17,7 @@ Reuse the exact approved Home v1.5 header, source commit 4507ebca83cc697d2323c56
 - No deletion, archive, statistics, task management or new project lifecycle operations requested in this design.
 
 ## v0.2 — Align with Home v1.7
-Retain the approved v0.1 visual layout and filter behavior. Add Image Showcase to the format filter and + New Project chooser. Existing six fictional project examples remain unchanged except for a fictional Thematic Music Video approach on Music Project 001; Image Showcase has zero examples. Do not invent a missing mode for real projects. Display and search a known music approach without making it an independent production format. The Music Video selection in + New Project opens the same approved four approaches and six editable creative components as Home v1.7 (reviewed source commit dda6c4011155a53b217f637787a6480da7ef4960). Hybrid starts with none selected, Master Audio is the protected reference; Continue shows simulated summary, Back preserves choices. This prototype reuses the Home dialog markup/styles/logic; production must use one shared component/service. Other six creation paths remain illustrative; no real Project Start routing or project operations. Preserve previous approval at ba0746daf04594f3464b639f95790f717e959e60. No lifecycle expansion (archive, duplicate, delete) decided in this revision. Existing library preview remains pending synchronization after Libraries review.
+Retain the approved v0.1 visual layout and filter behavior. Add Image Showcase to the format filter and + New Project chooser. Existing six fictional project examples remain unchanged except for a fictional Thematic Music Video approach on Music Project 001; Image Showcase has zero examples. Do not invent a missing mode for real projects. Display and search a known music approach without making it an independent production format. The Music Video selection in + New Project opens the same approved four approaches and six editable creative components as Home v1.7 (reviewed source commit dda6c4011155a53b217f637787a6480da7ef4960). Hybrid starts with none selected, Master Audio is the protected reference; Continue shows simulated summary, Back preserves choices. This prototype reuses the Home dialog markup/styles/logic; production must use one shared component/service. Other six creation paths remain illustrative; no real Project Start routing or project operations. Preserve previous approval at ba0746daf04594f3464b639f95790f717e959e60. No lifecycle expansion (archive, duplicate, delete) decided in this revision. Library preview synchronized to AV-004-D06.
 
 ## Visual foundations
 Use ../../assets/studio-visual.css and ../../docs/visual-style.md. Home v1.5 is the approved baseline; 14 CSS px minimum operational text, 400/500/600 weights, 17 px card titles, 20 px section heading, approved blue-gray surfaces and yellow primary actions. Completed mint, incomplete orange, real errors red, lab neutral. Font stack prefers Inter with native fallback.
@@ -37,4 +37,7 @@ The sample catalog is fictional. Filters, search, sort, empty state and reset wo
 2026-12-08: explicit user approval of the Projects prototype, both design and intended functionality, following desktop review. Approved prototype source commit: `ba0746daf04594f3464b639f95790f717e959e60`. This is creative and functional-design acceptance, not evidence of production implementation or exhaustive runtime tests. Project destinations and persistence remain illustrative. No preview PNG has been published. Preserve the approved Home header and shared visual foundations.
 
 ## v0.3 — Navigation alignment
-Tools now opens the real AV-004-D05 directory prototype; all v0.2 behavior and layout unchanged. Library labels remain pending Libraries review. v0.2 preserved at eb23b23348fe5c0ced54514d0b48b898b903e1c2.
+Tools now opens the real AV-004-D05 directory prototype; all v0.2 behavior and layout unchanged. Library links synchronized to AV-004-D06. v0.2 preserved at eb23b23348fe5c0ced54514d0b48b898b903e1c2.
+
+## Libraries navigation alignment · 0.4
+Preserve layout and prior approvals. Existing Libraries dropdown now links to AV-004-D06 Resource Center and six scoped previews; visible B-roll Library becomes Visual Library (no ID, media or service migration). Prior revision preserved at e1a448463bea918770e8404b8ae318215d037aec. No other behavior changed.

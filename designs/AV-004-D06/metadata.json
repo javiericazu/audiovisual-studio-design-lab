@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D06",
+  "parent": "AV-004",
+  "title": "Libraries — Resource Center",
+  "category": "Libraries",
+  "subcategory": "Navigation",
+  "version": "0.1",
+  "status": "in-review",
+  "path": "designs/AV-004-D06/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-13",
+  "description": "Six shared libraries · brand associations, resource filters and living visual collections."
+}

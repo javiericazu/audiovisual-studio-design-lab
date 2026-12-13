@@ -1,0 +1,25 @@
+# AV-004-D06 · Libraries — Resource Center
+Version 0.1 · In review · 2026-12-13 · Parent AV-004
+
+## Purpose
+One resource center for six shared libraries, preserving the approved global header and visual identity. Libraries accumulate reusable material and knowledge, not separate project copies. No seventh library or new engine.
+
+## Approved conceptual scope
+- Templates & Presets: Layouts, subtitle styles, transitions, graphic templates, export and motion presets.
+- Brand Library: Logos, palettes, typography, intros/outros, guidelines, creative direction and associated resources.
+- Visual Library: Images, video, backgrounds, fractals, overlays, collection direction, recipes and usage history.
+- Graphics Library: Titles, cards, motion graphics, lower thirds and transparent overlays.
+- Sound Library: Music, pads, melodies, effects, atmospheres and recorded variants.
+- Skills Library: Content, Layout, Visual, Audio and Media & Delivery skills; versioned instructions and evidence.
+
+## Shared classification
+Brand Library is the authoritative versioned identity; all other libraries may associate a resource or collection with zero, one or multiple brand IDs, independent of physical storage. Retain Created for / original project provenance, associated brands, optional series context, tags and reuse policy as distinct metadata. Universal is explicitly reusable; Unassigned is not yet classified. Do not equate association with permission, ownership or automatic rebranding. Brand-specific assets and pinned versions remain protected. Brand profile links open the existing resource catalog filtered by brand, without duplication. A contextual tool may prioritize current brand/series plus universal resources, but allow explicit filters and broader selection. Do not infer a real brand association from sample data. Shared references, stable IDs, versioning, archive/restore and authorized file lifecycle use existing services.
+
+## Visual Library
+Rename visible B-roll Library to Visual Library; preserve identifiers, originals, and historical references. Collections are virtual many-to-many asset groups, not physical folders. Index authorized locations without moving originals; record source, type, alpha/loop attributes, tags, usage, preview and availability. Living collection retains creative direction, prompts, model/parameters, references, approved assets and revision history. Existing Assets Only / Prefer Existing + Generate Missing / Expand Existing Collection / Develop New Collection, independent Images / Video / Mixed and Manual / AI Curated / Smart Shuffle. Save reproducible selections, variety and used-resource history; no paid generation without applicable authorization. Collection Builder is internal, not Tool 24. Existing and future project phases share references and contextual return.
+
+## Prototype behavior
+Six cards, global brand filter and search over explicitly fictional example metadata, open local scope preview, brand profile shortcuts to filtered library examples, Universal vs Unassigned and multiple associations demonstrated. The six detailed workspaces, collection editing, indexing, asset upload, brand management, favorites, version controls and contextual project return remain future designs; no actual resource management or processing. Global Libraries dropdown preserved and connected from Home, Projects and Tools; View All Libraries opens this overview, each library opens its scoped example view. Brand names and assets are fictional in public repository. All counts are examples, not real library totals. Data/Studio Guide remain illustrative. Shared UI/MCP service parity required in implementation; no destructive migration.
+
+## Review
+Check desktop 3-column card grid, header, six labels, filter/search/clear, profile shortcuts, example counts, deep links, no duplicated IDs, responsive fallback. No PNG until actual render; no production implementation. Prior revisions and approvals preserved.

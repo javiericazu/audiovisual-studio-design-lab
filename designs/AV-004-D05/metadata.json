@@ -4,12 +4,12 @@
   "title": "Tools — Universal Tool Catalog",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "0.2",
+  "version": "0.3",
   "status": "in-review",
   "path": "designs/AV-004-D05/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-13",
-  "description": "Desktop tool catalog · 23 tools, five families, New Tool and provisional capability details."
+  "description": "Desktop tool catalog · 23 tools, five families, New Tool and provisional capability details. Linked Libraries."
 }

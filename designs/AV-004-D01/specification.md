@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 1.8 · In review, 2026-12-13 · Parent AV-004
+Version 1.9 · In review, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -23,7 +23,7 @@ Tools (23, five families):
 - Audio Tools: Sound Design; Music Analyzer; Audio Replace & Sync; Audio Separation.
 - Media & Delivery Tools: Subtitles; Media Converter; Video Patcher; Delivery Manager.
 
-Libraries (six): Templates & Presets; Brand Library; B-roll Library; Graphics Library; Sound Library; Skills Library.
+Libraries (six): Templates & Presets; Brand Library; Visual Library; Graphics Library; Sound Library; Skills Library.
 Existing UI/technical IDs, services and data are preserved. Graphics is the approved visible name; Static and Motion are modes of that tool, not separate tools. Final Assembly remains in Delivery. Libraries are not a Tools family. Do not equate catalog membership with a deployed capability.
 
 ## Music Video project setup — v1.7
@@ -35,7 +35,7 @@ Conceptual choice and rendered initial setup approved on 2026-12-13 after deskto
 
 Suggested defaults, freely editable: Cinematic = Narrative Storyboard, Visual Collections, Motion & Transitions; Thematic = Visual Collections, Motion & Transitions; Lyric = Visual Collections, Motion & Transitions, Synchronized Lyrics; Hybrid = no optional components preselected. All approaches may enable/disable narrative, collections, motion/transitions, lyrics, alpha overlays and audio visualizer. Changing approach resets suggestions in this setup dialog only; Back from review preserves the current choices. Master Audio is the protected synchronization reference, not a removable component. A new opening resets to Cinematic as a neutral starting example; this is a design choice, not a production default requirement. Continue shows a local read-only summary and explains the future shared Project Start route; Cancel/Close/Escape dismisses, no project created. Format-card click remains a recent-project filter only. No audio, provider or processing calls. Reuse shared project-creation flow from Projects in later design; do not make a parallel creation service. A project may later change creative approach or component choices without losing media, timings or previous versions. Keep future definitions extensible; no hardcoded production registry implied by this prototype.
 
-Home v1.8 synchronizes all five tool families with AV-004-D05 v0.2; library labels await Libraries review. All previous Home approvals remain tied to their recorded commits.
+Home v1.8 synchronizes all five tool families with AV-004-D05 v0.2; Libraries labels and links synchronized to AV-004-D06. All previous Home approvals remain tied to their recorded commits.
 
 ## Prototype behavior and boundaries
 The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, inline family disclosure, navigation to the separate Tools directory and Libraries disclosure and an illustrative destination dialog for project creation/opening and other unimplemented destinations. It does not create projects, write data, connect to Resolve or execute processing. New Production Format opens a clearly labelled illustrative Format Builder dialog, not a working editor; Image Showcase supports the same simulated filter and New Project interactions as the other cards. No format is created or activated. Recent project rows are fictional examples substituted to keep the public repository free of private production details. Directory interiors are exploratory previews; AV-004-D01 approves the Home structure, not the detailed Projects, Tools or Libraries screens. No production status is inferred from mock data or catalog counts. The small Local workspace footer is illustrative, not connection telemetry. Open full preview for JS interaction; the standard detail-page iframe is a restricted static preview.
@@ -65,3 +65,6 @@ The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, i
 2026-12-13: explicit user approval after desktop screenshots showed all seven cards in one row and the New Production Format dialog opening correctly. Approved prototype source commit: `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. This supersedes v1.5 as the current Home reference without altering its history. Format Builder remains planned; no production implementation is certified.
 
 2026-12-08: explicit user acceptance of the rendered Home v1.5 on the iMac, supported by a browser screenshot. Approved prototype and shared stylesheet source commit: `4507ebca83cc697d2323c566d638aa233c51f491`. This is creative approval, not production implementation or exhaustive runtime testing. The exact installed font was not inspected; the font stack has an Inter preference and native fallback. AV-DS-001 remains in review. No PNG preview has been published.
+
+## Libraries navigation alignment · 1.9
+Preserve layout and prior approvals. Existing Libraries dropdown now links to AV-004-D06 Resource Center and six scoped previews; visible B-roll Library becomes Visual Library (no ID, media or service migration). Prior revision preserved at e1a448463bea918770e8404b8ae318215d037aec. No other behavior changed.
