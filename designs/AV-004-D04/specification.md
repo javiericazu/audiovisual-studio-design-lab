@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 0.2 · In review · 2026-12-13 · Parent AV-004
+Version 0.3 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -35,3 +35,6 @@ The sample catalog is fictional. Filters, search, sort, empty state and reset wo
 
 ## Approval record
 2026-12-08: explicit user approval of the Projects prototype, both design and intended functionality, following desktop review. Approved prototype source commit: `ba0746daf04594f3464b639f95790f717e959e60`. This is creative and functional-design acceptance, not evidence of production implementation or exhaustive runtime tests. Project destinations and persistence remain illustrative. No preview PNG has been published. Preserve the approved Home header and shared visual foundations.
+
+## v0.3 — Navigation alignment
+Tools now opens the real AV-004-D05 directory prototype; all v0.2 behavior and layout unchanged. Library labels remain pending Libraries review. v0.2 preserved at eb23b23348fe5c0ced54514d0b48b898b903e1c2.

@@ -1,40 +1,51 @@
 # AV-004-D05 · Tools — Universal Tool Catalog
-Version 0.1 · In review · 2026-12-13 · Parent AV-004
+Version 0.2 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
-One universal catalog for independent and contextual access, not a second production workflow. Retain the five approved families and 16 tool identities. Format determines workflow; tools use shared engines; libraries retain reusable resources; Data supports connections and references. No new provider cards or tool families. Approved Home v1.6 and Projects v0.1 remain intact. Use approved AV-DS-001 v1.0, shared visual CSS and invariant global header.
+One universal catalog for independent and contextual access, not a second production workflow. Retain five approved families, extend to 23 conceptual tools and preserve existing service identities (Audio Separation evolves Voice Isolator). Format determines workflow; tools use shared engines; libraries retain reusable resources; Data supports connections and references. No new provider cards or tool families. Home v1.8 and Projects v0.3 synchronize catalog access without redesigning approved layouts. Use approved AV-DS-001 v1.0, shared visual CSS and invariant global header.
 
 ## Catalog
-- Content Tools: Content Research; Script & Narrative; Cut Editor; Hook Studio.
-- Layout Tools: Multicam Editor; Aspect Ratio Adapter; Layout Composer; Auto Reframe.
-- Visual Tools: Generate B-roll; Graphics; Reframe + Content.
-- Audio Tools: Sound Design.
-- Media & Delivery Tools: Subtitles; Voice Isolator; Media Converter; Video Patcher.
+- Content Tools: Content Research; Script & Narrative; Cut Editor; Hook Studio; Visual Storyboard.
+- Layout Tools: Multicam Editor; Aspect Ratio Adapter; Layout Composer; Auto Reframe; Image Sequence Composer.
+- Visual Tools: Generate B-roll; Graphics; Reframe + Content; Music Visual Composer; Audio Visualizer.
+- Audio Tools: Sound Design; Music Analyzer; Audio Replace & Sync; Audio Separation.
+- Media & Delivery Tools: Subtitles; Media Converter; Video Patcher; Delivery Manager.
+
++ New Tool is a persistent Tool Builder design preview, not a working editor or permission grant.
 
 ## Design and interaction
 Desktop-first Projects-style lateral family and availability filters, search by tool or capability, reset, result count and responsive three-column card grid (two/one at narrower widths). A flat ordered grid avoids empty columns between families; each card carries its family label. Cards retain their width under filtering. View tool opens local details in the same card; only one detail panel is expanded. No automatic scrolling. Details show existing foundations, planned integration and typical required input. Home and Projects link to their approved previews. Other destinations are illustrative. No live processing.
 
 ## Availability — provisional design snapshot
 Available: documented existing dedicated tool; not a claim that every operation is configured or currently reachable. Partial: documented engine, workflow or experimental foundation; not a complete universal tool. Planned: dedicated tool not established even if underlying engines exist. Do not equate available engine with fully deployed UI; actual production availability must derive from verified registry, connection, permissions and prerequisites. Neutral planned labels are not errors.
-- Content Research — Partial: YouTube metadata/captions, Drive and assisted research workflows. Future: Native Sheets, Docs, Gemini and expanded public research integration.
-- Script & Narrative — Planned: ChatGPT-assisted writing and research handoffs. Future: Dedicated reusable script workspace and document integration.
+- Content Research — Partial: Assisted research handoffs, YouTube metadata/captions and Drive/document service foundations. Future: Web, documents, PDFs, Sheets, pasted text, ChatGPT handoffs, media and provenance; no required video source.
+- Script & Narrative — Planned: ChatGPT-assisted writing and research handoffs. Future: Reusable script workspace and document integration.
 - Cut Editor — Partial: Shared editorial services, Resolve and synchronized transcripts. Future: Standalone editing and protected application workflow.
 - Hook Studio — Partial: Existing editorial and cutting foundations. Future: Unified Explore → Plan → Edit → Review workflow.
-- Multicam Editor — Partial: Existing multicam workflows, Resolve and Fusion. Future: Universal standalone entry and expanded layouts.
-- Aspect Ratio Adapter — Planned: Resolve and FFmpeg foundations. Future: Dedicated adaptation and preview workflow.
-- Layout Composer — Partial: Resolve, Fusion and Remotion composition foundations. Future: Unified standalone composition workspace.
-- Auto Reframe — Planned: Resolve and Fusion framing foundations. Future: Universal automated tracking workflow.
-- Generate B-roll — Partial: Assisted ChatGPT, Grok and Drive workflow. Future: Unified review, generation and contextual return.
-- Graphics — Partial: Remotion, Fusion and HyperFrames foundations. Future: Extended standalone graphics workflow; Affinity remains external.
+- Visual Storyboard — Partial: Editorial storyboard and Music Creative Plan foundations. Future: Universal editable visual planning; manual intervals and resources supported before automatic analysis.
+- Multicam Editor — Partial: Existing multicam workflows, Resolve and Fusion. Future: Universal standalone entry, variable source count and expanded layouts.
+- Aspect Ratio Adapter — Planned: Resolve and FFmpeg foundations. Future: Adaptation and preview, layer-aware repositioning when available.
+- Layout Composer — Partial: Resolve, Fusion and Remotion composition foundations. Future: Unified spatial composition and reusable presets.
+- Auto Reframe — Planned: Resolve and Fusion framing foundations. Future: Universal automated tracking, not yet validated.
+- Image Sequence Composer — Planned: Graphics, Pillow, FFmpeg and Remotion foundations; recurring image sequence workflow. Future: Editable intro/outro, ordering, timing, text, motion and shared video/still outputs; Resolve optional.
+- Generate B-roll — Partial: Assisted image IN/OUT, animation and Drive workflows. Future: Reuse Visual Library first; single images, chained shots, references and contextual return.
+- Graphics — Partial: Remotion, Fusion and HyperFrames foundations. Future: Static and Motion modes; alpha, titles, diagrams, image motion and transitions.
 - Reframe + Content — Partial: Resolve, Fusion and Remotion; validated experimental layouts. Future: Interactive preview and native parameter transfer.
-- Sound Design — Partial: Existing project sound services, Resolve and FFmpeg. Future: Extended standalone music and Film Score capabilities.
-- Subtitles — Available: Existing Subtitles tool and transcription workflows; Whisper and ElevenLabs foundations. Future: Extended source and export integrations.
-- Voice Isolator — Available: Existing Voice Isolator tool; ElevenLabs and Resolve isolation. Future: Extended unified provider controls.
-- Media Converter — Partial: FFmpeg and FFprobe media processing. Future: Universal standalone and contextual converter.
-- Video Patcher — Partial: FFmpeg processing queue; partial replacement evidence. Future: Complete validated replacement workflow.
+- Music Visual Composer — Planned: Music Creative Plan, graphics and shared composition foundations. Future: Collections, motion, transitions, alpha overlays, audio visualizer and optional lyrics; any music approach, preserve Master Audio.
+- Audio Visualizer — Planned: Acoustic analysis and shared graphics foundations; reactive output not validated. Future: Music and Speaker modes, real source-linked amplitude/spectrum, configurable silence and alpha output.
+- Sound Design — Partial: Existing sound services, Resolve, FFmpeg and Sound Library. Future: Extended standalone scoring, effects, ambience and mixing.
+- Music Analyzer — Partial: Music Workspace markers, sections and acoustic analysis foundations. Future: Editable tempo, beats, downbeats, meter, structure and vocal events; automatic musical detection not validated.
+- Audio Replace & Sync — Partial: FFmpeg remux and documented audio replacement workflow. Future: Offset, drift and interval repair; preserve original video stream when compatible, verify duration and sync.
+- Audio Separation — Partial: Existing Voice Isolator (available in documented workflows), ElevenLabs and Resolve isolation. Future: Voice Isolation and Stem Separation modes; music stems not operationally verified.
+- Subtitles — Available: Existing Subtitles tool and transcription workflows; Whisper and ElevenLabs foundations. Future: Speaker attribution, translation and export integrations; standalone SRT/VTT or optional burn-in.
+- Media Converter — Partial: FFmpeg and FFprobe media processing. Future: Video, audio, image conversion, compression, proxies and authorized batch processing.
+- Video Patcher — Partial: FFmpeg processing queue and partial replacement evidence. Future: Precise visual/audio patch, preserve unaffected sections when compatible; validate joins, duration, sync and playback; new output, no overwrite.
+- Delivery Manager — Partial: Existing render, export, validation and transfer foundations. Future: Standalone delivery presets, validation, versioned master and receipt, authorized local/SSD/cloud destinations including Dropbox once connected; shared Delivery/Data services, no separate Final Assembly engine.
+
+Audio Separation is Partial overall: existing Voice Isolation remains available where configured, music stem separation is not verified. All labels are conservative design snapshots, not a new audit of the runtime registry.
 
 ## Context and future acceptance
-Standalone requires actual inputs; contextual access preserves originating project, selection and interval when applicable, uses the same service and returns selected version/placement without duplicating media. Generate B-roll contextual round trip is a separate subsequent design; use existing resource first. Do not expose secrets, invent live status, implement all 16 tools or launch external services. UI/MCP share services, authorization, state and validation. Data and Libraries own transversal transfer and storage. This catalog is not a provider inventory or a production implementation.
+Standalone requires actual inputs; contextual access preserves originating project, selection and interval when applicable, uses the same service and returns selected version/placement without duplicating media. Generate B-roll contextual round trip is a separate subsequent design; use existing resource first. Do not expose secrets, invent live status, implement all 23 tools or launch external services. UI/MCP share services, authorization, state and validation. Data and Libraries own transversal transfer and storage. This catalog is not a provider inventory or a production implementation.
 
 ## Review criteria
-Confirm legibility and stable global header on iMac; three columns when width permits, all 16 names and family counts, combined filters/search/reset and empty state, local detail expansion and close, no misleading execution actions. Actual live capability and integration acceptance are later and independent. No production changes. Preview PNG pending.
+Confirm legibility and stable global header on iMac; three columns when width permits, all 23 names and family counts, combined filters/search/reset and empty state, local detail expansion and close, no misleading execution actions. Actual live capability and integration acceptance are later and independent. No production changes. Preview PNG pending. v0.1 preserved at 769f3451dd2bdcdb62d2f9df6263fa9ad093e639; v0.2 conceptual catalog approved, rendered revision awaits review. Video Patcher and Delivery Manager are independent operations; never require a full project or bypass source protection. Delivery Manager shares Delivery and Data transfer/QA/receipt services; Dropbox requires actual configured authorization, not assumed live.

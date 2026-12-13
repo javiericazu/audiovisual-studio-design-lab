@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 1.7 · Approved (Home and initial Music Video setup only), 2026-12-13 · Parent AV-004
+Version 1.8 · In review, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -16,12 +16,12 @@ Desktop-first operational entry point before any project is opened. Home is the 
 ## Approved catalog
 Production Formats: Multicam Interview; Video Summary; Editorial Video; Audio to Video; Music Video; Featured Presentation; Image Showcase (conceptually approved, not certified as deployed). Formats determine workflow and applicable tools, not separate processing engines.
 
-Tools (16, five families):
-- Content Tools: Content Research; Script & Narrative; Cut Editor; Hook Studio.
-- Layout Tools: Multicam Editor; Aspect Ratio Adapter; Layout Composer; Auto Reframe.
-- Visual Tools: Generate B-roll; Graphics; Reframe + Content.
-- Audio Tools: Sound Design.
-- Media & Delivery Tools: Subtitles; Voice Isolator; Media Converter; Video Patcher.
+Tools (23, five families):
+- Content Tools: Content Research; Script & Narrative; Cut Editor; Hook Studio; Visual Storyboard.
+- Layout Tools: Multicam Editor; Aspect Ratio Adapter; Layout Composer; Auto Reframe; Image Sequence Composer.
+- Visual Tools: Generate B-roll; Graphics; Reframe + Content; Music Visual Composer; Audio Visualizer.
+- Audio Tools: Sound Design; Music Analyzer; Audio Replace & Sync; Audio Separation.
+- Media & Delivery Tools: Subtitles; Media Converter; Video Patcher; Delivery Manager.
 
 Libraries (six): Templates & Presets; Brand Library; B-roll Library; Graphics Library; Sound Library; Skills Library.
 Existing UI/technical IDs, services and data are preserved. Graphics is the approved visible name; Static and Motion are modes of that tool, not separate tools. Final Assembly remains in Delivery. Libraries are not a Tools family. Do not equate catalog membership with a deployed capability.
@@ -35,10 +35,10 @@ Conceptual choice and rendered initial setup approved on 2026-12-13 after deskto
 
 Suggested defaults, freely editable: Cinematic = Narrative Storyboard, Visual Collections, Motion & Transitions; Thematic = Visual Collections, Motion & Transitions; Lyric = Visual Collections, Motion & Transitions, Synchronized Lyrics; Hybrid = no optional components preselected. All approaches may enable/disable narrative, collections, motion/transitions, lyrics, alpha overlays and audio visualizer. Changing approach resets suggestions in this setup dialog only; Back from review preserves the current choices. Master Audio is the protected synchronization reference, not a removable component. A new opening resets to Cinematic as a neutral starting example; this is a design choice, not a production default requirement. Continue shows a local read-only summary and explains the future shared Project Start route; Cancel/Close/Escape dismisses, no project created. Format-card click remains a recent-project filter only. No audio, provider or processing calls. Reuse shared project-creation flow from Projects in later design; do not make a parallel creation service. A project may later change creative approach or component choices without losing media, timings or previous versions. Keep future definitions extensible; no hardcoded production registry implied by this prototype.
 
-The embedded tool and library previews still reflect the previous approved catalog and will be synchronized after the Tools/Libraries review; not a new approval of that taxonomy. All previous Home approvals remain tied to their recorded commits.
+Home v1.8 synchronizes all five tool families with AV-004-D05 v0.2; library labels await Libraries review. All previous Home approvals remain tied to their recorded commits.
 
 ## Prototype behavior and boundaries
-The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, inline family disclosure, separate global Tools directory preview and Libraries disclosure and an illustrative destination dialog for project creation/opening and other unimplemented destinations. It does not create projects, write data, connect to Resolve or execute processing. New Production Format opens a clearly labelled illustrative Format Builder dialog, not a working editor; Image Showcase supports the same simulated filter and New Project interactions as the other cards. No format is created or activated. Recent project rows are fictional examples substituted to keep the public repository free of private production details. Directory interiors are exploratory previews; AV-004-D01 approves the Home structure, not the detailed Projects, Tools or Libraries screens. No production status is inferred from mock data or catalog counts. The small Local workspace footer is illustrative, not connection telemetry. Open full preview for JS interaction; the standard detail-page iframe is a restricted static preview.
+The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, inline family disclosure, navigation to the separate Tools directory and Libraries disclosure and an illustrative destination dialog for project creation/opening and other unimplemented destinations. It does not create projects, write data, connect to Resolve or execute processing. New Production Format opens a clearly labelled illustrative Format Builder dialog, not a working editor; Image Showcase supports the same simulated filter and New Project interactions as the other cards. No format is created or activated. Recent project rows are fictional examples substituted to keep the public repository free of private production details. Directory interiors are exploratory previews; AV-004-D01 approves the Home structure, not the detailed Projects, Tools or Libraries screens. No production status is inferred from mock data or catalog counts. The small Local workspace footer is illustrative, not connection telemetry. Open full preview for JS interaction; the standard detail-page iframe is a restricted static preview.
 
 ## Future implementation acceptance
 1. Global navigation is horizontal and stable. Home shows only the three sections and no redundant hero. At actual iMac viewport and browser zoom, retain comfortable size and show all seven format cards in one row when space permits; scroll naturally rather than compressing content.
@@ -49,6 +49,7 @@ The self-contained HTML/CSS/JS demonstrates filtering, resetting, empty state, i
 6. This is a design reference, not production implementation. Use the exact approved commit for handoff and preserve previous versions. Actual render and desktop acceptance should be checked in the target browser before implementation.
 
 ## Revision history
+- v1.8 (2026-12-13, in review): synchronize 23 tools and five counts, connect global Projects/Tools and View All links to actual catalog prototypes; preserve Home v1.7 approved music dialog, layout and header styling. Libraries unchanged.
 - v1.7 (2026-12-13, approved within scope): add the four approved conceptual music approaches and configurable components in a local Music Video creation dialog. Preserve the approved v1.6 Home geometry and all other sections. No production changes.
 - v1.6 (2026-12-13, approved): add Image Showcase as the seventh conceptual format and a persistent New Production Format entry to the planned Format Builder. Reflow the format grid; preserve the approved global header, Recent Projects, Tools and previous approval record. No production changes.
 - v1.5 (2026-12-08): lighter typography, 14 px minimum operational text, larger format/status/tool counts, distinct semantic colors and no redundant project subtitles. Use Laboratory rather than LAB. Shared reusable visual foundations recorded in repository; user approved the rendered Home in the desktop browser on 2026-12-08. v1.4 surface hierarchy accepted by user; v1.4 preserved at commit `c46697c53ff79fffd34b205b39a43258993cd34b`.

@@ -22,14 +22,14 @@
       "title": "Production Center — Home",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "1.7",
-      "status": "approved",
+      "version": "1.8",
+      "status": "in-review",
       "path": "designs/AV-004-D01/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-13",
-      "description": "Desktop-first Home · seven production formats, Music Video setup with four creative approaches, Format Builder entry, recent projects and five tool families."
+      "description": "Desktop-first Home · seven production formats, Music Video setup, 23 tools across five families and linked catalogs."
     },
     {
       "id": "AV-004-D04",
@@ -37,14 +37,14 @@
       "title": "Projects — Project Catalog",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "0.2",
+      "version": "0.3",
       "status": "in-review",
       "path": "designs/AV-004-D04/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-13",
-      "description": "Desktop project catalog · seven production formats, shared Music Video setup, combined filters and resume last workspace."
+      "description": "Desktop project catalog · seven formats, shared Music Video setup, combined filters and linked Tools catalog."
     },
     {
       "id": "AV-004-D05",
@@ -52,14 +52,14 @@
       "title": "Tools — Universal Tool Catalog",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D05/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-13",
-      "description": "Desktop tool catalog · five families, 16 tools, combined filters and local capability details."
+      "description": "Desktop tool catalog · 23 tools, five families, New Tool and provisional capability details."
     }
   ]
 }
