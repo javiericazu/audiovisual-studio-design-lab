@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 2.3 · Approved, 2026-12-13 · Parent AV-004
+Version 2.4 · In review, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -84,3 +84,7 @@ Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual
 
 ## Visual approval · 2026-12-15
 The user reviewed the published Home v2.3 desktop prototype and explicitly approved the unified Format / All Formats and Brand / All Brands controls and current Home appearance. Exact reviewed source commit: ad39e311f4e221b41d4eda1812589356cabdf6b5. Approval covers the existing visual baseline, not future Multi-Piece Projects changes, exhaustive interaction testing or production implementation. Preserve prototype unchanged.
+
+
+## Design Freeze alignment · 2.4
+Approved Home v2.3 visual baseline (reviewed source ad39e311f4e221b41d4eda1812589356cabdf6b5; approval record 1da6bf9d2543db744e0b62d4c10cfecbd285f1e3) preserved. Only Recent Projects changes: one fictional multipiece interview replaces the prior generic interview example to match the Projects catalog, one compact summary with individual video counts, Open Project opens shared overview for multipiece and last valid workspace entry preview for single-video projects. Format/Brand controls, seven formats, Music Video setup, tool families and global header unchanged. Shared project-context-preview.js is a session-local design illustration, not the full vertical workspace. No new project creation service; no real projects. Full Project Overview/New Video and workflows remain next depth. Review affected cards and entry behavior only.

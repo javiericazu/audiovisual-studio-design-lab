@@ -4,12 +4,12 @@
   "title": "Data — Operations Center",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "0.2",
+  "version": "0.3",
   "status": "in-review",
   "path": "designs/AV-004-D07/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
-  "updated": "2026-12-14",
-  "description": "Six technical areas · files, jobs, integrations, engines, agents and system diagnostics · Linked Studio Guide."
+  "updated": "2026-12-15",
+  "description": "Storage Locations, common source/destination selector and persistent media reference preview."
 }

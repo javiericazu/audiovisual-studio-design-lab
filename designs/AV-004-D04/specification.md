@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 0.7 · In review · 2026-12-13 · Parent AV-004
+Version 0.8 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -51,3 +51,7 @@ Only Data navigation changes: opens AV-004-D07 Resource Center (Operations Cente
 
 ## Studio Guide navigation alignment · 0.7
 Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual approvals, features and pending visual checks. Previous revision 0.6 at 89ccec70b7e6970a52388a08d767ad68fb4eb9da. No production changes.
+
+
+## Design Freeze alignment · 0.8
+Retain current catalog layout, filters (project format, brand, series, status, environment), six fictional records and New Project/Music Video dialog. Interview Project 002 demonstrates four independently tracked videos: two Delivered, one In Production, one Planned. One card per project; aggregate status remains In Progress while work exists; last workspace identifies piece and phase. Project Overview opens the shared preview; Continue opens selected last valid piece. Single-video cards keep direct Project Start/Continue/Open; preview includes Overview access. The shared overview illustrates Videos, Shared Resources and Deliveries, active piece switching, local New Video (blank, derived or creative variant), and independent states; no real editing or creation; local additions reset on reload. Revision is evolution of a piece, creative variant may coexist, extra render/delivery of same revision is not a new piece. Full vertical workspace and persistent data contract remain pending. No new global section.

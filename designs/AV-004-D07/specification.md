@@ -1,5 +1,5 @@
 # AV-004-D07 · Data — Operations Center
-Version 0.2 · In review · 2026-12-13 · Parent AV-004
+Version 0.3 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Global technical operations center, not a creative Tool, Library, project phase or duplicate engine. Six areas, invariant global header, approved visual foundations; concise overview and technical depth on demand. All compatible authorized capabilities, shared UI/MCP services/state/permissions, proportionate autonomy. Conceptual scope approved by Javier; rendered prototype awaits review.
@@ -20,3 +20,7 @@ Six cards, active Data header and working links, local section navigation, combi
 
 ## Studio Guide navigation alignment · 0.2
 Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual approvals, features and pending visual checks. Previous revision 0.1 at 89ccec70b7e6970a52388a08d767ad68fb4eb9da. No production changes.
+
+
+## Design Freeze alignment · 0.3
+Six Data areas and existing other sections unchanged. File Manager now includes Storage Locations with Mac Mini, SanDisk Extreme SSD, 4T MINI, multiple fictional Drive/Dropbox accounts, offline example, system locations, visible Add Storage Location and per-location configuration. Availability/connection, effective read/write permissions, account and authorized scope shown separately. New storage may represent local disk/folder, network/NAS or cloud; actual compatible adapters and authorization depend on provider; new draft stays pending, no permissions granted; configuration demonstrates metadata and requested access separately. No actual accounts, credentials or paths in preview. Shared Universal Resource Selector asset supports source (readable file), destination (writable folder/root), and relink (same identity/revision); unavailable/read-only destinations blocked, mismatched identities rejected. File Manager demonstrates selector; all Tools, Libraries, projects and Delivery will reuse the same contract in later depths, no bespoke selectors. Persistent Media Reference example media-001 V01 preserves project/piece association after simulated relink to verified example archive or cloud copy. Distinguish reference from physical file, multiple locations, offline and missing, verified match; local materialization only if engine requires it, no download mandatory to register cloud reference. No file operation, OAuth, actual permission grant or telemetry. Existing operation buttons remain scope previews. Integrations owns provider authorization, System owns maintenance policies, Jobs tracks transfers. Preserve originals and references. All five laws apply; no new engines or tools. Visual and interaction review pending.

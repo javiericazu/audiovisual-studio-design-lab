@@ -4,12 +4,12 @@
   "title": "Production Center — Home",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "2.3",
-  "status": "approved",
+  "version": "2.4",
+  "status": "in-review",
   "path": "designs/AV-004-D01/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
-  "updated": "2026-12-14",
-  "description": "Desktop-first Home · seven production formats, Music Video setup, 23 tools, matching format and brand filters · Linked Data · Linked Studio Guide."
+  "updated": "2026-12-15",
+  "description": "Multi-piece recent project example, independent video states and shared project entry."
 }
