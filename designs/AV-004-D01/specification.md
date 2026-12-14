@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 2.3 · In review, 2026-12-13 · Parent AV-004
+Version 2.3 · Approved, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -81,3 +81,6 @@ Only Data navigation changes: opens AV-004-D07 Resource Center (Operations Cente
 
 ## Studio Guide navigation alignment · 2.3
 Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual approvals, features and pending visual checks. Previous revision 2.2 at 89ccec70b7e6970a52388a08d767ad68fb4eb9da. No production changes.
+
+## Visual approval · 2026-12-15
+The user reviewed the published Home v2.3 desktop prototype and explicitly approved the unified Format / All Formats and Brand / All Brands controls and current Home appearance. Exact reviewed source commit: ad39e311f4e221b41d4eda1812589356cabdf6b5. Approval covers the existing visual baseline, not future Multi-Piece Projects changes, exhaustive interaction testing or production implementation. Preserve prototype unchanged.
