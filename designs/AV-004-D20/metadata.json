@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D20",
+  "parent": "AV-004",
+  "title": "Reviewed Transcript — Edited Audio & Human Review",
+  "category": "Architecture",
+  "subcategory": "Production Workspace",
+  "version": "0.1",
+  "status": "in-review",
+  "path": "designs/AV-004-D20/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-15",
+  "description": "Edited-audio provenance, recoverable ASR, continuous Full Card text, corrections, human attribution and explicit review independent of Lock."
+}

@@ -4,12 +4,12 @@
   "title": "Reviewed Storyboard — Native Reconstruction & Versions",
   "category": "Architecture",
   "subcategory": "Production Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D19/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Native reconstruction proposal · Full Cards, technical fragments, discrepancy inspection, exact confirmation and immutable Reviewed history."
+  "description": "Independent native reconstruction · exact proposal identity, scoped multipiste coverage, Full Cards and immutable Reviewed history."
 }

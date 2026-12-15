@@ -262,14 +262,29 @@
       "title": "Reviewed Storyboard — Native Reconstruction & Versions",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D19/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-15",
-      "description": "Native reconstruction proposal · Full Cards, technical fragments, discrepancy inspection, exact confirmation and immutable Reviewed history."
+      "description": "Independent native reconstruction · exact proposal identity, scoped multipiste coverage, Full Cards and immutable Reviewed history."
+    },
+    {
+      "id": "AV-004-D20",
+      "parent": "AV-004",
+      "title": "Reviewed Transcript — Edited Audio & Human Review",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D20/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-15",
+      "description": "Edited-audio provenance, recoverable ASR, continuous Full Card text, corrections, human attribution and explicit review independent of Lock."
     }
   ]
 }

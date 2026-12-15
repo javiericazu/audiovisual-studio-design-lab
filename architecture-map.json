@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.11",
+  "version": "1.12",
   "updated": "2026-12-15",
-  "sourceCommit": "865e33094345b3f6d9d86a2c0cbbd95055702c07",
-  "currentNode": "stage-storyboard-reviewed-storyboard",
+  "sourceCommit": "2d35b6b997faf67b62ea0fac3ce211b3a0d25ca6",
+  "currentNode": "stage-storyboard-reviewed-transcript",
   "rootIds": [
     "home",
     "projects",
@@ -1596,7 +1596,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Canonical shared Storyboard. Draft, native Rough Cut and independent Reviewed reconstruction interiors published in review; Original Sources, Reviewed Transcript and Editorial Lock full interiors remain pending.",
+      "scope": "Canonical shared Storyboard. Draft, Rough Cut, Reviewed reconstruction and Reviewed Transcript interiors published in review; Original Sources and Editorial Lock full interiors remain pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2313,7 +2313,7 @@
         "review-gates",
         "transcription"
       ],
-      "scope": "Independent native reconstruction proposal and confirmation; Full Card, folded technical cuts, optional Draft comparison, stale/incomplete proposals and immutable history. Fictional preview; Transcript and Lock interiors pending.",
+      "scope": "Independent native Reviewed proposal and confirmation; exact identity limitations, scoped reconstruction, Full Card, folded cuts, optional Draft comparison and immutable history. Technical contrast consolidated. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -2364,24 +2364,79 @@
       "parent": "stage-storyboard",
       "title": "Reviewed Transcript",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "transcription",
+        "editorial",
+        "project-records",
+        "media-reference",
+        "resolve-context",
+        "audio-processing",
+        "resource-access",
+        "jobs",
+        "provider-auth",
         "review-gates"
       ],
-      "scope": "Actual edited audio, card-linked review and explicit acceptance.",
+      "scope": "Exact edited audio preparation/recovery, windowed transcript, Full Card reading, text revisions, cue attribution and explicit card/global review. Fictional preview; Lock interior pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "transcription",
           "kind": "required",
-          "scope": "Core to Reviewed Transcript's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Exact edited-audio transcript, original cues, corrections and attribution within available coverage."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Pinned Reviewed version, Full Cards, dialogue scope and record coordinates."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Exact project/piece/version, audio and transcript history."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "Audio/native identity and correspondence for playback, preparation or ASR."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "Actual independent native audio preparation or context verification; not historical text reading."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "Prepare/validate compatible edited dialogue where required."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized retrieval/import/playback of actual audio."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "ASR windows/checkpoints when separately requested."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Only if selected processing requires external provider authorization/cost."
         },
         {
           "capabilityId": "review-gates",
-          "kind": "required",
-          "scope": "Core to Reviewed Transcript's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "Explicit exact card/global transcript review; Editorial Lock separate."
         }
-      ]
+      ],
+      "designId": "AV-004-D20",
+      "preview": {
+        "designId": "AV-004-D20",
+        "query": "",
+        "entry": "Open Reviewed Transcript",
+        "scope": "Published interior, in review"
+      }
     },
     {
       "id": "stage-storyboard-editorial-lock",
@@ -6400,7 +6455,7 @@
           "stage-delivery-subtitles-en-es",
           "stage-storyboard-reviewed-transcript"
         ],
-        "rule": "Shared transcription/translation/alignment, distinct reviewed dialogue vs final-master subtitle context."
+        "rule": "Shared transcription/translation/alignment and edited-audio provenance; Reviewed Transcript owns full-card text, corrections, attribution and textual review; final-master subtitles have distinct master/delivery context. One service, no automatic Lock."
       },
       {
         "nodes": [
