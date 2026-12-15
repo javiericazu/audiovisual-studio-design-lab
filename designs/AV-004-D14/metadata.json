@@ -4,12 +4,12 @@
   "title": "Sound Design — Creative Sound Composition",
   "category": "Architecture",
   "subcategory": "Production Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D14/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Protected mix base · Sound Timeline, library families, narrative review, exact approval and native transfer contract."
+  "description": "Protected mix base · V4 controls, 120s preview limit, distinct listening/approval/transfer and historical evidence."
 }

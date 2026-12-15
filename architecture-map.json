@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.6",
+  "version": "1.7",
   "updated": "2026-12-15",
-  "sourceCommit": "5969c005ef874bfdc3736d2f18cc973116ef4d03",
-  "currentNode": "stage-sound-design",
+  "sourceCommit": "596cea9d93da93ee12ee76e22b0c35de9994e171",
+  "currentNode": "stage-delivery",
   "rootIds": [
     "home",
     "projects",
@@ -1193,7 +1193,7 @@
         "media-processing",
         "jobs"
       ],
-      "scope": "Sound Design in review: protected mix base, empty creative layers, Sound Timeline/Review, source measurement vs listening vs native verification, exact approval and plan/apply/verify. Visual optional; fictional sample.",
+      "scope": "Sound Design in review: protected mix base, empty creative layers, Sound Timeline/Review, source measurement vs listening vs native verification, exact approval and plan/apply/verify. Visual optional; fictional sample. v0.2 contrast consolidated: current separate dialogue mix_base, embedded alternative future; preview cap 120 s, exact sound revision, discrepancy acceptance distinct from verification; selective recovery. Visual review pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "audio-processing",
@@ -1264,7 +1264,7 @@
       "parent": "production-workspaces",
       "title": "Delivery",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "project-records",
         "workflow-config",
@@ -1272,46 +1272,101 @@
         "media-reference",
         "resource-access",
         "review-gates",
-        "transcription"
+        "resolve-context",
+        "editorial",
+        "visual-production",
+        "audio-processing",
+        "transcription",
+        "media-processing",
+        "jobs",
+        "provider-auth",
+        "brand-context"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Four-state adaptive Delivery, accepted input and applicable visual/sound, protected assembly, render/register/review/accept, independent EN/ES and destination receipts. Master accepted is not Delivered. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
+          "kind": "required",
+          "scope": "Exact contextual project/piece/revision identity."
         },
         {
           "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+          "kind": "required",
+          "scope": "Applicable required/optional modules and pinned route."
         },
         {
           "capabilityId": "delivery-records",
           "kind": "required",
-          "scope": "Core to Delivery's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Assembly/master/destination records and receipts."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact input, master, subtitle and resource refs."
         },
         {
           "capabilityId": "resource-access",
           "kind": "conditional",
-          "scope": "When reading the exact master or writing/delivering to an authorized destination."
+          "scope": "Effective access for source, output and destination operation."
         },
         {
           "capabilityId": "review-gates",
           "kind": "conditional",
-          "scope": "Before MASTER OK or release when required; do not approve automatically."
+          "scope": "Actual editorial, visual, sound, master acceptance and authorization where applicable."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "Native assembly, render and readback only where requested."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Accepted exact editorial/base context."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "conditional",
+          "scope": "Verified selected visual treatments only when required."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "Selected approved sound transfer and listening, protected audio."
         },
         {
           "capabilityId": "transcription",
           "kind": "conditional",
-          "scope": "Only when subtitles, transcription or language variants are requested or required for this deliverable."
+          "scope": "Optional EN/ES exact master refs when required."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "Output format/codec validation and rendering when needed."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Tracked render, transfer or publication when invoked."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Authorized destination/provider when used."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Brand/preset/destination defaults if selected."
         }
-      ]
+      ],
+      "designId": "AV-004-D15",
+      "preview": {
+        "designId": "AV-004-D15",
+        "query": "",
+        "entry": "Open Delivery",
+        "scope": "Published prototype, in review"
+      }
     },
     {
       "id": "stage-content-analysis",
@@ -1984,7 +2039,7 @@
       "parent": "production-workspaces",
       "title": "Final Assembly",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "project-records",
         "workflow-config",
@@ -1993,7 +2048,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Shared Assembly state in Delivery; Featured Content explicit stage uses same assembly service, not a second editor.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2025,7 +2080,14 @@
           "kind": "conditional",
           "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
         }
-      ]
+      ],
+      "designId": "AV-004-D15",
+      "preview": {
+        "designId": "AV-004-D15",
+        "query": "example=assembly&format=featured",
+        "entry": "Open Delivery example",
+        "scope": "Shared workspace in review"
+      }
     },
     {
       "id": "stage-visual-collection",
@@ -2404,12 +2466,12 @@
       "parent": "stage-delivery",
       "title": "Master & QA",
       "kind": "review gate",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "delivery-records",
         "review-gates"
       ],
-      "scope": "Exact revision, MASTER OK and render verification.",
+      "scope": "Four adaptive states; render/registration distinct from exact human master acceptance; actual QA disabled.",
       "dependencyRequirements": [
         {
           "capabilityId": "delivery-records",
@@ -2421,19 +2483,26 @@
           "kind": "required",
           "scope": "Core to Master & QA's stated function; apply to the particular operation, not a global execution gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D15",
+      "preview": {
+        "designId": "AV-004-D15",
+        "query": "example=master",
+        "entry": "Open Delivery example",
+        "scope": "Shared workspace in review"
+      }
     },
     {
       "id": "stage-delivery-subtitles-en-es",
       "parent": "stage-delivery",
       "title": "Subtitles EN / ES",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "transcription",
         "media-reference"
       ],
-      "scope": "Optional exact-master subtitle references.",
+      "scope": "Independent optional EN/ES references by exact master revision; no fabricated translation.",
       "dependencyRequirements": [
         {
           "capabilityId": "transcription",
@@ -2445,20 +2514,27 @@
           "kind": "required",
           "scope": "Core to Subtitles EN / ES's stated function; apply to the particular operation, not a global execution gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D15",
+      "preview": {
+        "designId": "AV-004-D15",
+        "query": "example=master",
+        "entry": "Open Delivery example",
+        "scope": "Shared workspace in review"
+      }
     },
     {
       "id": "stage-delivery-destinations-and-receipts",
       "parent": "stage-delivery",
       "title": "Destinations & receipts",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "delivery-records",
         "resource-access",
         "jobs"
       ],
-      "scope": "Authorized destinations and verification.",
+      "scope": "Independent authorized destination records and receipts; no actual publication.",
       "dependencyRequirements": [
         {
           "capabilityId": "delivery-records",
@@ -2475,7 +2551,14 @@
           "kind": "conditional",
           "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
         }
-      ]
+      ],
+      "designId": "AV-004-D15",
+      "preview": {
+        "designId": "AV-004-D15",
+        "query": "example=master",
+        "entry": "Open Delivery example",
+        "scope": "Shared workspace in review"
+      }
     },
     {
       "id": "format-multicam",
@@ -5572,6 +5655,18 @@
       "to": "stage-delivery",
       "type": "opens",
       "note": "Exact approved sound revision and verified native return when applicable; sound not required distinguished from incomplete."
+    },
+    {
+      "from": "stage-final-assembly",
+      "to": "stage-delivery",
+      "type": "uses",
+      "note": "Same protected assembly and Delivery service; explicit Featured stage retains route identity."
+    },
+    {
+      "from": "stage-delivery",
+      "to": "overview-deliveries",
+      "type": "uses",
+      "note": "Same exact revision render/destination/receipt records."
     }
   ],
   "routes": [
