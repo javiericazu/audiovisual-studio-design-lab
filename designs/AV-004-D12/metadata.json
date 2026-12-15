@@ -4,12 +4,12 @@
   "title": "Hook Studio — Shared Editorial Workspace",
   "category": "Architecture",
   "subcategory": "Production Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D12/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Explore, plan, edit and review three alternatives · shared Cut Editor, native reconciliation and exact acceptance."
+  "description": "Three alternatives · explicit candidate choice, receipt recovery, three-coordinate reconciliation and independent acceptance/application."
 }

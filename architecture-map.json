@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.4",
+  "version": "1.5",
   "updated": "2026-12-15",
-  "sourceCommit": "f6ab8c8dac6d38d93850d35dc7212bc82644cef7",
-  "currentNode": "stage-hook-studio",
+  "sourceCommit": "cc470a27c8c1a9468c195e9a88565777d49d68b8",
+  "currentNode": "stage-visual-edit",
   "rootIds": [
     "home",
     "projects",
@@ -1005,7 +1005,7 @@
         "jobs",
         "brand-context"
       ],
-      "scope": "Hook Studio in review, same shared Cut Editor service. Explore → Plan → Edit → Review, three alternatives in editable native lab timeline, actual selection/readback and acceptance before application. Upstream gate only for dependent contextual montage. Fictional preview.",
+      "scope": "Hook Studio in review, same shared Cut Editor service. Explore → Plan → Edit → Review, three alternatives in editable native lab timeline, actual selection/readback and acceptance before application. Upstream gate only for dependent contextual montage. Fictional preview. v0.2 technical design contrast consolidated: explicit candidate choice, receipt/ID/fingerprint comparison, source/input record/lab record reconciliation including additions, separate Materialized/Reconciled/Accepted/Applied & verified. Visual review pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -1076,48 +1076,103 @@
       "parent": "production-workspaces",
       "title": "Visual Edit",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "visual-production",
         "project-records",
         "workflow-config",
-        "visual-production",
+        "editorial",
         "resolve-context",
         "review-gates",
-        "media-reference"
+        "media-reference",
+        "resource-access",
+        "asset-catalog",
+        "brand-context",
+        "transcription",
+        "audio-processing",
+        "media-processing",
+        "jobs"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Visual Edit in review: full cards, continuous composition, layered treatments, independent resource preparation, exact approval and native placement. Pending hook/timing blocks dependent placement only. Fictional schematic.",
       "dependencyRequirements": [
-        {
-          "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
-        },
-        {
-          "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
         {
           "capabilityId": "visual-production",
           "kind": "required",
-          "scope": "Core to Visual Edit's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Continuous visual composition and treatment proposals."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Contextual exact piece/revision."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Pinned piece workflow and applicable input gate."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Reconciled editorial card/section/timeline and actual time map when used."
         },
         {
           "capabilityId": "resolve-context",
           "kind": "conditional",
-          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+          "scope": "Native preview/placement/readback when requested."
         },
         {
           "capabilityId": "review-gates",
           "kind": "conditional",
-          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+          "scope": "Applicable final input timing/lock and exact treatment approval before dependent placement."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact resource and input identity when selected."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Effective access only for requested media operation."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Reuse existing resources and collections where applicable."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Pinned brand and overrides when selected."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "Reconciled text and timing for text-dependent treatments."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "Preserve continuous editorial dialogue/Master Audio when present."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "Compatible decode/proxy/preview/render when needed."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Tracked media generation/preview/transfer only when requested."
         }
-      ]
+      ],
+      "designId": "AV-004-D13",
+      "preview": {
+        "designId": "AV-004-D13",
+        "query": "",
+        "entry": "Open Visual Edit",
+        "scope": "Published prototype, in review"
+      }
     },
     {
       "id": "stage-sound-design",
@@ -2225,7 +2280,7 @@
         "resolve-context",
         "review-gates"
       ],
-      "scope": "Three alternatives, native edit, readback/reconciliation, human acceptance before final application; actual acceptance disabled.",
+      "scope": "Three alternatives, native edit, readback/reconciliation, human acceptance before final application; actual acceptance disabled. Explicit choice, exact review and independently verified incorporation; no inference from deleted alternatives.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -2256,12 +2311,12 @@
       "parent": "stage-visual-edit",
       "title": "Treatments & previews",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "visual-production",
         "review-gates"
       ],
-      "scope": "Card/interval treatments, layers, previews and approval.",
+      "scope": "Full Card, Context, Entire Project; layered treatments and versions, exact preview and approval; actual render and acceptance pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "visual-production",
@@ -2273,7 +2328,14 @@
           "kind": "conditional",
           "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
         }
-      ]
+      ],
+      "designId": "AV-004-D13",
+      "preview": {
+        "designId": "AV-004-D13",
+        "query": "",
+        "entry": "Visual Edit → Treatments",
+        "scope": "Internal view in review"
+      }
     },
     {
       "id": "stage-sound-design-sound-timeline-and-review",
@@ -5424,6 +5486,36 @@
       "to": "stage-final-assembly",
       "type": "uses",
       "note": "Accepted reconciled hook applied to designated final working copy, not original."
+    },
+    {
+      "from": "stage-hook-studio",
+      "to": "stage-visual-edit",
+      "type": "opens",
+      "note": "When applicable, handoff includes accepted and applied/verified chosen hook with updated temporal map; independent preparation remains accessible."
+    },
+    {
+      "from": "stage-visual-edit",
+      "to": "tool-layout-composer",
+      "type": "uses",
+      "note": "Shared layout operations."
+    },
+    {
+      "from": "stage-visual-edit",
+      "to": "library-visual",
+      "type": "uses",
+      "note": "Discovery/reuse/collections by reference."
+    },
+    {
+      "from": "stage-visual-edit",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Existing authorized resource selection."
+    },
+    {
+      "from": "stage-visual-edit",
+      "to": "stage-sound-design",
+      "type": "opens",
+      "note": "Actual applicable visual or editorial base; independent optional stages."
     }
   ],
   "routes": [
