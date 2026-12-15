@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.0",
+  "version": "1.1",
   "updated": "2026-12-15",
-  "sourceCommit": "4648a5371ab8c5f14cb9dc79dca5458d0371f200",
+  "sourceCommit": "0cd1a5908c9c0cc9d89a2c9f2cdbea02bd0582ff",
   "currentNode": "project-overview",
   "rootIds": [
     "home",
@@ -26,7 +26,7 @@
   "capabilities": [
     {
       "id": "project-records",
-      "description": "Project, piece and revision identity; independent state, last valid workspace and source relationships.",
+      "description": "Project, piece and revision identity; independent state, last valid workspace and source relationships. Media-neutral piece identity and exact revision context across views; UI labels do not restrict deliverable types.",
       "technicalStatus": "not-assessed-in-design-map"
     },
     {
@@ -144,7 +144,24 @@
         "query": "",
         "entry": "Open design",
         "scope": "Published design"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to Home's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Home's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "projects",
@@ -164,7 +181,24 @@
         "query": "",
         "entry": "Open design",
         "scope": "Published design"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to Projects's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "tools",
@@ -183,7 +217,19 @@
         "query": "",
         "entry": "Open design",
         "scope": "Published design"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "engine-registry",
+          "kind": "required",
+          "scope": "Core to Tools's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        }
+      ]
     },
     {
       "id": "libraries",
@@ -197,13 +243,30 @@
         "media-reference"
       ],
       "designId": "AV-004-D06",
-      "scope": "Approved catalog of six libraries.",
+      "scope": "Approved catalog of six libraries. Includes the future Initial Library Consolidation process across the existing six libraries; this is a cross-library operation, not a seventh library or horizontal section.",
       "preview": {
         "designId": "AV-004-D06",
         "query": "",
         "entry": "Open design",
         "scope": "Published design"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Libraries's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "data",
@@ -223,7 +286,24 @@
         "query": "",
         "entry": "Open design",
         "scope": "Published design"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "engine-registry",
+          "kind": "required",
+          "scope": "Core to Data's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        }
+      ]
     },
     {
       "id": "guide",
@@ -242,7 +322,19 @@
         "query": "",
         "entry": "Open design",
         "scope": "Published design"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "guide-content",
+          "kind": "required",
+          "scope": "Core to Studio Guide's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        }
+      ]
     },
     {
       "id": "formats",
@@ -260,7 +352,14 @@
         "query": "",
         "entry": "Open Home → Production Formats",
         "scope": "Seven baseline format cards and configuration entry."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Production Formats's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "new-project",
@@ -280,11 +379,28 @@
         "query": "new=1",
         "entry": "Open New Project",
         "scope": "Shared approved creation dialog."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to New Project's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to New Project's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "format-builder",
-      "parent": "home",
+      "parent": "formats",
       "title": "Production Format Builder",
       "kind": "component",
       "status": "catalog",
@@ -299,7 +415,19 @@
         "query": "editor=format&target=music",
         "entry": "Open Format Builder (Music Video example)",
         "scope": "Shared editor used for format, preset and piece/project configuration."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Production Format Builder's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "engine-registry",
+          "kind": "conditional",
+          "scope": "When associating or discovering supported capabilities, not a prerequisite to opening or editing the format."
+        }
+      ]
     },
     {
       "id": "default-workflow",
@@ -317,7 +445,14 @@
         "query": "",
         "entry": "Open Home → Default Workflow",
         "scope": "Approved selector; detailed routes are not new screens."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Default Workflow's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "recent-projects",
@@ -336,7 +471,19 @@
         "query": "",
         "entry": "Open Home → Recent Projects",
         "scope": "Approved multipiece cards and filters."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to Recent Projects's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "project-overview",
@@ -352,13 +499,40 @@
         "brand-context"
       ],
       "designId": "AV-004-D09",
-      "scope": "Full desktop overview in review. Home/Projects currently use earlier approved entry preview; connect to new workspace after approval.",
+      "scope": "Full desktop overview in review. Home/Projects currently use earlier approved entry preview; connect to new workspace after approval. One shared projectId / pieceId / revisionId context, with revisionId absent until a revision exists; exact source and delivery references preserve that identity. Piece is a media-neutral production unit (video, audio, image or other supported deliverable); Videos is the current video-focused presentation, not a storage or API type restriction. No compulsory main piece, no new format or screen.",
       "preview": {
         "designId": "AV-004-D09",
         "query": "",
         "entry": "Open design",
         "scope": "Published design"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to Project Overview's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When reading or editing a selected piece's workflow; opening the overview does not require all workflows ready."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When viewing or reusing a source/master reference; missing media remains visible without blocking the overview."
+        },
+        {
+          "capabilityId": "delivery-records",
+          "kind": "conditional",
+          "scope": "When viewing a delivery or reusing an approved revision; planned pieces may have none."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "overview-videos",
@@ -370,13 +544,20 @@
         "project-records"
       ],
       "designId": "AV-004-D09",
-      "scope": "Part of the same overview prototype; not a separate design.",
+      "scope": "Part of the same overview prototype; not a separate design. Uses the same project/piece/revision identity contract. Video-focused UI, not a type restriction.",
       "preview": {
         "designId": "AV-004-D09",
         "query": "",
         "entry": "Open Project Overview → Videos",
         "scope": "Part of the same overview prototype; not a separate design."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to Videos's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "overview-new-video",
@@ -390,13 +571,30 @@
         "media-reference"
       ],
       "designId": "AV-004-D09",
-      "scope": "Part of the same overview prototype; not a separate design.",
+      "scope": "Part of the same overview prototype; not a separate design. Uses the same project/piece/revision identity contract. Blank or derived creation preserves media-neutral piece identity; no existing revision required for blank.",
       "preview": {
         "designId": "AV-004-D09",
         "query": "",
         "entry": "Open Project Overview → New Video",
         "scope": "Part of the same overview prototype; not a separate design."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to New Video's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to New Video's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "For derived/variant source references or selected shared assets; blank creation needs no existing master."
+        }
+      ]
     },
     {
       "id": "overview-shared",
@@ -410,13 +608,30 @@
         "resource-access"
       ],
       "designId": "AV-004-D09",
-      "scope": "Part of the same overview prototype; not a separate design.",
+      "scope": "Part of the same overview prototype; not a separate design. Uses the same project/piece/revision identity contract. Project-scoped resources or exact piece/revision references; no independent resource registry.",
       "preview": {
         "designId": "AV-004-D09",
         "query": "",
         "entry": "Open Project Overview → Shared Resources",
         "scope": "Part of the same overview prototype; not a separate design."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "conditional",
+          "scope": "When browsing or choosing library resources; project-scoped sources need not be library assets."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Core to Shared Resources's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Only when accessing the underlying file, previewing it or selecting a location; metadata and unavailable references remain visible."
+        }
+      ]
     },
     {
       "id": "overview-deliveries",
@@ -429,13 +644,25 @@
         "media-reference"
       ],
       "designId": "AV-004-D09",
-      "scope": "Part of the same overview prototype; not a separate design.",
+      "scope": "Part of the same overview prototype; not a separate design. Uses the same project/piece/revision identity contract. Aggregated view of exact piece/revision deliveries; no separate delivery registry.",
       "preview": {
         "designId": "AV-004-D09",
         "query": "",
         "entry": "Open Project Overview → Deliveries",
         "scope": "Part of the same overview prototype; not a separate design."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "delivery-records",
+          "kind": "required",
+          "scope": "Core to Deliveries's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Core to Deliveries's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "project-start",
@@ -450,13 +677,40 @@
         "media-reference",
         "brand-context"
       ],
-      "scope": "Approved entry preview; full source setup, identity, readiness and workflow workspace still to design.",
+      "scope": "Approved entry preview; full source setup, identity, readiness and workflow workspace still to design. Retains the shared projectId / pieceId / revisionId context; media-specific fields only when applicable.",
       "preview": {
         "designId": "AV-004-D04",
         "query": "new=1",
         "entry": "Open New Project → Continue to Project Start",
         "scope": "Entry preview only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to Project Start's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Project Start's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "conditional",
+          "scope": "When a brand/series or branded asset is selected; unassigned remains valid."
+        }
+      ]
     },
     {
       "id": "project-workflow",
@@ -476,7 +730,24 @@
         "query": "new=1",
         "entry": "New Project → Continue → Edit Project Workflow",
         "scope": "Approved shared editor entry; full pinned workspace integration pending."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Edit Project Workflow's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to Edit Project Workflow's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        }
+      ]
     },
     {
       "id": "project-sources",
@@ -490,7 +761,29 @@
         "brand-context",
         "asset-catalog"
       ],
-      "scope": "Complete Project Start source and resource selection; reuse common selector."
+      "scope": "Complete Project Start source and resource selection; reuse common selector.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "required",
+          "scope": "Core to Sources & Resources's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Core to Sources & Resources's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "conditional",
+          "scope": "When browsing, reusing, registering or classifying library resources."
+        }
+      ]
     },
     {
       "id": "production-workspaces",
@@ -503,7 +796,24 @@
         "project-records",
         "review-gates"
       ],
-      "scope": "Dynamic navigation uses the selected format/preset/piece snapshot. Stages below are shared where appropriate, not a single mandatory sequence."
+      "scope": "Dynamic navigation uses the selected format/preset/piece snapshot. Stages below are shared where appropriate, not a single mandatory sequence.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Production Workspaces's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to Production Workspaces's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        }
+      ]
     },
     {
       "id": "stage-multicam-edit",
@@ -521,7 +831,49 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to Multicam Edit's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Multicam Edit's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Multicam Edit's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Multicam Edit's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-hook-studio",
@@ -537,7 +889,39 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Hook Studio's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-visual-edit",
@@ -553,7 +937,39 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Visual Edit's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-sound-design",
@@ -570,7 +986,44 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Sound Design's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-delivery",
@@ -585,10 +1038,46 @@
         "media-reference",
         "resource-access",
         "review-gates",
-        "transcription",
-        "media-reference"
+        "transcription"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "delivery-records",
+          "kind": "required",
+          "scope": "Core to Delivery's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When reading the exact master or writing/delivering to an authorized destination."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Before MASTER OK or release when required; do not approve automatically."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "Only when subtitles, transcription or language variants are requested or required for this deliverable."
+        }
+      ]
     },
     {
       "id": "stage-content-analysis",
@@ -603,7 +1092,34 @@
         "transcription",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Content Analysis's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "When speech/lyrics, transcription, alignment, translation or subtitles are applicable; never require subtitles on every deliverable."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-summary-storyboard",
@@ -619,7 +1135,39 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Summary Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-rough-cut",
@@ -635,7 +1183,39 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Rough Cut's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to Rough Cut's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-storyboard",
@@ -652,7 +1232,44 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When creating/reviewing/reconciling the native timeline; independent draft editing remains possible."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "When speech-based source or reviewed dialogue is applicable; silent work need not transcribe."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-audio-and-content-analysis",
@@ -668,7 +1285,39 @@
         "audio-processing",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Audio & Content Analysis's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "When speech/lyrics, transcription, alignment, translation or subtitles are applicable; never require subtitles on every deliverable."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Audio & Content Analysis's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-visual-storyboard",
@@ -683,7 +1332,34 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Visual Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Visual Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-visual-production",
@@ -698,7 +1374,34 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Visual Production's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-music-analysis",
@@ -712,7 +1415,29 @@
         "audio-processing",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Music Analysis's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-narrative-storyboard",
@@ -727,7 +1452,34 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Narrative Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "conditional",
+          "scope": "When creating, adapting, composing or previewing visual assets."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-visual-concept",
@@ -742,7 +1494,34 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Visual Concept's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-visual-collections",
@@ -757,7 +1536,34 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "conditional",
+          "scope": "When creating, adapting, composing or previewing visual assets."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Visual Collections's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-lyrics-synchronization",
@@ -773,7 +1579,39 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Lyrics Synchronization's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "required",
+          "scope": "Core to Lyrics Synchronization's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "conditional",
+          "scope": "When creating, adapting, composing or previewing visual assets."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-visual-composition",
@@ -788,7 +1626,34 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Visual Composition's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-creative-development",
@@ -804,7 +1669,39 @@
         "audio-processing",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Creative Development's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Creative Development's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-presentation-and-branding",
@@ -819,7 +1716,34 @@
         "brand-context",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Presentation & Branding's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-final-assembly",
@@ -835,7 +1759,39 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        },
+        {
+          "capabilityId": "delivery-records",
+          "kind": "required",
+          "scope": "Core to Final Assembly's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-visual-collection",
@@ -850,7 +1806,34 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "When working in project/piece context, or reading/writing a specific production."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Visual Collection's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "conditional",
+          "scope": "When creating, adapting, composing or previewing visual assets."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "stage-storyboard-original-sources",
@@ -862,7 +1845,19 @@
         "media-reference",
         "transcription"
       ],
-      "scope": "Original media and transcripts; no new copy required."
+      "scope": "Original media and transcripts; no new copy required.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Core to Original Sources's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "When speech/lyrics, transcription, alignment, translation or subtitles are applicable; never require subtitles on every deliverable."
+        }
+      ]
     },
     {
       "id": "stage-storyboard-ai-storyboard-draft",
@@ -873,7 +1868,14 @@
       "requires": [
         "editorial"
       ],
-      "scope": "Cards, source segments, IN/OUT, Full Block / By Segment, reversible revisions."
+      "scope": "Cards, source segments, IN/OUT, Full Block / By Segment, reversible revisions.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to AI Storyboard · Draft's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-storyboard-rough-cut-resolve-review",
@@ -886,7 +1888,24 @@
         "editorial",
         "review-gates"
       ],
-      "scope": "Editable timeline, optional Playback Preparation, actual audiovisual review."
+      "scope": "Editable timeline, optional Playback Preparation, actual audiovisual review.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to Rough Cut / Resolve review's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Rough Cut / Resolve review's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "required",
+          "scope": "Core to Rough Cut / Resolve review's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-storyboard-reviewed-storyboard",
@@ -898,7 +1917,19 @@
         "editorial",
         "resolve-context"
       ],
-      "scope": "Independent reviewed version; Full Card, history and reconciliation."
+      "scope": "Independent reviewed version; Full Card, history and reconciliation.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Reviewed Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to Reviewed Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-storyboard-reviewed-transcript",
@@ -910,7 +1941,19 @@
         "transcription",
         "review-gates"
       ],
-      "scope": "Actual edited audio, card-linked review and explicit acceptance."
+      "scope": "Actual edited audio, card-linked review and explicit acceptance.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "transcription",
+          "kind": "required",
+          "scope": "Core to Reviewed Transcript's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "required",
+          "scope": "Core to Reviewed Transcript's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-storyboard-editorial-lock",
@@ -921,7 +1964,14 @@
       "requires": [
         "review-gates"
       ],
-      "scope": "Explicit exact-version gate; not bypassed by Automatic or Disabled."
+      "scope": "Explicit exact-version gate; not bypassed by Automatic or Disabled.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "review-gates",
+          "kind": "required",
+          "scope": "Core to Editorial Lock's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-multicam-edit-source-roles-and-synchronization",
@@ -933,7 +1983,19 @@
         "resolve-context",
         "audio-processing"
       ],
-      "scope": "Source identity and actual sync."
+      "scope": "Source identity and actual sync.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to Source roles & synchronization's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Source roles & synchronization's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-multicam-edit-layout-and-framing",
@@ -945,7 +2007,19 @@
         "visual-production",
         "resolve-context"
       ],
-      "scope": "Native layout intervals and framing."
+      "scope": "Native layout intervals and framing.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Layout & framing's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to Layout & framing's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-multicam-edit-01-interview-ok",
@@ -957,7 +2031,19 @@
         "review-gates",
         "resolve-context"
       ],
-      "scope": "Human audiovisual acceptance before hook."
+      "scope": "Human audiovisual acceptance before hook.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "review-gates",
+          "kind": "required",
+          "scope": "Core to 01_INTERVIEW OK's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to 01_INTERVIEW OK's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-hook-studio-hook-alternatives-and-resolve-review",
@@ -970,7 +2056,24 @@
         "resolve-context",
         "review-gates"
       ],
-      "scope": "Editable alternatives, actual cut reconciliation and human acceptance."
+      "scope": "Editable alternatives, actual cut reconciliation and human acceptance.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Hook alternatives & Resolve review's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to Hook alternatives & Resolve review's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "required",
+          "scope": "Core to Hook alternatives & Resolve review's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-visual-edit-treatments-and-previews",
@@ -982,7 +2085,19 @@
         "visual-production",
         "review-gates"
       ],
-      "scope": "Card/interval treatments, layers, previews and approval."
+      "scope": "Card/interval treatments, layers, previews and approval.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Treatments & previews's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        }
+      ]
     },
     {
       "id": "stage-sound-design-sound-timeline-and-review",
@@ -994,7 +2109,19 @@
         "audio-processing",
         "review-gates"
       ],
-      "scope": "Position, trim, volume, fades, listening and transfer."
+      "scope": "Position, trim, volume, fades, listening and transfer.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Sound Timeline & Review's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        }
+      ]
     },
     {
       "id": "stage-delivery-master-and-qa",
@@ -1006,7 +2133,19 @@
         "delivery-records",
         "review-gates"
       ],
-      "scope": "Exact revision, MASTER OK and render verification."
+      "scope": "Exact revision, MASTER OK and render verification.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "delivery-records",
+          "kind": "required",
+          "scope": "Core to Master & QA's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "required",
+          "scope": "Core to Master & QA's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-delivery-subtitles-en-es",
@@ -1018,7 +2157,19 @@
         "transcription",
         "media-reference"
       ],
-      "scope": "Optional exact-master subtitle references."
+      "scope": "Optional exact-master subtitle references.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "transcription",
+          "kind": "required",
+          "scope": "Core to Subtitles EN / ES's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Core to Subtitles EN / ES's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "stage-delivery-destinations-and-receipts",
@@ -1031,7 +2182,24 @@
         "resource-access",
         "jobs"
       ],
-      "scope": "Authorized destinations and verification."
+      "scope": "Authorized destinations and verification.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "delivery-records",
+          "kind": "required",
+          "scope": "Core to Destinations & receipts's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "required",
+          "scope": "Core to Destinations & receipts's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        }
+      ]
     },
     {
       "id": "format-multicam",
@@ -1049,7 +2217,14 @@
         "query": "editor=format&target=multicam",
         "entry": "Open format editor",
         "scope": "Approved default format configuration; not a completed production workspace."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Multicam Interview's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "format-summary",
@@ -1067,7 +2242,14 @@
         "query": "editor=format&target=summary",
         "entry": "Open format editor",
         "scope": "Approved default format configuration; not a completed production workspace."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Video Summary's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "format-editorial",
@@ -1085,7 +2267,14 @@
         "query": "editor=format&target=editorial",
         "entry": "Open format editor",
         "scope": "Approved default format configuration; not a completed production workspace."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Editorial Video's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "format-audio",
@@ -1103,7 +2292,14 @@
         "query": "editor=format&target=audio",
         "entry": "Open format editor",
         "scope": "Approved default format configuration; not a completed production workspace."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Audio to Video's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "format-music",
@@ -1121,7 +2317,14 @@
         "query": "editor=format&target=music",
         "entry": "Open format editor",
         "scope": "Approved default format configuration; not a completed production workspace."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Music Video's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "format-music-cinematic",
@@ -1140,7 +2343,19 @@
         "query": "new=1&format=music",
         "entry": "Open Music Video → select Cinematic Music Video",
         "scope": "Approved creative approach entry; select approach in dialog."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Cinematic Music Video's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "When audio exists or the selected operation needs audio analysis, synchronization, separation or sound design."
+        }
+      ]
     },
     {
       "id": "format-music-thematic",
@@ -1159,7 +2374,19 @@
         "query": "new=1&format=music",
         "entry": "Open Music Video → select Thematic Music Video",
         "scope": "Approved creative approach entry; select approach in dialog."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Thematic Music Video's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "When audio exists or the selected operation needs audio analysis, synchronization, separation or sound design."
+        }
+      ]
     },
     {
       "id": "format-music-lyric",
@@ -1178,7 +2405,19 @@
         "query": "new=1&format=music",
         "entry": "Open Music Video → select Lyric Video",
         "scope": "Approved creative approach entry; select approach in dialog."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Lyric Video's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "When audio exists or the selected operation needs audio analysis, synchronization, separation or sound design."
+        }
+      ]
     },
     {
       "id": "format-music-hybrid",
@@ -1197,7 +2436,19 @@
         "query": "new=1&format=music",
         "entry": "Open Music Video → select Hybrid Music Video",
         "scope": "Approved creative approach entry; select approach in dialog."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Hybrid Music Video's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "When audio exists or the selected operation needs audio analysis, synchronization, separation or sound design."
+        }
+      ]
     },
     {
       "id": "format-featured",
@@ -1215,7 +2466,14 @@
         "query": "editor=format&target=featured",
         "entry": "Open format editor",
         "scope": "Approved default format configuration; not a completed production workspace."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Featured Content's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "format-showcase",
@@ -1233,7 +2491,14 @@
         "query": "editor=format&target=showcase",
         "entry": "Open format editor",
         "scope": "Approved default format configuration; not a completed production workspace."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Image Showcase's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-family-content",
@@ -1251,7 +2516,14 @@
         "query": "",
         "entry": "Open Tools → Content Tools",
         "scope": "Approved catalog grouping; tool workspaces are separate."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "engine-registry",
+          "kind": "required",
+          "scope": "Core to Content Tools's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-content-research",
@@ -1272,7 +2544,34 @@
         "query": "tool=0",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Content Research's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "tool-script-and-narrative",
@@ -1292,7 +2591,29 @@
         "query": "tool=1",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Script & Narrative's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-cut-editor",
@@ -1313,7 +2634,34 @@
         "query": "tool=2",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Cut Editor's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        }
+      ]
     },
     {
       "id": "tool-hook-studio",
@@ -1335,7 +2683,39 @@
         "query": "tool=3",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Hook Studio's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+        }
+      ]
     },
     {
       "id": "tool-visual-storyboard",
@@ -1356,7 +2736,34 @@
         "query": "tool=16",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Visual Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Visual Storyboard's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-family-layout",
@@ -1374,7 +2781,14 @@
         "query": "",
         "entry": "Open Tools → Layout Tools",
         "scope": "Approved catalog grouping; tool workspaces are separate."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "engine-registry",
+          "kind": "required",
+          "scope": "Core to Layout Tools's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-multicam-editor",
@@ -1396,7 +2810,39 @@
         "query": "tool=4",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "required",
+          "scope": "Core to Multicam Editor's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Multicam Editor's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Core to Multicam Editor's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-aspect-ratio-adapter",
@@ -1417,7 +2863,34 @@
         "query": "tool=5",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Aspect Ratio Adapter's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "When inspecting, previewing, converting, rendering or repairing actual media."
+        }
+      ]
     },
     {
       "id": "tool-layout-composer",
@@ -1438,7 +2911,34 @@
         "query": "tool=6",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Layout Composer's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        }
+      ]
     },
     {
       "id": "tool-auto-reframe",
@@ -1459,7 +2959,34 @@
         "query": "tool=7",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Auto Reframe's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        }
+      ]
     },
     {
       "id": "tool-image-sequence-composer",
@@ -1481,7 +3008,39 @@
         "query": "tool=17",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Image Sequence Composer's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "When inspecting, previewing, converting, rendering or repairing actual media."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "tool-family-visual",
@@ -1499,7 +3058,14 @@
         "query": "",
         "entry": "Open Tools → Visual Tools",
         "scope": "Approved catalog grouping; tool workspaces are separate."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "engine-registry",
+          "kind": "required",
+          "scope": "Core to Visual Tools's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-generate-b-roll",
@@ -1520,7 +3086,34 @@
         "query": "tool=8",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Generate B-roll's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "tool-graphics-static-motion",
@@ -1541,7 +3134,34 @@
         "query": "tool=9",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Graphics Static/Motion's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "tool-reframe-content",
@@ -1562,7 +3182,34 @@
         "query": "tool=10",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Reframe + Content's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        }
+      ]
     },
     {
       "id": "tool-music-visual-composer",
@@ -1584,7 +3231,39 @@
         "query": "tool=18",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Music Visual Composer's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Music Visual Composer's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "tool-audio-visualizer",
@@ -1605,7 +3284,34 @@
         "query": "tool=19",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Audio Visualizer's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Core to Audio Visualizer's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-family-audio",
@@ -1623,7 +3329,14 @@
         "query": "",
         "entry": "Open Tools → Audio Tools",
         "scope": "Approved catalog grouping; tool workspaces are separate."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "engine-registry",
+          "kind": "required",
+          "scope": "Core to Audio Tools's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-sound-design",
@@ -1645,7 +3358,39 @@
         "query": "tool=11",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Sound Design's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+        }
+      ]
     },
     {
       "id": "tool-music-analyzer",
@@ -1665,7 +3410,29 @@
         "query": "tool=20",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Music Analyzer's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-audio-replace-and-sync",
@@ -1686,7 +3453,34 @@
         "query": "tool=21",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Audio Replace & Sync's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "required",
+          "scope": "Core to Audio Replace & Sync's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-audio-separation",
@@ -1706,7 +3500,29 @@
         "query": "tool=13",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Audio Separation's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-family-media",
@@ -1724,7 +3540,14 @@
         "query": "",
         "entry": "Open Tools → Media & Delivery Tools",
         "scope": "Approved catalog grouping; tool workspaces are separate."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "engine-registry",
+          "kind": "required",
+          "scope": "Core to Media & Delivery Tools's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-subtitles",
@@ -1745,7 +3568,34 @@
         "query": "tool=12",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "required",
+          "scope": "Core to Subtitles's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "When inspecting, previewing, converting, rendering or repairing actual media."
+        }
+      ]
     },
     {
       "id": "tool-media-converter",
@@ -1765,7 +3615,29 @@
         "query": "tool=14",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "required",
+          "scope": "Core to Media Converter's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "tool-video-patcher",
@@ -1786,7 +3658,34 @@
         "query": "tool=15",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "required",
+          "scope": "Core to Video Patcher's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "delivery-records",
+          "kind": "conditional",
+          "scope": "When repairing a master in an existing delivery context; preserve original and register revision explicitly."
+        }
+      ]
     },
     {
       "id": "tool-delivery-manager",
@@ -1799,7 +3698,6 @@
         "media-reference",
         "jobs",
         "delivery-records",
-        "jobs",
         "media-processing"
       ],
       "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
@@ -1808,7 +3706,34 @@
         "query": "tool=22",
         "entry": "Open existing tool catalog detail",
         "scope": "Catalog detail only"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an actual render, transfer or asynchronous delivery is initiated."
+        },
+        {
+          "capabilityId": "delivery-records",
+          "kind": "required",
+          "scope": "Core to Delivery Manager's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "Only for requested media preparation/validation, not every delivery record."
+        }
+      ]
     },
     {
       "id": "library-templates",
@@ -1828,7 +3753,29 @@
         "query": "library=templates",
         "entry": "Open existing library view",
         "scope": "Current preview, not full interior"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Templates & Presets's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Templates & Presets's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "library-brand",
@@ -1848,7 +3795,29 @@
         "query": "library=brand",
         "entry": "Open existing library view",
         "scope": "Current preview, not full interior"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "required",
+          "scope": "Core to Brand Library's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Brand Library's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "library-visual",
@@ -1868,7 +3837,29 @@
         "query": "library=visual",
         "entry": "Open existing library view",
         "scope": "Current preview, not full interior"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Visual Library's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "library-graphics",
@@ -1888,7 +3879,29 @@
         "query": "library=graphics",
         "entry": "Open existing library view",
         "scope": "Current preview, not full interior"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Graphics Library's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "library-sound",
@@ -1908,7 +3921,29 @@
         "query": "library=sound",
         "entry": "Open existing library view",
         "scope": "Current preview, not full interior"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Sound Library's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "library-skills",
@@ -1928,7 +3963,29 @@
         "query": "library=skills",
         "entry": "Open existing library view",
         "scope": "Current preview, not full interior"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Skills Library's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "engine-registry",
+          "kind": "conditional",
+          "scope": "When discovering or selecting an actual engine/capability or displaying its availability."
+        }
+      ]
     },
     {
       "id": "workflow-presets",
@@ -1947,7 +4004,19 @@
         "query": "library=templates",
         "entry": "Open Templates & Presets → Workflow Presets",
         "scope": "Approved preset entry and shared editor."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Core to Workflow Presets's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        }
+      ]
     },
     {
       "id": "living-collections",
@@ -1960,7 +4029,24 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "Use / expand / new collection; reuse, adapt and create from reference; full DAM interior pending."
+      "scope": "Use / expand / new collection; reuse, adapt and create from reference; full DAM interior pending.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Living Collections's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "optional",
+          "scope": "Optional enhancement; not a prerequisite for independent work."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "visual-browse",
@@ -1972,7 +4058,19 @@
         "asset-catalog",
         "media-processing"
       ],
-      "scope": "Thumbnails, footage preview, filters and discovery."
+      "scope": "Thumbnails, footage preview, filters and discovery.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Browse & preview's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "When inspecting, previewing, converting, rendering or repairing actual media."
+        }
+      ]
     },
     {
       "id": "sound-browse",
@@ -1984,7 +4082,19 @@
         "asset-catalog",
         "audio-processing"
       ],
-      "scope": "Immediate listening, families, notes, hits, pads, melodies, music and SFX."
+      "scope": "Immediate listening, families, notes, hits, pads, melodies, music and SFX.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to Browse & listen's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Core to Browse & listen's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "data-files",
@@ -2005,7 +4115,29 @@
         "query": "area=files",
         "entry": "Open File Manager",
         "scope": "Approved File Manager preview, not real filesystem operations."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "required",
+          "scope": "Core to File Manager's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Core to File Manager's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "When inspecting, previewing, converting, rendering or repairing actual media."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        }
+      ]
     },
     {
       "id": "data-jobs",
@@ -2024,7 +4156,19 @@
         "query": "area=jobs",
         "entry": "Open Jobs & Transfers",
         "scope": "Approved overview/initial detail; deeper interactions only as required."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "jobs",
+          "kind": "required",
+          "scope": "Core to Jobs & Transfers's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        }
+      ]
     },
     {
       "id": "data-integrations",
@@ -2043,7 +4187,19 @@
         "query": "area=integrations",
         "entry": "Open Integrations",
         "scope": "Approved overview/initial detail; deeper interactions only as required."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "provider-auth",
+          "kind": "required",
+          "scope": "Core to Integrations's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "engine-registry",
+          "kind": "conditional",
+          "scope": "When discovering or selecting an actual engine/capability or displaying its availability."
+        }
+      ]
     },
     {
       "id": "data-engines",
@@ -2061,7 +4217,14 @@
         "query": "area=engines",
         "entry": "Open Engines & Services",
         "scope": "Approved overview/initial detail; deeper interactions only as required."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "engine-registry",
+          "kind": "required",
+          "scope": "Core to Engines & Services's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "data-agents",
@@ -2080,7 +4243,19 @@
         "query": "area=agents",
         "entry": "Open Agent Control",
         "scope": "Approved overview/initial detail; deeper interactions only as required."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "agent-control",
+          "kind": "required",
+          "scope": "Core to Agent Control's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "engine-registry",
+          "kind": "conditional",
+          "scope": "When discovering or selecting an actual engine/capability or displaying its availability."
+        }
+      ]
     },
     {
       "id": "data-system",
@@ -2099,7 +4274,19 @@
         "query": "area=system",
         "entry": "Open System & Diagnostics",
         "scope": "Approved overview/initial detail; deeper interactions only as required."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "maintenance",
+          "kind": "required",
+          "scope": "Core to System & Diagnostics's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        }
+      ]
     },
     {
       "id": "storage-locations",
@@ -2118,7 +4305,19 @@
         "query": "area=files",
         "entry": "File Manager → Storage Locations",
         "scope": "Approved registry example and Add Storage Location; no actual authorization."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "required",
+          "scope": "Core to Storage Locations's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "When a selected provider/location requires authorization; use effective access and do not demand unrelated provider connections."
+        }
+      ]
     },
     {
       "id": "resource-selector",
@@ -2138,7 +4337,24 @@
         "query": "area=files",
         "entry": "File Manager → Select source / destination",
         "scope": "Approved shared component preview."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "resource-access",
+          "kind": "required",
+          "scope": "Core to Universal Resource Selector's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "When a selected provider/location requires authorization; use effective access and do not demand unrelated provider connections."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+        }
+      ]
     },
     {
       "id": "persistent-refs",
@@ -2157,7 +4373,19 @@
         "query": "area=files",
         "entry": "File Manager → Relink reference",
         "scope": "Approved reference/relink example, no actual file changes."
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Core to Persistent Media References's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        }
+      ]
     },
     {
       "id": "user-guide",
@@ -2174,7 +4402,14 @@
         "query": "chapter=welcome",
         "entry": "Open existing guide",
         "scope": "Current content reference"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "guide-content",
+          "kind": "required",
+          "scope": "Core to User Guide's stated function; apply to the particular operation, not a global execution gate."
+        }
+      ]
     },
     {
       "id": "my-project",
@@ -2193,7 +4428,86 @@
         "query": "view=project",
         "entry": "Open My Project",
         "scope": "Current preview"
-      }
+      },
+      "dependencyRequirements": [
+        {
+          "capabilityId": "guide-content",
+          "kind": "required",
+          "scope": "Core to My Project's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Core to My Project's stated function; apply to the particular operation, not a global execution gate."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+        }
+      ]
+    },
+    {
+      "id": "initial-library-consolidation",
+      "parent": "libraries",
+      "title": "Initial Library Consolidation",
+      "kind": "future cross-library process",
+      "status": "pending",
+      "requires": [
+        "asset-catalog",
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "media-processing",
+        "provider-auth",
+        "maintenance"
+      ],
+      "scope": "Future controlled discovery, inventory/import, safe deduplication (distinguish backups), visual/semantic/technical tagging, provenance/licensing, consolidation to authorized master locations and publication of references across the six libraries. Preserve existing project references and legitimate backup copies; no scan, move, deletion, import or implementation now. Not a seventh library or a prerequisite for using existing resources.",
+      "dependencyRequirements": [
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "required",
+          "scope": "Core to the future consolidation process; not a prerequisite for using existing libraries."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Core to the future consolidation process; not a prerequisite for using existing libraries."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "When inspecting, previewing, converting, rendering or repairing actual media."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "When a selected provider/location requires authorization; use effective access and do not demand unrelated provider connections."
+        },
+        {
+          "capabilityId": "maintenance",
+          "kind": "conditional",
+          "scope": "When maintenance, cleanup, backup, diagnostics or recovery is requested."
+        }
+      ],
+      "processSteps": [
+        "Discovery & inventory",
+        "Import / register",
+        "Safe deduplication",
+        "Tagging & classification",
+        "Provenance & licenses",
+        "Consolidate & publish references"
+      ]
     }
   ],
   "edges": [
@@ -2808,6 +5122,60 @@
       "to": "project-overview",
       "type": "uses",
       "note": "Derived project/piece state; no second project record."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "library-templates",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "library-brand",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "library-visual",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "library-graphics",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "library-sound",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "library-skills",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "persistent-refs",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "initial-library-consolidation",
+      "to": "data-jobs",
+      "type": "uses",
+      "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
     }
   ],
   "routes": [
@@ -3331,5 +5699,98 @@
         }
       ]
     }
-  ]
+  ],
+  "identityContract": {
+    "scope": "Project and piece contexts throughout Project Overview, its three views, New Video, Project Start and downstream workspaces.",
+    "keys": [
+      "projectId",
+      "pieceId",
+      "revisionId"
+    ],
+    "pieceType": "Media-neutral; type-specific UI labels and applicable fields; not constrained to video.",
+    "rules": [
+      "projectId identifies the production; pieceId identifies an independent production unit within it; revisionId identifies an immutable revision of that unit when one exists.",
+      "Blank planned pieces need no revision yet; shared resources may be project-scoped; aggregate views may omit piece/revision selection, but individual references resolve exact identity.",
+      "Derived/variant source and each delivery carry exact project/piece/revision references; additional destinations do not create pieces.",
+      "Selection for inspection does not change the last valid workspace; opening a piece does. No approval or master mutation from adding a piece.",
+      "Use the same project-records capability across UI/MCP, no second project registry. No implementation or schema migration authorized."
+    ]
+  },
+  "dependencySemantics": {
+    "schema": "requires remains the stable compatibility list of functional capability IDs. dependencyRequirements classifies every entry exactly once with kind and scope. No entry is a global execution gate.",
+    "kinds": {
+      "required": "Core capability needed to fulfill this node's stated purpose; not a universal runtime prerequisite. Enforce only the specific action's real prerequisites.",
+      "optional": "Available enhancement; omission does not prevent independent work.",
+      "conditional": "Needed only for the stated action or context; no gating when condition is false."
+    },
+    "rule": "Real preflight, permissions, source readiness and explicit human/version gates remain mandatory where applicable. A uses/opens edge is a relationship, never an implicit execution dependency. Automatic does not approve; Disabled cannot bypass a required applicable gate. Technical inventory remains private."
+  },
+  "sharedServicePolicy": {
+    "principle": "One authoritative shared service/capability per responsibility where appropriate; multiple consumers are intended reuse, not duplicated engines. This is a design constraint, not an engine inventory.",
+    "responsibilityBoundaries": [
+      {
+        "nodes": [
+          "tool-cut-editor",
+          "tool-hook-studio",
+          "stage-hook-studio",
+          "stage-storyboard",
+          "stage-rough-cut"
+        ],
+        "rule": "Shared editorial cut and native timeline reconciliation; Hook Studio specializes in alternatives and selection, Storyboard owns narrative/version state, not independent cut engines."
+      },
+      {
+        "nodes": [
+          "tool-layout-composer",
+          "tool-aspect-ratio-adapter",
+          "tool-auto-reframe",
+          "tool-reframe-content",
+          "tool-graphics-static-motion",
+          "stage-visual-edit"
+        ],
+        "rule": "Shared composition/framing/render primitives; layout places sources, ratio adapts framing, auto reframe tracks subjects, reframe+content adds composition, graphics creates reusable graphics; stage coordinates treatments."
+      },
+      {
+        "nodes": [
+          "tool-sound-design",
+          "stage-sound-design",
+          "tool-audio-replace-and-sync",
+          "tool-audio-separation",
+          "tool-music-analyzer",
+          "tool-audio-visualizer"
+        ],
+        "rule": "Shared audio analysis/processing; mixing vs synchronization/remux vs isolation/stems vs analysis vs signal-driven graphics are different responsibilities, not competing engines."
+      },
+      {
+        "nodes": [
+          "tool-subtitles",
+          "stage-delivery-subtitles-en-es",
+          "stage-storyboard-reviewed-transcript"
+        ],
+        "rule": "Shared transcription/translation/alignment, distinct reviewed dialogue vs final-master subtitle context."
+      },
+      {
+        "nodes": [
+          "tool-delivery-manager",
+          "stage-delivery",
+          "overview-deliveries",
+          "tool-video-patcher",
+          "tool-media-converter",
+          "stage-final-assembly"
+        ],
+        "rule": "Shared render/QA/media processing/delivery records; final assembly integrates, delivery coordinates, manager works standalone/contextual, patcher targets intervals, converter handles format/extraction. Overview reads same receipts."
+      },
+      {
+        "nodes": [
+          "library-visual",
+          "library-sound",
+          "living-collections",
+          "resource-selector",
+          "persistent-refs",
+          "initial-library-consolidation"
+        ],
+        "rule": "Shared asset catalog, authorized storage and persistent references; libraries provide discovery/reuse, selector chooses resources, consolidation maintains catalog, no duplicate media or registries."
+      }
+    ],
+    "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."
+  }
 }

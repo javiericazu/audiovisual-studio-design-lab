@@ -16,3 +16,5 @@ This repository is the public design-reference workspace for Audiovisual Studio,
 - See docs/naming-conventions.md and docs/publishing-workflow.md.
 
 - Maintain the Design Lab Architecture Map (architecture-map.html / architecture-map.json) when a design changes the navigation, scope, shared dependencies or current focus. Use catalog status/version for linked approved designs; preserve stable node IDs and distinguish incomplete interior scope. Conceptual capability IDs are not verified technical operations. See docs/architecture-map.md. No separate approval ledger, no private inventory data in this public map.
+
+- Preserve the 20 shared functional capability IDs and classify each node.requires entry once in dependencyRequirements (required/optional/conditional with scope). Neither a requires list nor an edge is an automatic execution gate. Respect media-neutral project/piece/revision identity and shared-service boundaries; refine at the affected interior, not by creating another engine or expanding scope. Initial Library Consolidation is future cross-library work, not a seventh library. Keep technical inventory private.
