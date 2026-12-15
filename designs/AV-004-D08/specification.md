@@ -1,5 +1,5 @@
 # AV-004-D08 · Studio Guide — Living User Documentation
-Version 0.3 · In review · 2026-12-14 · Parent AV-004
+Version 0.3 · Approved · 2026-12-14 · Parent AV-004
 
 ## Approved concept
 Preserve the existing Studio Guide and editable revision/history/restore capabilities. Reorganize practical English documentation around the approved horizontal architecture and production phases. Do not replace the real guide with these sample articles. Reconcile existing operational content in implementation, preserving stable references and history.
@@ -27,3 +27,6 @@ Featured Content replaces Featured Presentation, Production Format Builder termi
 
 ## Desktop First refinement · 0.3
 User approved desktop-first layout after reviewing the narrow New Music Video Project dialog. Legacy generic max-width 460px constrained work dialogs. Shared CSS now defines responsive desktop work/config/resource widths, preserves compact confirmations. New Project uses four columns when desktop viewport allows, four Music approaches side by side, a single concise Master Audio explanation, expandable extra details, visible footer actions with body-only scroll when needed. Project Overview and storage config use available width; resource selector widened; Guide edit/history width only (full guide content revision remains deferred). Workflow config, permissions, catalogs and prior approved visual foundation unchanged. Design preview only, visual acceptance pending.
+
+## First horizontal layer approval · 2026-12-15
+The user explicitly confirmed having reviewed and approved the entire first horizontal layer. Approved existing prototype baseline: 0.3, exact source commit 5076c4db1e993c890f2c5ce911ed9ecddf83eb8b. Acceptance covers the published first-depth screen and the existing entry components; it does not assert exhaustive runtime testing, implementation, or completion of deeper workspaces. Guide structure approved; full article and My Project content alignment remains deferred to the final Design Freeze pass. No prototype or workflow configuration changed by this approval record.

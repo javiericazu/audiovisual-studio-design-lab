@@ -1,5 +1,5 @@
 # AV-004-D07 · Data — Operations Center
-Version 0.4 · In review · 2026-12-13 · Parent AV-004
+Version 0.4 · Approved · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Global technical operations center, not a creative Tool, Library, project phase or duplicate engine. Six areas, invariant global header, approved visual foundations; concise overview and technical depth on demand. All compatible authorized capabilities, shared UI/MCP services/state/permissions, proportionate autonomy. Conceptual scope approved by Javier; rendered prototype awaits review.
@@ -28,3 +28,6 @@ Six Data areas and existing other sections unchanged. File Manager now includes 
 
 ## Desktop First refinement · 0.4
 User approved desktop-first layout after reviewing the narrow New Music Video Project dialog. Legacy generic max-width 460px constrained work dialogs. Shared CSS now defines responsive desktop work/config/resource widths, preserves compact confirmations. New Project uses four columns when desktop viewport allows, four Music approaches side by side, a single concise Master Audio explanation, expandable extra details, visible footer actions with body-only scroll when needed. Project Overview and storage config use available width; resource selector widened; Guide edit/history width only (full guide content revision remains deferred). Workflow config, permissions, catalogs and prior approved visual foundation unchanged. Design preview only, visual acceptance pending.
+
+## First horizontal layer approval · 2026-12-15
+The user explicitly confirmed having reviewed and approved the entire first horizontal layer. Approved existing prototype baseline: 0.4, exact source commit 5076c4db1e993c890f2c5ce911ed9ecddf83eb8b. Acceptance covers the published first-depth screen and the existing entry components; it does not assert exhaustive runtime testing, implementation, or completion of deeper workspaces. Preserve this baseline and review only later changes affecting it. No prototype or workflow configuration changed by this approval record.

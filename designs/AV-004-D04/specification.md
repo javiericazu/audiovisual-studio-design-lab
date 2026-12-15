@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 1.1 · In review · 2026-12-13 · Parent AV-004
+Version 1.1 · Approved · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -70,3 +70,6 @@ User approved desktop-first layout after reviewing the narrow New Music Video Pr
 
 ## Scoped visual acceptance · 2026-12-15
 Javier explicitly approved the updated wide New Music Video Project dialog (Projects v1.1) and the shared Desktop First layout criterion. Reviewed source commit: 2e8725a979cb86b8bcdf5b3079429d1c6a5c5803. The New Project visual correction is closed; reuse this component for all seven formats. This acceptance does not ratify unrelated screens, workflow details or production implementation. No prototype code changed by this approval record.
+
+## First horizontal layer approval · 2026-12-15
+The user explicitly confirmed having reviewed and approved the entire first horizontal layer. Approved existing prototype baseline: 1.1, exact source commit 5076c4db1e993c890f2c5ce911ed9ecddf83eb8b. Acceptance covers the published first-depth screen and the existing entry components; it does not assert exhaustive runtime testing, implementation, or completion of deeper workspaces. Preserve this baseline and review only later changes affecting it. No prototype or workflow configuration changed by this approval record.

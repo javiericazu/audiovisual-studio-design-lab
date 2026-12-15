@@ -1,5 +1,5 @@
 # AV-004-D06 · Libraries — Resource Center
-Version 0.7 · In review · 2026-12-13 · Parent AV-004
+Version 0.7 · Approved · 2026-12-13 · Parent AV-004
 
 ## Purpose
 One resource center for six shared libraries, preserving the approved global header and visual identity. Libraries accumulate reusable material and knowledge, not separate project copies. No seventh library or new engine.
@@ -48,3 +48,6 @@ Shared workflow-preview.js now distinguishes macro stages, ordered substeps, int
 
 ## Desktop First refinement · 0.7
 User approved desktop-first layout after reviewing the narrow New Music Video Project dialog. Legacy generic max-width 460px constrained work dialogs. Shared CSS now defines responsive desktop work/config/resource widths, preserves compact confirmations. New Project uses four columns when desktop viewport allows, four Music approaches side by side, a single concise Master Audio explanation, expandable extra details, visible footer actions with body-only scroll when needed. Project Overview and storage config use available width; resource selector widened; Guide edit/history width only (full guide content revision remains deferred). Workflow config, permissions, catalogs and prior approved visual foundation unchanged. Design preview only, visual acceptance pending.
+
+## First horizontal layer approval · 2026-12-15
+The user explicitly confirmed having reviewed and approved the entire first horizontal layer. Approved existing prototype baseline: 0.7, exact source commit 5076c4db1e993c890f2c5ce911ed9ecddf83eb8b. Acceptance covers the published first-depth screen and the existing entry components; it does not assert exhaustive runtime testing, implementation, or completion of deeper workspaces. Preserve this baseline and review only later changes affecting it. No prototype or workflow configuration changed by this approval record.

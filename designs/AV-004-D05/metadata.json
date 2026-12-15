@@ -5,7 +5,7 @@
   "category": "Architecture",
   "subcategory": "Navigation",
   "version": "0.6",
-  "status": "in-review",
+  "status": "approved",
   "path": "designs/AV-004-D05/",
   "prototype": "prototype.html",
   "specification": "specification.md",
