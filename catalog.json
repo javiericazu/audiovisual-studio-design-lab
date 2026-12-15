@@ -22,14 +22,14 @@
       "title": "Production Center — Home",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "2.5",
+      "version": "2.6",
       "status": "in-review",
       "path": "designs/AV-004-D01/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-15",
-      "description": "Seven formats · shared configurable Format Builder · simplified New Project and Music Video approaches · multipiece."
+      "description": "Seven formats · shared configurable Format Builder · simplified New Project and Music Video approaches · multipiece. · Source-based Multicam/Editorial workflow detail."
     },
     {
       "id": "AV-004-D04",
@@ -37,14 +37,14 @@
       "title": "Projects — Project Catalog",
       "category": "Architecture",
       "subcategory": "Navigation",
-      "version": "0.9",
+      "version": "1.0",
       "status": "in-review",
       "path": "designs/AV-004-D04/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-15",
-      "description": "Project catalog · shared New Project, Project Workflow entry and multipiece context."
+      "description": "Project catalog · shared New Project, Project Workflow entry and multipiece context. · Source-based Multicam/Editorial workflow detail."
     },
     {
       "id": "AV-004-D05",
@@ -67,14 +67,14 @@
       "title": "Libraries — Resource Center",
       "category": "Libraries",
       "subcategory": "Navigation",
-      "version": "0.5",
+      "version": "0.6",
       "status": "in-review",
       "path": "designs/AV-004-D06/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-15",
-      "description": "Six libraries · Workflow Presets and DAM scope · brand context."
+      "description": "Six libraries · Workflow Presets and DAM scope · brand context. · Source-based Multicam/Editorial workflow detail."
     },
     {
       "id": "AV-004-D07",

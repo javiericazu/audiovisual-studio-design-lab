@@ -4,12 +4,12 @@
   "title": "Libraries — Resource Center",
   "category": "Libraries",
   "subcategory": "Navigation",
-  "version": "0.5",
+  "version": "0.6",
   "status": "in-review",
   "path": "designs/AV-004-D06/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Six libraries · Workflow Presets and DAM scope · brand context."
+  "description": "Six libraries · Workflow Presets and DAM scope · brand context. · Source-based Multicam/Editorial workflow detail."
 }

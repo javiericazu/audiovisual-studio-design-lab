@@ -4,12 +4,12 @@
   "title": "Production Center — Home",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "2.5",
+  "version": "2.6",
   "status": "in-review",
   "path": "designs/AV-004-D01/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Seven formats · shared configurable Format Builder · simplified New Project and Music Video approaches · multipiece."
+  "description": "Seven formats · shared configurable Format Builder · simplified New Project and Music Video approaches · multipiece. · Source-based Multicam/Editorial workflow detail."
 }

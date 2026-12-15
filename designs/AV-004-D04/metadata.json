@@ -4,12 +4,12 @@
   "title": "Projects — Project Catalog",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "0.9",
+  "version": "1.0",
   "status": "in-review",
   "path": "designs/AV-004-D04/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Project catalog · shared New Project, Project Workflow entry and multipiece context."
+  "description": "Project catalog · shared New Project, Project Workflow entry and multipiece context. · Source-based Multicam/Editorial workflow detail."
 }

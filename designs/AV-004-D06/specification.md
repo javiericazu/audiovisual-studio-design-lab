@@ -1,5 +1,5 @@
 # AV-004-D06 · Libraries — Resource Center
-Version 0.5 · In review · 2026-12-13 · Parent AV-004
+Version 0.6 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 One resource center for six shared libraries, preserving the approved global header and visual identity. Libraries accumulate reusable material and knowledge, not separate project copies. No seventh library or new engine.
@@ -40,3 +40,7 @@ Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual
 
 ## Design Freeze · workflow presets entry v0.5
 Keep six approved libraries and brand/context filters. Templates & Presets exposes Workflow Presets and common full-page editor; fictional reusable Silent showcase (Sound Design Disabled), Thematic collection, Recurring editorial. Preset version and format/approach, optional independent brand/series; changes do not silently modify existing snapshots. Visual/Sound descriptions reflect approved DAM direction (thumbnails/video/listening/search/filters/living collections, reuse/adapt/create from reference, hits/pads/melodies/family/note/provenance/licensing). Full browsing interiors and future Initial Library Consolidation remain later depth; no actual scans, dedupe, media movements or import. Data storage selector shared design remains reference.
+
+
+## Design Freeze · workflow hierarchy 0.6
+Shared workflow-preview.js now distinguishes macro stages, ordered substeps, internal views, associated existing tools and human review gates for Multicam Interview and Editorial Video. Multicam retains six-stage navigation (Project Start / Multicam Edit / Hook Studio / Visual Edit / Sound Design / Delivery) as Design Freeze mapping of canonical 00–07 workflow and common workspace; Storyboard representation retained, no extra editor; historical checkpoint/archive lifecycle distinct. Editorial retains five-stage navigation and independent Draft/Reviewed versions, optional native playback preparation before editorial review, Reviewed Transcript and explicit Editorial Lock, visual proxies after lock. Default Workflow selector in Home includes all seven formats and four Music approaches, with expandable details for the recovered formats; same details in New Project and editor. Other five default routes unchanged, no tool/catalog additions or real production execution. Automatic/Review/Disabled affect navigation/execution, never bypass mandatory version, permission or human gates. Mapping and mode defaults pending ratification. Prior approvals preserved. Sources: canonical interview workflow 05–14 Dec and foundational manifesto, Storyboard UX 02–13 Nov, Reviewed evolution 12–19 Nov, Sound/Final Assembly 30 Nov, playback preparation 08 Dec. No old technical tests repeated.
