@@ -13,3 +13,5 @@ Read the JSON directly; use node.requires capability IDs to group consumers, and
 
 ## Maintenance
 When publishing a design, reuse stable nodes and link its designId in the same commit, update scope/edges/requirements only as affected, and set currentNode to the active design. Approval changes for catalog-backed nodes come from catalog.json, not duplicate manual color records. If an interior replaces an entry-only preview, explicitly update its node status policy and scope. Check IDs, parent/edge targets, capability refs, route refs and design IDs. No separate approval ledger. Expand only existing scope. Preserve the gallery and every existing prototype. Architecture Map is infrastructure for coordination, not a new AV-004 screen ID. Existing first layer stays approved.
+
+The seven format nodes (and four Music Video approach nodes) expand their ordered default route inline using references to canonical stage nodes. Reference colors follow the stage's design status and are not counted twice. Cross-entry links are likewise references rather than duplicate screens. The inspector remains available for scope and requirements.
