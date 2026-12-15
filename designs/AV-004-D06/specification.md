@@ -1,5 +1,5 @@
 # AV-004-D06 · Libraries — Resource Center
-Version 0.6 · In review · 2026-12-13 · Parent AV-004
+Version 0.7 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 One resource center for six shared libraries, preserving the approved global header and visual identity. Libraries accumulate reusable material and knowledge, not separate project copies. No seventh library or new engine.
@@ -44,3 +44,7 @@ Keep six approved libraries and brand/context filters. Templates & Presets expos
 
 ## Design Freeze · workflow hierarchy 0.6
 Shared workflow-preview.js now distinguishes macro stages, ordered substeps, internal views, associated existing tools and human review gates for Multicam Interview and Editorial Video. Multicam retains six-stage navigation (Project Start / Multicam Edit / Hook Studio / Visual Edit / Sound Design / Delivery) as Design Freeze mapping of canonical 00–07 workflow and common workspace; Storyboard representation retained, no extra editor; historical checkpoint/archive lifecycle distinct. Editorial retains five-stage navigation and independent Draft/Reviewed versions, optional native playback preparation before editorial review, Reviewed Transcript and explicit Editorial Lock, visual proxies after lock. Default Workflow selector in Home includes all seven formats and four Music approaches, with expandable details for the recovered formats; same details in New Project and editor. Other five default routes unchanged, no tool/catalog additions or real production execution. Automatic/Review/Disabled affect navigation/execution, never bypass mandatory version, permission or human gates. Mapping and mode defaults pending ratification. Prior approvals preserved. Sources: canonical interview workflow 05–14 Dec and foundational manifesto, Storyboard UX 02–13 Nov, Reviewed evolution 12–19 Nov, Sound/Final Assembly 30 Nov, playback preparation 08 Dec. No old technical tests repeated.
+
+
+## Desktop First refinement · 0.7
+User approved desktop-first layout after reviewing the narrow New Music Video Project dialog. Legacy generic max-width 460px constrained work dialogs. Shared CSS now defines responsive desktop work/config/resource widths, preserves compact confirmations. New Project uses four columns when desktop viewport allows, four Music approaches side by side, a single concise Master Audio explanation, expandable extra details, visible footer actions with body-only scroll when needed. Project Overview and storage config use available width; resource selector widened; Guide edit/history width only (full guide content revision remains deferred). Workflow config, permissions, catalogs and prior approved visual foundation unchanged. Design preview only, visual acceptance pending.

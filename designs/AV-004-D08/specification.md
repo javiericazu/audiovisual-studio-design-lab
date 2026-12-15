@@ -1,5 +1,5 @@
 # AV-004-D08 · Studio Guide — Living User Documentation
-Version 0.2 · In review · 2026-12-14 · Parent AV-004
+Version 0.3 · In review · 2026-12-14 · Parent AV-004
 
 ## Approved concept
 Preserve the existing Studio Guide and editable revision/history/restore capabilities. Reorganize practical English documentation around the approved horizontal architecture and production phases. Do not replace the real guide with these sample articles. Reconcile existing operational content in implementation, preserving stable references and history.
@@ -23,3 +23,7 @@ All five prior global screens link to Studio Guide; invariant header except acti
 
 ## Design Freeze · terminology alignment v0.2
 Featured Content replaces Featured Presentation, Production Format Builder terminology and three configuration levels briefly aligned. Full Guide/My Project revision intentionally deferred to final Design Freeze; no migration of real guide.
+
+
+## Desktop First refinement · 0.3
+User approved desktop-first layout after reviewing the narrow New Music Video Project dialog. Legacy generic max-width 460px constrained work dialogs. Shared CSS now defines responsive desktop work/config/resource widths, preserves compact confirmations. New Project uses four columns when desktop viewport allows, four Music approaches side by side, a single concise Master Audio explanation, expandable extra details, visible footer actions with body-only scroll when needed. Project Overview and storage config use available width; resource selector widened; Guide edit/history width only (full guide content revision remains deferred). Workflow config, permissions, catalogs and prior approved visual foundation unchanged. Design preview only, visual acceptance pending.

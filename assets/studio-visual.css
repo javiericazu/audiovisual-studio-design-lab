@@ -34,3 +34,10 @@ small {font-size:var(--font-min);font-weight:var(--weight-regular)}
 .status-pending,.project-state.in-progress {color:var(--warning)}
 .status-error,.project-state.blocked {color:var(--error)}
 .status-neutral,.project-state.laboratory {color:var(--muted)}
+
+/* Desktop First · approved design rule 2026-12-15. Specific selectors override legacy compact dialog max-width. */
+:root {--dialog-compact:460px;--dialog-config:760px;--dialog-work:1200px;--dialog-resource:1400px}
+dialog.freeze-dialog,dialog#edit-dialog,dialog#history-dialog{box-sizing:border-box;max-width:calc(100vw - 48px);max-height:calc(100dvh - 48px);margin:auto}
+dialog#edit-dialog{width:min(1000px,calc(100vw - 48px))}
+dialog#history-dialog{width:min(900px,calc(100vw - 48px))}
+@media(max-width:680px){dialog.freeze-dialog,dialog#edit-dialog,dialog#history-dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px)}}
