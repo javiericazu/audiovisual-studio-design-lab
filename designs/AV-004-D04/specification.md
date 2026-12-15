@@ -67,3 +67,6 @@ Shared workflow-preview.js now distinguishes macro stages, ordered substeps, int
 
 ## Desktop First refinement · 1.1
 User approved desktop-first layout after reviewing the narrow New Music Video Project dialog. Legacy generic max-width 460px constrained work dialogs. Shared CSS now defines responsive desktop work/config/resource widths, preserves compact confirmations. New Project uses four columns when desktop viewport allows, four Music approaches side by side, a single concise Master Audio explanation, expandable extra details, visible footer actions with body-only scroll when needed. Project Overview and storage config use available width; resource selector widened; Guide edit/history width only (full guide content revision remains deferred). Workflow config, permissions, catalogs and prior approved visual foundation unchanged. Design preview only, visual acceptance pending.
+
+## Scoped visual acceptance · 2026-12-15
+Javier explicitly approved the updated wide New Music Video Project dialog (Projects v1.1) and the shared Desktop First layout criterion. Reviewed source commit: 2e8725a979cb86b8bcdf5b3079429d1c6a5c5803. The New Project visual correction is closed; reuse this component for all seven formats. This acceptance does not ratify unrelated screens, workflow details or production implementation. No prototype code changed by this approval record.
