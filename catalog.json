@@ -105,6 +105,21 @@
       "preview": null,
       "updated": "2026-12-15",
       "description": "Living user documentation · terminology alignment only; complete guide update deferred."
+    },
+    {
+      "id": "AV-004-D09",
+      "parent": "AV-004",
+      "title": "Project Overview — Multi-Piece Workspace",
+      "category": "Architecture",
+      "subcategory": "Project Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D09/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-15",
+      "description": "Desktop-first production overview · independent videos, revisions, shared resources and delivery references."
     }
   ]
 }

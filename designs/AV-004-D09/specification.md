@@ -1,0 +1,17 @@
+# Project Overview — Multi-Piece Workspace
+AV-004-D09 · Version 0.1 · In review
+
+## Scope
+Second design depth, after the approved first horizontal layer (source fa92607c5d7ab6b47fdb6ffe058fcdb7987f11de). Preserve global navigation, existing seven formats, 23 tools, six libraries and Data Operations Center. Full-page workspace, not a narrow modal; no new global navigation. Existing first-layer prototypes and approvals remain unchanged; their current entry previews will be linked to this workspace after acceptance. Fictional project data, no actual project or media state.
+
+## Layout
+Project breadcrumb, title, production format and optional brand/series, compact derived counts, last valid workspace and Continue. Videos / Shared Resources / Deliveries are the three existing views. Videos uses a wide list plus a selected-video inspector; only one card/row per piece. Columns distinguish role and format, state, current revision, last valid workspace and action. Revisions and deliveries are not new pieces. No compulsory main video or aggregate percentage. Single-video example remains simple; future real entry can go directly to its workspace. Desktop First, readable type, responsive fallback and exact approved header.
+
+## Interactions
+Select a piece to inspect identity, source revision, history and references. Continue opens a context-only handoff to the most recently valid workspace; active video can be changed and overview restored. Default route shown from approved format configuration, not a saved workflow claim; Project Start and the actual configurable stage workspaces remain next depth. + New Video supports blank, derived and creative variant; title, existing format, aspect ratio and optional Music approach; select source piece and exact revision, choose matching master/subtitles if available and source/timeline references, shared resources optional. Add creates a planned fictional piece; never mutates prior approval or delivery. New piece workflow/preset configuration belongs to Project Start. No destructive actions or duplicate file operations. Store examples only in sessionStorage; Reset example restores baseline. All actual state persistence, dependencies, permissions and snapshots remain implementation contracts.
+
+## Resources and deliveries
+Shared Resources lists reference-based resources, provenance, usage and availability, with links to existing Libraries/File Manager. Example master media-001 needs relink; no fake availability, no new selector or transfer logic. Universal Storage and Persistent Media References remain authoritative; a registered relationship does not require an immediate local copy, but processing waits for authorized available matching media. Deliveries shows exact approved revisions, master, matching EN/ES references, timeline and receipt; Create derived video reuses that specific revision. No live receipts or publication URLs. Additional renders/destinations remain deliveries of same revision. Revision history and approved originals preserved.
+
+## Acceptance
+Review full desktop layout, selection, tabs, exact-revision derivation and variant, adding a piece without invalidating original, single-video example, context handoff and return. Existing approved horizontal catalog and workflows untouched. This is a prototype, not production execution, not a live media preview; no independently rendered PNG or browser execution claimed. Project Start, workspace editing and actual file selector integration follow only as needed.
