@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.16",
+  "version": "1.17",
   "updated": "2026-12-16",
-  "sourceCommit": "bd811168811ecce9a79a3ec7517302047006326c",
-  "currentNode": "stage-audio-and-content-analysis",
+  "sourceCommit": "fa5e8b7291ee84a4973d38877c0881dc7e777e1f",
+  "currentNode": "stage-visual-storyboard",
   "rootIds": [
     "home",
     "projects",
@@ -1658,7 +1658,7 @@
         "jobs",
         "provider-auth"
       ],
-      "scope": "Audio-first content analysis; exact protected Master Audio Time independent of route/native timeline, narrative intervals, transcript and measurement readiness, planned visual handoff. Fictional preview, joint master identity remains architecture target.",
+      "scope": "Protected exact master reference; stream/origin/timebase, transcript/measurement provenance, narrative intervals and exact visual handoff target. Technical contrast consolidated, fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -1719,42 +1719,61 @@
       "parent": "production-workspaces",
       "title": "Visual Storyboard",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
-        "project-records",
-        "workflow-config",
         "editorial",
         "visual-production",
-        "media-reference"
+        "media-reference",
+        "resource-access",
+        "project-records",
+        "workflow-config",
+        "review-gates"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "One shared Visual Storyboard interior; scene/shot planning, optional master clock, IN/OUT visual references, prompts, alternatives and continuity; native record unmapped. Fictional preview; standalone persistence and actual handoff remain targets.",
       "dependencyRequirements": [
-        {
-          "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
-        },
-        {
-          "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
         {
           "capabilityId": "editorial",
           "kind": "required",
-          "scope": "Core to Visual Storyboard's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Shared narrative/scene/shot planning, references and versions."
         },
         {
           "capabilityId": "visual-production",
-          "kind": "required",
-          "scope": "Core to Visual Storyboard's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "Visual intent and planned resource roles; actual generation belongs downstream."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Pinned audio/source/visual asset references when applicable, not required for untimed concept."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized actual reference selection/read or attachment."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Contextual project/piece/revision and target only when applicable."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Pinned workflow and return context, not a mandatory clock."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Applicable explicit selection/attachment or protected scope only."
         }
-      ]
+      ],
+      "designId": "AV-004-D24",
+      "preview": {
+        "designId": "AV-004-D24",
+        "query": "mode=stage",
+        "entry": "Open Visual Storyboard stage",
+        "scope": "Same published interior, in review"
+      }
     },
     {
       "id": "stage-visual-production",
@@ -3379,48 +3398,61 @@
       "parent": "tool-family-content",
       "title": "Visual Storyboard",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
-        "resource-access",
-        "media-reference",
-        "jobs",
         "editorial",
-        "visual-production"
+        "visual-production",
+        "media-reference",
+        "resource-access",
+        "project-records",
+        "workflow-config",
+        "review-gates"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "One shared Visual Storyboard interior; scene/shot planning, optional master clock, IN/OUT visual references, prompts, alternatives and continuity; native record unmapped. Fictional preview; standalone persistence and actual handoff remain targets.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=16",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D24",
+        "query": "mode=tool",
+        "entry": "Open shared Visual Storyboard Tool",
+        "scope": "Same published interior, in review"
       },
       "dependencyRequirements": [
         {
-          "capabilityId": "resource-access",
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Shared narrative/scene/shot planning, references and versions."
+        },
+        {
+          "capabilityId": "visual-production",
           "kind": "conditional",
-          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+          "scope": "Visual intent and planned resource roles; actual generation belongs downstream."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Pinned audio/source/visual asset references when applicable, not required for untimed concept."
         },
         {
-          "capabilityId": "jobs",
+          "capabilityId": "resource-access",
           "kind": "conditional",
-          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+          "scope": "Authorized actual reference selection/read or attachment."
         },
         {
-          "capabilityId": "editorial",
-          "kind": "required",
-          "scope": "Core to Visual Storyboard's stated function; apply to the particular operation, not a global execution gate."
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Contextual project/piece/revision and target only when applicable."
         },
         {
-          "capabilityId": "visual-production",
-          "kind": "required",
-          "scope": "Core to Visual Storyboard's stated function; apply to the particular operation, not a global execution gate."
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Pinned workflow and return context, not a mandatory clock."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Applicable explicit selection/attachment or protected scope only."
         }
-      ]
+      ],
+      "designId": "AV-004-D24"
     },
     {
       "id": "tool-family-layout",
@@ -6535,9 +6567,11 @@
           "stage-summary-storyboard",
           "stage-storyboard-rough-cut-resolve-review",
           "stage-storyboard-reviewed-storyboard",
-          "stage-storyboard-editorial-lock"
+          "stage-storyboard-editorial-lock",
+          "stage-visual-storyboard",
+          "tool-visual-storyboard"
         ],
-        "rule": "Shared editorial card/segment and versions, cut and native reconciliation. Summary uses canonical Draft; Rough Cut materializes/recovers; Reviewed constructs independent snapshots from actual native montage (not direct Draft reconciliation); Hook specializes in alternatives and selection. No duplicate engines. One canonical exact-version Editorial Lock protects applicable montage; compatible reconciliation and explicit reopening preserve historical approval, no blanket tool gate."
+        "rule": "Shared editorial card/segment and versions, cut and native reconciliation. Summary uses canonical Draft; Rough Cut materializes/recovers; Reviewed constructs independent snapshots from actual native montage (not direct Draft reconciliation); Hook specializes in alternatives and selection. No duplicate engines. One canonical exact-version Editorial Lock protects applicable montage; compatible reconciliation and explicit reopening preserve historical approval, no blanket tool gate. Visual Storyboard shares scene/card/shot/versions and resource references, adds planned visual time and optional IN/OUT continuity, without second editor or generation engine."
       },
       {
         "nodes": [

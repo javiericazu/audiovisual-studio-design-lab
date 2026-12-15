@@ -322,14 +322,29 @@
       "title": "Audio & Content Analysis — Master Audio Clock",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D23/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-16",
-      "description": "Audio-first content analysis · exact protected master reference, narrative intervals, independent transcript and measurement readiness, visual planning handoff."
+      "description": "Protected master audio reference · stream/origin/timebase, transcript and acoustic provenance, narrative intervals and exact visual handoff targets."
+    },
+    {
+      "id": "AV-004-D24",
+      "parent": "AV-004",
+      "title": "Visual Storyboard — Scenes, Shots & Continuity",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D24/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-16",
+      "description": "Shared stage and Tool · narrative-linked visual planning, optional master clock, IN/OUT references, prompts and alternatives, planned intervals and production handoff."
     }
   ]
 }
