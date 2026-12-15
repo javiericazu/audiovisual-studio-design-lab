@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.3",
+  "version": "1.4",
   "updated": "2026-12-15",
-  "sourceCommit": "d829197186cf7a9d273cda248923d944427c57cc",
-  "currentNode": "stage-multicam-edit",
+  "sourceCommit": "f6ab8c8dac6d38d93850d35dc7212bc82644cef7",
+  "currentNode": "stage-hook-studio",
   "rootIds": [
     "home",
     "projects",
@@ -910,7 +910,7 @@
         "transcription",
         "jobs"
       ],
-      "scope": "Contextual Multicam Edit workspace in review. Reuses Multicam Editor service; source roles/sync, layout/framing, native reconciliation and exact-version 01_INTERVIEW OK. Fictional schematic, no native execution or implementation claim. Session-only handoff from Project Start preserves exact identity and snapshot; no native data or processing.",
+      "scope": "Contextual Multicam Edit workspace in review. Reuses Multicam Editor service; source roles/sync, layout/framing, native reconciliation and exact-version 01_INTERVIEW OK. Fictional schematic, no native execution or implementation claim. Session-only handoff from Project Start preserves exact identity and snapshot; no native data or processing. v0.2 technical design contrast consolidated: persistent identity/fingerprint, distinct plan/native edit/transfer/reconciliation, scoped review and evidence boundaries; visual review pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -991,48 +991,85 @@
       "parent": "production-workspaces",
       "title": "Hook Studio",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "editorial",
         "project-records",
         "workflow-config",
-        "editorial",
         "resolve-context",
         "review-gates",
-        "media-reference"
+        "media-reference",
+        "resource-access",
+        "transcription",
+        "audio-processing",
+        "jobs",
+        "brand-context"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Hook Studio in review, same shared Cut Editor service. Explore → Plan → Edit → Review, three alternatives in editable native lab timeline, actual selection/readback and acceptance before application. Upstream gate only for dependent contextual montage. Fictional preview.",
       "dependencyRequirements": [
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Coherent candidate planning and shared cut context."
+        },
         {
           "capabilityId": "project-records",
           "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
+          "scope": "Required for contextual project/piece/revision; standalone independent work context."
         },
         {
           "capabilityId": "workflow-config",
           "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
-        {
-          "capabilityId": "editorial",
-          "kind": "required",
-          "scope": "Core to Hook Studio's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Required for pinned contextual route; standalone independent."
         },
         {
           "capabilityId": "resolve-context",
           "kind": "conditional",
-          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+          "scope": "Native montage, edits, playback and reconciliation only."
         },
         {
           "capabilityId": "review-gates",
           "kind": "conditional",
-          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+          "scope": "Exact accepted input for contextual montage, actual hook acceptance before application; preliminary analysis independent."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact input/source/revision and time map where used."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Effective access for source/media operation."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "Readable source transcript when used; do not fabricate missing windows."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "Actual synchronized cuts, voice joins and listening."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Tracked native work or transfer."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Relevant brand/context, not compulsory."
         }
-      ]
+      ],
+      "designId": "AV-004-D12",
+      "preview": {
+        "designId": "AV-004-D12",
+        "query": "",
+        "entry": "Open Hook Studio",
+        "scope": "Published prototype, in review"
+      }
     },
     {
       "id": "stage-visual-edit",
@@ -2156,7 +2193,7 @@
         "review-gates",
         "resolve-context"
       ],
-      "scope": "Actual native readback and human audiovisual gate; simulated receipt never approves.",
+      "scope": "Actual native readback and human audiovisual gate; simulated receipt never approves. Gates contextual hook montage only; preliminary analysis and standalone independent. Relevant changes invalidate affected acceptance.",
       "dependencyRequirements": [
         {
           "capabilityId": "review-gates",
@@ -2182,13 +2219,13 @@
       "parent": "stage-hook-studio",
       "title": "Hook alternatives & Resolve review",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "editorial",
         "resolve-context",
         "review-gates"
       ],
-      "scope": "Editable alternatives, actual cut reconciliation and human acceptance.",
+      "scope": "Three alternatives, native edit, readback/reconciliation, human acceptance before final application; actual acceptance disabled.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -2197,15 +2234,22 @@
         },
         {
           "capabilityId": "resolve-context",
-          "kind": "required",
-          "scope": "Core to Hook alternatives & Resolve review's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "Native materialization/edit/reconciliation only."
         },
         {
           "capabilityId": "review-gates",
-          "kind": "required",
-          "scope": "Core to Hook alternatives & Resolve review's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "Applicable upstream gate and actual final acceptance before application."
         }
-      ]
+      ],
+      "designId": "AV-004-D12",
+      "preview": {
+        "designId": "AV-004-D12",
+        "query": "",
+        "entry": "Hook Studio → Edit / Review",
+        "scope": "Internal views in review"
+      }
     },
     {
       "id": "stage-visual-edit-treatments-and-previews",
@@ -2800,7 +2844,7 @@
       "parent": "tool-family-content",
       "title": "Hook Studio",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -2809,12 +2853,12 @@
         "resolve-context",
         "review-gates"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Shared Hook Studio surface now published; standalone work context illustrated, project-free input/output integration pending. Shared Cut Editor, no second cut engine.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=3",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D12",
+        "query": "mode=standalone",
+        "entry": "Open standalone Hook Studio example",
+        "scope": "Shared surface; standalone integration pending"
       },
       "dependencyRequirements": [
         {
@@ -5361,7 +5405,25 @@
       "from": "stage-multicam-edit-01-interview-ok",
       "to": "stage-hook-studio",
       "type": "opens",
-      "note": "Exact accepted interview required before protected hook handoff; no implicit approval."
+      "note": "Exact accepted interview required for contextual montage/application to later working copy; preliminary analysis and standalone remain available."
+    },
+    {
+      "from": "stage-hook-studio",
+      "to": "tool-cut-editor",
+      "type": "uses",
+      "note": "Shared synchronized cut service, no second engine."
+    },
+    {
+      "from": "stage-hook-studio",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common authorized selector."
+    },
+    {
+      "from": "stage-hook-studio",
+      "to": "stage-final-assembly",
+      "type": "uses",
+      "note": "Accepted reconciled hook applied to designated final working copy, not original."
     }
   ],
   "routes": [

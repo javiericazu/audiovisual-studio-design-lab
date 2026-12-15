@@ -4,12 +4,12 @@
   "title": "Multicam Edit — Contextual Interview Workspace",
   "category": "Architecture",
   "subcategory": "Production Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D11/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Shared Multicam Editor surface · synchronized roles, layout proposals, native transfer and human interview review."
+  "description": "Multicam workspace · exact identity, proposal/native separation and scoped human review."
 }
