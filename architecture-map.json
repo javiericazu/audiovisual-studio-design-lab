@@ -910,7 +910,7 @@
         "transcription",
         "jobs"
       ],
-      "scope": "Contextual Multicam Edit workspace in review. Reuses Multicam Editor service; source roles/sync, layout/framing, native reconciliation and exact-version 01_INTERVIEW OK. Fictional schematic, no native execution or implementation claim.",
+      "scope": "Contextual Multicam Edit workspace in review. Reuses Multicam Editor service; source roles/sync, layout/framing, native reconciliation and exact-version 01_INTERVIEW OK. Fictional schematic, no native execution or implementation claim. Session-only handoff from Project Start preserves exact identity and snapshot; no native data or processing.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
