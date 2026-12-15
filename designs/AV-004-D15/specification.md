@@ -1,5 +1,5 @@
 # Delivery — Adaptive Final Assembly & Master
-AV-004-D15 · Version 0.1 · In review
+AV-004-D15 · Version 0.2 · In review
 
 ## Recovered design
 Keep the approved V4.4 adaptive single screen: Prepare Final Assembly / Export Final Master / Rendering / Final Master. Relevant action and result dominant, no new tabs, compact collapsed Production Flow, Advanced Tools & Recovery, Technical Details and History / Legacy & Portable Package. Production state derived from actual records, never a demo selector. Export and Final Master previously visually checked; Assembly/Rendering were fixture-reported. Preserve existing actions and visual tokens. The prototype example links are solely design navigation, not a production feature. Contextual Delivery and explicit Featured Content Final Assembly use the same assembly and Delivery services, no second editor. Delivery Manager standalone interior remains pending.
@@ -19,10 +19,13 @@ Historical first manually exported and accepted production master on 1 Dec 2026,
 ## Prototype boundary
 Four adaptive fixture states derived from example records; separate examples for module combinations, historical-accepted and delivered, recovery and Featured. Sample status, controls and notes only; no actual assembly/render/job/native query/file playback/QA/registration/subtitles/publication. Actual prepare/export/recover/accept/verify/deliver buttons disabled. Copy works for sample text only. No real D13/D14 handoff or cross-piece persistence. Fixture master accepted/delivered not actual human approvals; all data fictional. Partial review notes and example transfer state selection do not execute approval. Review visual pending.
 
-## Inventory questions
-1. Exact accepted base and applicable input selection: assembly.prepare_final/status and sound.select_production scope, protected roles, identity/fingerprints, optional modules, verified transfer vs approval/discrepancies, native listening and historic revision preservation?
-2. Which current preflights and native assembly/readback operations cover four module combinations and explicit Featured assembly, Master Audio protection, recovery of existing copy and selective repair without re-editing? Preserve prior LAB.
-3. Adaptive master_status and render prepare/start/poll/recover: actual job/receipt/queue/output identity, effective settings and manual registration, current blockers vs historical warnings. What coverage is established without retesting accepted manual master or previous render LAB?
-4. Master register/accept: actual output QA, availability/file changes, exact revision and optional notes; independent technical verification vs human playback and acceptance. How preserve accepted file while creating another render or revision?
-5. EN/ES independent revision-bound references, master-derived transcription/translation and timing QA; optional vs required language by destination; actual current coverage?
-6. Destination authorization, receipt verification, required/optional scope, multiple renders/destinations per revision, Overview aggregation, Delivery Manager same service, no fabricated Delivered; where does Multi-Piece/standalone persistency remain pending?
+## Technical contrast consolidated · v0.2
+Compatible with the shared V4.4 adaptive surface; no visual redesign or new engine. Reuse assembly.roles/status/prepare_final, sound.select_production, Delivery Master and native render operations within their actual contracts. Design contrast complete; visual approval remains pending.
+- Pin exact accepted project/piece/revision, roles, IDs, fingerprints and selected production composition. A newer draft never silently supersedes a production acceptance.
+- Four Visual/Sound combinations: Not required is distinct from Required incomplete. Recover the existing final copy and repair only affected items within supported coverage. Never fabricate VISUAL_ASSEMBLY.
+- Assisted and manual render are equally valid. Recover candidate, queue, receipt, effective settings and output file before retrying. Historical API failure does not block an available accepted master.
+- Assembly verified, Render completed, File validated, Master accepted and Delivered are distinct records. Preserve the previously accepted manual production master and its history; no repeat render or acceptance.
+- EN/ES independent exact-master references with provenance and QA. Only a destination's required languages gate that destination.
+- Transfer receipt, availability, recipient access and publication are distinct evidence. Multiple renders/destinations per revision, universal receipts and Multi-Piece aggregation are generalization targets, not certified current coverage.
+- Project Overview and future standalone Delivery Manager consume the same authoritative records. No synthetic project or duplicate status store.
+All four states remain fictional fixtures; actual actions disabled. No new tests or technical audit.

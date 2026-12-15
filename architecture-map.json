@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.7",
+  "version": "1.8",
   "updated": "2026-12-15",
-  "sourceCommit": "596cea9d93da93ee12ee76e22b0c35de9994e171",
-  "currentNode": "stage-delivery",
+  "sourceCommit": "5f2db13fe6453574fdc58aac5d575131c8e4d423",
+  "currentNode": "stage-content-analysis",
   "rootIds": [
     "home",
     "projects",
@@ -1282,7 +1282,7 @@
         "provider-auth",
         "brand-context"
       ],
-      "scope": "Four-state adaptive Delivery, accepted input and applicable visual/sound, protected assembly, render/register/review/accept, independent EN/ES and destination receipts. Master accepted is not Delivered. Fictional preview.",
+      "scope": "Four-state adaptive V4.4; exact accepted inputs, selective recovery, separate assembly/render/file/acceptance/destination evidence. Independent EN/ES by required destination. Technical contrast consolidated; fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -1373,42 +1373,73 @@
       "parent": "production-workspaces",
       "title": "Content Analysis",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "editorial",
+        "media-reference",
         "project-records",
         "workflow-config",
-        "editorial",
         "transcription",
-        "media-reference"
+        "resource-access",
+        "review-gates",
+        "jobs",
+        "provider-auth"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Shared source analysis: brief, exact source revision, transcript evidence, themes, source-linked editorial candidates and draft handoff. Video Summary and Featured Content; independent analysis without synthetic project. Fictional preview.",
       "dependencyRequirements": [
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Source evidence, findings, candidate selection and versioned analysis."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Exact source and revision references for any source-derived claim."
+        },
         {
           "capabilityId": "project-records",
           "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
+          "scope": "Contextual project/piece handoff only; no synthetic standalone project."
         },
         {
           "capabilityId": "workflow-config",
           "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
-        {
-          "capabilityId": "editorial",
-          "kind": "required",
-          "scope": "Core to Content Analysis's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Pinned contextual workflow and applicable next stage."
         },
         {
           "capabilityId": "transcription",
           "kind": "conditional",
-          "scope": "When speech/lyrics, transcription, alignment, translation or subtitles are applicable; never require subtitles on every deliverable."
+          "scope": "Speech evidence from existing captions/transcript or requested ASR when missing; not mandatory for non-speech sources."
         },
         {
-          "capabilityId": "media-reference",
+          "capabilityId": "resource-access",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Authorized source lookup, retrieval or playback when requested."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Applicable editorial review or approved revision handoff; draft analysis is not Editorial Lock."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Only tracked analysis/transcription jobs actually requested."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Authorized external provider only when needed."
         }
-      ]
+      ],
+      "designId": "AV-004-D16",
+      "preview": {
+        "designId": "AV-004-D16",
+        "query": "",
+        "entry": "Open Content Analysis",
+        "scope": "Published prototype, in review"
+      }
     },
     {
       "id": "stage-summary-storyboard",
@@ -2534,7 +2565,7 @@
         "resource-access",
         "jobs"
       ],
-      "scope": "Independent authorized destination records and receipts; no actual publication.",
+      "scope": "Transfer, availability, recipient access and publication distinct. Universal receipts and multi-destination aggregation generalization targets; no actual publication.",
       "dependencyRequirements": [
         {
           "capabilityId": "delivery-records",
@@ -6282,6 +6313,16 @@
           "initial-library-consolidation"
         ],
         "rule": "Shared asset catalog, authorized storage and persistent references; libraries provide discovery/reuse, selector chooses resources, consolidation maintains catalog, no duplicate media or registries."
+      },
+      {
+        "nodes": [
+          "stage-content-analysis",
+          "tool-content-research",
+          "tool-script-and-narrative",
+          "stage-summary-storyboard",
+          "stage-hook-studio"
+        ],
+        "rule": "Shared source research and editorial evidence; analysis owns source-linked findings and candidates, Storyboard owns narrative cards/order and versioning, Hook Studio owns alternatives and selection. No native cut or second editorial engine in analysis."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."

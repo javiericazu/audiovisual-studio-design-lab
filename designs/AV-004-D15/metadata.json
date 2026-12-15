@@ -4,12 +4,12 @@
   "title": "Delivery — Final Assembly & Master",
   "category": "Architecture",
   "subcategory": "Production Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D15/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Adaptive Assembly / Export / Rendering / Final Master · exact inputs, audiovisual QA, optional subtitles and destination receipts."
+  "description": "Adaptive V4.4 · technical contrast consolidated · exact production revisions, independent render/QA/acceptance/destination evidence."
 }
