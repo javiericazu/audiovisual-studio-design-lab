@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D21",
+  "parent": "AV-004",
+  "title": "Editorial Lock — Exact Approval & Protected Montage",
+  "category": "Architecture",
+  "subcategory": "Production Workspace",
+  "version": "0.1",
+  "status": "in-review",
+  "path": "designs/AV-004-D21/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-15",
+  "description": "Canonical exact-version gate · comparison report, discrepancies, protected content, compatible reconciliation, explicit reopening and historical approval."
+}

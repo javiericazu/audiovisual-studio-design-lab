@@ -277,14 +277,29 @@
       "title": "Reviewed Transcript — Edited Audio & Human Review",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D20/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-15",
-      "description": "Edited-audio provenance, recoverable ASR, continuous Full Card text, corrections, human attribution and explicit review independent of Lock."
+      "description": "Edited-audio provenance, checkpoint recovery, cue-preserving corrections, human attribution and scoped card/global review."
+    },
+    {
+      "id": "AV-004-D21",
+      "parent": "AV-004",
+      "title": "Editorial Lock — Exact Approval & Protected Montage",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D21/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-15",
+      "description": "Canonical exact-version gate · comparison report, discrepancies, protected content, compatible reconciliation, explicit reopening and historical approval."
     }
   ]
 }

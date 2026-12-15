@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.12",
+  "version": "1.13",
   "updated": "2026-12-15",
-  "sourceCommit": "2d35b6b997faf67b62ea0fac3ce211b3a0d25ca6",
-  "currentNode": "stage-storyboard-reviewed-transcript",
+  "sourceCommit": "ac8fad07e6cc70c27880286467a5483b57d353b9",
+  "currentNode": "stage-storyboard-editorial-lock",
   "rootIds": [
     "home",
     "projects",
@@ -1596,7 +1596,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Canonical shared Storyboard. Draft, Rough Cut, Reviewed reconstruction and Reviewed Transcript interiors published in review; Original Sources and Editorial Lock full interiors remain pending.",
+      "scope": "Canonical shared Storyboard. Draft, Rough Cut, Reviewed reconstruction, Reviewed Transcript and Editorial Lock interiors published in review; Original Sources full interior remains pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2377,7 +2377,7 @@
         "provider-auth",
         "review-gates"
       ],
-      "scope": "Exact edited audio preparation/recovery, windowed transcript, Full Card reading, text revisions, cue attribution and explicit card/global review. Fictional preview; Lock interior pending.",
+      "scope": "Exact edited audio, checkpoint recovery, Full Card reading, cue-preserving corrections, human attribution and scoped card/global review. Technical contrast consolidated. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "transcription",
@@ -2443,18 +2443,67 @@
       "parent": "stage-storyboard",
       "title": "Editorial Lock",
       "kind": "review gate",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
-        "review-gates"
+        "review-gates",
+        "editorial",
+        "project-records",
+        "resolve-context",
+        "media-reference",
+        "transcription",
+        "workflow-config",
+        "resource-access"
       ],
-      "scope": "Explicit exact-version gate; not bypassed by Automatic or Disabled.",
+      "scope": "Canonical exact comparison/report, applicable human approval, protected montage, compatible reconciliation, explicit reopening and historical Lock. Fictional preview; no new gate.",
       "dependencyRequirements": [
         {
           "capabilityId": "review-gates",
           "kind": "required",
-          "scope": "Core to Editorial Lock's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Canonical exact report, explicit applicable approval, reconciliation/reopening and history."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Exact Reviewed version and protected editorial montage."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Pinned project/piece/revision and historical approval references."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "Actual native comparison and current verification; not offline historical inspection."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "Exact native/audio/source refs and protected correspondence for applicable comparison."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "Actual edited dialogue and exact transcript review where applicable; no-dialogue scope may be attested."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Applicable workflow gate and downstream dependencies, not all independent tools."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized actual evidence/context access when needed."
         }
-      ]
+      ],
+      "designId": "AV-004-D21",
+      "preview": {
+        "designId": "AV-004-D21",
+        "query": "",
+        "entry": "Open Editorial Lock",
+        "scope": "Published interior, in review"
+      }
     },
     {
       "id": "stage-multicam-edit-source-roles-and-synchronization",
@@ -6423,9 +6472,10 @@
           "stage-rough-cut",
           "stage-summary-storyboard",
           "stage-storyboard-rough-cut-resolve-review",
-          "stage-storyboard-reviewed-storyboard"
+          "stage-storyboard-reviewed-storyboard",
+          "stage-storyboard-editorial-lock"
         ],
-        "rule": "Shared editorial card/segment and versions, cut and native reconciliation. Summary uses canonical Draft; Rough Cut materializes/recovers; Reviewed constructs independent snapshots from actual native montage (not direct Draft reconciliation); Hook specializes in alternatives and selection. No duplicate engines."
+        "rule": "Shared editorial card/segment and versions, cut and native reconciliation. Summary uses canonical Draft; Rough Cut materializes/recovers; Reviewed constructs independent snapshots from actual native montage (not direct Draft reconciliation); Hook specializes in alternatives and selection. No duplicate engines. One canonical exact-version Editorial Lock protects applicable montage; compatible reconciliation and explicit reopening preserve historical approval, no blanket tool gate."
       },
       {
         "nodes": [
