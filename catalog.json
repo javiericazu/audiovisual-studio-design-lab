@@ -352,14 +352,14 @@
       "title": "Visual Production — Shared Generate B-roll Workspace",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D25/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-16",
-      "description": "Contextual production queue and autonomous Generate B-roll · versioned recipes, reference reuse, external/direct authorized paths, result recovery and scoped review."
+      "description": "Shared resource production · scoped B-roll contracts, three execution paths, exact recipe and result provenance, recovery and independent acceptance."
     }
   ]
 }

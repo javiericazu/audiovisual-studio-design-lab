@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.18",
+  "version": "1.19",
   "updated": "2026-12-16",
-  "sourceCommit": "c81c94372aa1955891c13739463e25ccd7af48df",
+  "sourceCommit": "e85058ada6a1b0d4fe745ae7c4431ce921377870",
   "currentNode": "stage-visual-production",
   "rootIds": [
     "home",
@@ -1795,7 +1795,7 @@
         "workflow-config",
         "editorial"
       ],
-      "scope": "Contextual plan orchestration across Audio to Video, Cinematic and Hybrid; shared Generate B-roll recipe/results, exact plan and return. No native placement; fictional preview.",
+      "scope": "Shared contextual production orchestration for Audio to Video/Cinematic/Hybrid; exact plan and return to Visual Edit. Technical contrast consolidated: recipes, distinct execution paths, recovery and scoped acceptance. Fictional preview. P0–P3 documentary closure; see docs/audio-visual-production-continuity.md.",
       "dependencyRequirements": [
         {
           "capabilityId": "visual-production",
@@ -3825,7 +3825,7 @@
         "workflow-config",
         "editorial"
       ],
-      "scope": "Shared resource-production workspace, autonomous/contextual Generate B-roll; no forced project or master. Independent recipe persistence remains target; fictional preview.",
+      "scope": "Shared autonomous/contextual Generate B-roll, project-contextual current contracts; independent persistence target. Technical contrast consolidated: recipes, distinct execution paths, recovery and scoped acceptance. Fictional preview. P0–P3 documentary closure; see docs/audio-visual-production-continuity.md.",
       "preview": {
         "designId": "AV-004-D25",
         "query": "mode=tool",
