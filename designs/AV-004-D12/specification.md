@@ -23,3 +23,5 @@ Fictional transcript, 30 fps and source/record map; editable order, remove/add, 
 4. Native edits and selection: read back actual intervals, source references, audio/clip/track IDs, fingerprints, transcript/metadata; identify discrepancies and reconcile instead of overwriting. What coverage exists?
 5. Acceptance and application: exact audiovisual review, invalidation after relevant change, separately incorporate chosen hook into final copy and verify; distinguish human acceptance, job receipt and master/Delivery.
 6. Standalone same Cut Editor service without compulsory production project, context identity, authorized return/attach and action-specific preflight; what decoupling remains pending? No new engine.
+
+The schematic laboratory separates the three candidates with illustrative two-second gaps (not part of any candidate). Returned sample intervals distinguish laboratory record, input timeline record and source coordinates; the one-frame trim adjusts subsequent lab record positions. These are sample mappings only; actual source/record and native candidate boundaries must be read back. No arbitrary duration target.
