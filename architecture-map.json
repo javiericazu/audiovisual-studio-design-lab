@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.1",
+  "version": "1.2",
   "updated": "2026-12-15",
-  "sourceCommit": "0cd1a5908c9c0cc9d89a2c9f2cdbea02bd0582ff",
-  "currentNode": "project-overview",
+  "sourceCommit": "7c4f497f7d2385365fce8919cd0535076cc00e70",
+  "currentNode": "project-start",
   "rootIds": [
     "home",
     "projects",
@@ -499,7 +499,7 @@
         "brand-context"
       ],
       "designId": "AV-004-D09",
-      "scope": "Full desktop overview in review. Home/Projects currently use earlier approved entry preview; connect to new workspace after approval. One shared projectId / pieceId / revisionId context, with revisionId absent until a revision exists; exact source and delivery references preserve that identity. Piece is a media-neutral production unit (video, audio, image or other supported deliverable); Videos is the current video-focused presentation, not a storage or API type restriction. No compulsory main piece, no new format or screen.",
+      "scope": "Full desktop overview in review. Home/Projects currently use earlier approved entry preview; connect to new workspace after approval. One shared projectId / pieceId / revisionId context, with revisionId absent until a revision exists; exact source and delivery references preserve that identity. Piece is a media-neutral production unit (video, audio, image or other supported deliverable); Videos is the current video-focused presentation, not a storage or API type restriction. No compulsory main piece, no new format or screen. v0.2: master approval distinct from completed delivery, exact EN/ES references, valid-stage recovery and Project Start link. Visual review pending; full multi-piece implementation not demonstrated.",
       "preview": {
         "designId": "AV-004-D09",
         "query": "",
@@ -571,7 +571,7 @@
         "media-reference"
       ],
       "designId": "AV-004-D09",
-      "scope": "Part of the same overview prototype; not a separate design. Uses the same project/piece/revision identity contract. Blank or derived creation preserves media-neutral piece identity; no existing revision required for blank.",
+      "scope": "Part of the same overview prototype; not a separate design. Uses the same project/piece/revision identity contract. Blank or derived creation preserves media-neutral piece identity; no existing revision required for blank. Language references selected independently; exact source revision retained.",
       "preview": {
         "designId": "AV-004-D09",
         "query": "",
@@ -644,7 +644,7 @@
         "media-reference"
       ],
       "designId": "AV-004-D09",
-      "scope": "Part of the same overview prototype; not a separate design. Uses the same project/piece/revision identity contract. Aggregated view of exact piece/revision deliveries; no separate delivery registry.",
+      "scope": "Part of the same overview prototype; not a separate design. Uses the same project/piece/revision identity contract. Aggregated view of exact piece/revision deliveries; no separate delivery registry. Approved master alone is not Delivered; independent render/destination/receipt records and optional EN/ES references tied to exact revision.",
       "preview": {
         "designId": "AV-004-D09",
         "query": "",
@@ -669,48 +669,91 @@
       "parent": "projects",
       "title": "Project Start",
       "kind": "workspace",
-      "status": "in-progress",
+      "status": "catalog",
       "requires": [
         "project-records",
         "workflow-config",
         "resource-access",
         "media-reference",
-        "brand-context"
+        "brand-context",
+        "asset-catalog",
+        "editorial",
+        "transcription",
+        "resolve-context",
+        "audio-processing",
+        "provider-auth",
+        "review-gates"
       ],
-      "scope": "Approved entry preview; full source setup, identity, readiness and workflow workspace still to design. Retains the shared projectId / pieceId / revisionId context; media-specific fields only when applicable.",
+      "scope": "Full shared Project Start design in review: identity/brief, sources/resources, production settings, pinned workflow and contextual readiness. Reuse existing editor and selector; no live execution. Exact piece context from Overview.",
       "preview": {
-        "designId": "AV-004-D04",
-        "query": "new=1",
-        "entry": "Open New Project → Continue to Project Start",
-        "scope": "Entry preview only"
+        "designId": "AV-004-D10",
+        "query": "",
+        "entry": "Open Project Start",
+        "scope": "Published prototype, in review"
       },
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
           "kind": "required",
-          "scope": "Core to Project Start's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Shared project/piece identity; revision optional until created."
         },
         {
           "capabilityId": "workflow-config",
           "kind": "required",
-          "scope": "Core to Project Start's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Pinned format/preset/piece configuration."
         },
         {
           "capabilityId": "resource-access",
           "kind": "conditional",
-          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+          "scope": "Select/access material when required by the action."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact resource/source identity when used; blank setup can proceed without media."
         },
         {
           "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Brand/series and pinned identity if selected."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Reuse existing compatible assets if selected."
+        },
+        {
+          "capabilityId": "editorial",
           "kind": "conditional",
-          "scope": "When a brand/series or branded asset is selected; unassigned remains valid."
+          "scope": "Research handoff or editorial source context when applicable."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "Dialogue, lyrics, optional language reference when required."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "Native project reuse/preparation only when required."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "Protected Master Audio or audio sync/analysis when applicable."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Selected location/provider authorization only."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Applicable review, preflight and protected version gate; setup review is not editorial lock."
         }
-      ]
+      ],
+      "designId": "AV-004-D10"
     },
     {
       "id": "project-workflow",
@@ -724,12 +767,12 @@
         "review-gates"
       ],
       "designId": "AV-004-D04",
-      "scope": "Approved shared editor entry; full pinned workspace integration pending.",
+      "scope": "Existing approved shared editor reused inside Project Start; new piece-snapshot integration and return in review.",
       "preview": {
-        "designId": "AV-004-D04",
-        "query": "new=1",
-        "entry": "New Project → Continue → Edit Project Workflow",
-        "scope": "Approved shared editor entry; full pinned workspace integration pending."
+        "designId": "AV-004-D10",
+        "query": "",
+        "entry": "Project Start → Edit Project Workflow",
+        "scope": "Shared editor entry; new integration in review"
       },
       "dependencyRequirements": [
         {
@@ -754,14 +797,18 @@
       "parent": "project-start",
       "title": "Sources & Resources",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "resource-access",
         "media-reference",
         "brand-context",
-        "asset-catalog"
+        "asset-catalog",
+        "editorial",
+        "transcription",
+        "provider-auth",
+        "project-records"
       ],
-      "scope": "Complete Project Start source and resource selection; reuse common selector.",
+      "scope": "Sources & Resources view in review. Format-dependent source roles, From Research handoff preview, optional assets, shared selector link and illustrative return; action-specific readiness.",
       "dependencyRequirements": [
         {
           "capabilityId": "resource-access",
@@ -782,8 +829,35 @@
           "capabilityId": "asset-catalog",
           "kind": "conditional",
           "scope": "When browsing, reusing, registering or classifying library resources."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Research handoff where used."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "Existing language/transcript references where relevant."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Authorization of chosen location/provider."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Preserve piece/source association."
         }
-      ]
+      ],
+      "designId": "AV-004-D10",
+      "preview": {
+        "designId": "AV-004-D10",
+        "query": "",
+        "entry": "Open Project Start → Sources & Resources",
+        "scope": "Part of Project Start prototype"
+      }
     },
     {
       "id": "production-workspaces",
@@ -5176,6 +5250,36 @@
       "to": "data-jobs",
       "type": "uses",
       "note": "Future cross-library consolidation reuses existing library and shared services; not a runtime dependency for ordinary browsing."
+    },
+    {
+      "from": "project-start",
+      "to": "project-overview",
+      "type": "opens",
+      "note": "Return to same production; single-piece direct access also valid."
+    },
+    {
+      "from": "project-start",
+      "to": "project-workflow",
+      "type": "uses",
+      "note": "Same existing editor, pinned piece scope."
+    },
+    {
+      "from": "project-sources",
+      "to": "persistent-refs",
+      "type": "uses",
+      "note": "Exact source and language references; action-specific relink."
+    },
+    {
+      "from": "project-sources",
+      "to": "tool-content-research",
+      "type": "uses",
+      "note": "Optional research handoff; not a prerequisite."
+    },
+    {
+      "from": "project-start",
+      "to": "storage-locations",
+      "type": "uses",
+      "note": "Only when access is needed."
     }
   ],
   "routes": [
@@ -5713,7 +5817,9 @@
       "Blank planned pieces need no revision yet; shared resources may be project-scoped; aggregate views may omit piece/revision selection, but individual references resolve exact identity.",
       "Derived/variant source and each delivery carry exact project/piece/revision references; additional destinations do not create pieces.",
       "Selection for inspection does not change the last valid workspace; opening a piece does. No approval or master mutation from adding a piece.",
-      "Use the same project-records capability across UI/MCP, no second project registry. No implementation or schema migration authorized."
+      "Use the same project-records capability across UI/MCP, no second project registry. No implementation or schema migration authorized.",
+      "Master approval and completed delivery are distinct; a revision can have multiple renders, destinations and receipts. EN and ES are independent optional revision-bound references.",
+      "Continue validates current stage against the pinned workflow and availability, restores last valid history stage or Project Start/another valid stage without changing identity/history or creative state."
     ]
   },
   "dependencySemantics": {
