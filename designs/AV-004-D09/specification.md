@@ -15,3 +15,6 @@ Shared Resources lists reference-based resources, provenance, usage and availabi
 
 ## Acceptance
 Review full desktop layout, selection, tabs, exact-revision derivation and variant, adding a piece without invalidating original, single-video example, context handoff and return. Existing approved horizontal catalog and workflows untouched. This is a prototype, not production execution, not a live media preview; no independently rendered PNG or browser execution claimed. Project Start, workspace editing and actual file selector integration follow only as needed.
+
+### Focused interaction safeguards
+Selecting an inspector row does not change the last valid workspace; only opening a piece does. Adding a planned video selects its details but preserves the previous Continue target until the user opens the new video. Derived/variant previews require a registered source revision and store its piece ID and revision separately from display text. A Custom aspect ratio is configured at Project Start. Dialog actions remain outside the scrollable form body.
