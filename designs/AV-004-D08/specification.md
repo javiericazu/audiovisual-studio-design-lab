@@ -1,5 +1,5 @@
 # AV-004-D08 · Studio Guide — Living User Documentation
-Version 0.1 · In review · 2026-12-14 · Parent AV-004
+Version 0.2 · In review · 2026-12-14 · Parent AV-004
 
 ## Approved concept
 Preserve the existing Studio Guide and editable revision/history/restore capabilities. Reorganize practical English documentation around the approved horizontal architecture and production phases. Do not replace the real guide with these sample articles. Reconcile existing operational content in implementation, preserving stable references and history.
@@ -19,3 +19,7 @@ Studio Guide is the practical English user manual; My Project is live project st
 
 ## Navigation and verification
 All five prior global screens link to Studio Guide; invariant header except active item. 17 illustrative articles, four groups, search, navigation, related links, My Project example and local edit/history/restore. Design concept explicitly approved; rendered review pending. No actual guide migration, project reads or PNG. Implement using real shared services; preserve prior approvals.
+
+
+## Design Freeze · terminology alignment v0.2
+Featured Content replaces Featured Presentation, Production Format Builder terminology and three configuration levels briefly aligned. Full Guide/My Project revision intentionally deferred to final Design Freeze; no migration of real guide.

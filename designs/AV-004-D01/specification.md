@@ -1,5 +1,5 @@
 # AV-004-D01 · Production Center — Home
-Version 2.4 · In review, 2026-12-13 · Parent AV-004
+Version 2.5 · In review, 2026-12-13 · Parent AV-004
 
 Previous approved baseline: Home v1.5, commit `4507ebca83cc697d2323c566d638aa233c51f491`. Previous approved prototype: v1.6, commit `9a1a738cf3e6471635ce20d758188bb0ff0ebbcb`. Preserve both in Git history.
 
@@ -88,3 +88,7 @@ The user reviewed the published Home v2.3 desktop prototype and explicitly appro
 
 ## Design Freeze alignment · 2.4
 Approved Home v2.3 visual baseline (reviewed source ad39e311f4e221b41d4eda1812589356cabdf6b5; approval record 1da6bf9d2543db744e0b62d4c10cfecbd285f1e3) preserved. Only Recent Projects changes: one fictional multipiece interview replaces the prior generic interview example to match the Projects catalog, one compact summary with individual video counts, Open Project opens shared overview for multipiece and last valid workspace entry preview for single-video projects. Format/Brand controls, seven formats, Music Video setup, tool families and global header unchanged. Shared project-context-preview.js is a session-local design illustration, not the full vertical workspace. No new project creation service; no real projects. Full Project Overview/New Video and workflows remain next depth. Review affected cards and entry behavior only.
+
+
+## Design Freeze · configurable production formats v2.5
+Preserve Home v2.3 approved baseline and v2.4 multipiece summaries. Featured Content replaces Featured Presentation (same intended format identity). Seven baseline cards retain distribution and icons; normal click opens shared New Project, three-point Edit/Duplicate/Archive menu; archived records remain referenced. Recent Projects Format and Brand controls stay independent and no longer depend on format-card click. New Production Format and Edit use a full-width second-level shared editor, no new global navigation. Identity name/icon, existing stages/tools, add/remove/reorder, Automatic/Review/Disabled (Project Start mandatory), four editable Music Video approaches. New Project common entry includes Brand and Workflow Preset independently, optional Series, four creative approaches without former six component checkboxes; capabilities retained, Master Audio protected; Audio to Video shows exact approved route with Hook Studio available outside defaults. All edits/versions/archiving are illustrative session data; real persistent configuration/UI/MCP and technical dependencies remain implementation. Prior approved visual references preserved. Full vertical workspace pending.

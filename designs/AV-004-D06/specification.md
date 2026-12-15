@@ -1,5 +1,5 @@
 # AV-004-D06 · Libraries — Resource Center
-Version 0.4 · In review · 2026-12-13 · Parent AV-004
+Version 0.5 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 One resource center for six shared libraries, preserving the approved global header and visual identity. Libraries accumulate reusable material and knowledge, not separate project copies. No seventh library or new engine.
@@ -36,3 +36,7 @@ Only Data navigation changes: opens AV-004-D07 Resource Center (Operations Cente
 
 ## Studio Guide navigation alignment · 0.4
 Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual approvals, features and pending visual checks. Previous revision 0.3 at 89ccec70b7e6970a52388a08d767ad68fb4eb9da. No production changes.
+
+
+## Design Freeze · workflow presets entry v0.5
+Keep six approved libraries and brand/context filters. Templates & Presets exposes Workflow Presets and common full-page editor; fictional reusable Silent showcase (Sound Design Disabled), Thematic collection, Recurring editorial. Preset version and format/approach, optional independent brand/series; changes do not silently modify existing snapshots. Visual/Sound descriptions reflect approved DAM direction (thumbnails/video/listening/search/filters/living collections, reuse/adapt/create from reference, hits/pads/melodies/family/note/provenance/licensing). Full browsing interiors and future Initial Library Consolidation remain later depth; no actual scans, dedupe, media movements or import. Data storage selector shared design remains reference.

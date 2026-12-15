@@ -4,12 +4,12 @@
   "title": "Studio Guide — Living User Documentation",
   "category": "Architecture",
   "subcategory": "Navigation",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D08/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
-  "updated": "2026-12-14",
-  "description": "Practical English guide · grouped chapters, search, My Project and revision history previews."
+  "updated": "2026-12-15",
+  "description": "Living user documentation · terminology alignment only; complete guide update deferred."
 }

@@ -1,5 +1,5 @@
 # AV-004-D04 · Projects — Project Catalog
-Version 0.8 · In review · 2026-12-13 · Parent AV-004
+Version 0.9 · In review · 2026-12-13 · Parent AV-004
 
 ## Purpose
 Projects is the complete production catalog, distinct from Home's recent projects. Reuse existing project records, IDs, services and navigation. Do not build a parallel manager. The design is a functional proposal for desktop review, not a production feature or verified inventory.
@@ -55,3 +55,7 @@ Only Studio Guide navigation changes: opens AV-004-D08. Preserve previous visual
 
 ## Design Freeze alignment · 0.8
 Retain current catalog layout, filters (project format, brand, series, status, environment), six fictional records and New Project/Music Video dialog. Interview Project 002 demonstrates four independently tracked videos: two Delivered, one In Production, one Planned. One card per project; aggregate status remains In Progress while work exists; last workspace identifies piece and phase. Project Overview opens the shared preview; Continue opens selected last valid piece. Single-video cards keep direct Project Start/Continue/Open; preview includes Overview access. The shared overview illustrates Videos, Shared Resources and Deliveries, active piece switching, local New Video (blank, derived or creative variant), and independent states; no real editing or creation; local additions reset on reload. Revision is evolution of a piece, creative variant may coexist, extra render/delivery of same revision is not a new piece. Full vertical workspace and persistent data contract remain pending. No new global section.
+
+
+## Design Freeze · project workflow entry v0.9
+Featured Content terminology aligned. Same simplified New Project as Home, optional Brand/Series, independent Workflow Preset, four Music approaches without six creative checkboxes, Audio to Video route and Master Audio. Continue opens Project Start entry with active route and pinned configuration snapshot; shared Project Workflow editor, independent piece context and Save as Preset. Existing Project Overview/Continue retained; Project Start link in piece preview opens editor. Format defaults → preset → piece/project snapshot, no silent propagation. Existing Editorial macro navigation preserved (Storyboard contains Original Sources, analysis/narrative, cards IN/OUT, Rough Cut/Reviewed Storyboard/Reviewed Transcript/Editorial Lock; Final Assembly in Delivery). Multicam macro route preserves existing detailed rules; full internal stages not reinvented. Hook/Rough Cut require actual Resolve timeline reconciliation before acceptance, not text approval. No real project writes, execution or persistence outside session preview.
