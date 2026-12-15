@@ -292,14 +292,29 @@
       "title": "Editorial Lock — Exact Approval & Protected Montage",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D21/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-15",
-      "description": "Canonical exact-version gate · comparison report, discrepancies, protected content, compatible reconciliation, explicit reopening and historical approval."
+      "description": "Canonical exact-version gate · approve/reconcile/unlock, verified compatibility, historical approval and selective downstream dependencies."
+    },
+    {
+      "id": "AV-004-D22",
+      "parent": "AV-004",
+      "title": "Original Sources — Identity, Media & Evidence",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D22/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-15",
+      "description": "Shared source registration · independent media/captions readiness, provenance, verified relink and source intervals for the canonical Draft."
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.13",
-  "updated": "2026-12-15",
-  "sourceCommit": "ac8fad07e6cc70c27880286467a5483b57d353b9",
-  "currentNode": "stage-storyboard-editorial-lock",
+  "version": "1.14",
+  "updated": "2026-12-16",
+  "sourceCommit": "b2c66741defebb80beed2fcb6f4ca8ff879c5d01",
+  "currentNode": "stage-storyboard-original-sources",
   "rootIds": [
     "home",
     "projects",
@@ -1596,7 +1596,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Canonical shared Storyboard. Draft, Rough Cut, Reviewed reconstruction, Reviewed Transcript and Editorial Lock interiors published in review; Original Sources full interior remains pending.",
+      "scope": "Canonical shared Storyboard: all six named interiors have design references in review (Original Sources, Draft, Rough Cut, Reviewed, Reviewed Transcript, Editorial Lock); integrated navigation/Production Flow and visual acceptance remain to be reviewed.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -1635,10 +1635,10 @@
         }
       ],
       "preview": {
-        "designId": "AV-004-D17",
-        "query": "mode=editorial",
-        "entry": "Open shared editorial draft builder",
-        "scope": "Draft interior only; full canonical workspace pending"
+        "designId": "AV-004-D22",
+        "query": "",
+        "entry": "Open Original Sources",
+        "scope": "Entry interior; shared Storyboard design references in review"
       }
     },
     {
@@ -2217,24 +2217,61 @@
       "parent": "stage-storyboard",
       "title": "Original Sources",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "media-reference",
-        "transcription"
+        "resource-access",
+        "editorial",
+        "transcription",
+        "project-records",
+        "provider-auth",
+        "jobs"
       ],
-      "scope": "Original media and transcripts; no new copy required.",
+      "scope": "Canonical source registration and evidence; publication vs media identity, independent media/captions availability, verified relink, source intervals and shared Draft/analysis handoff. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "media-reference",
           "kind": "required",
-          "scope": "Core to Original Sources's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Registered source identity/revision, physical reference, publication provenance and correspondence."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Common authorized selector, storage, actual retrieval/relink and materialization."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Source interval evidence and shared analysis/Draft handoff when requested."
         },
         {
           "capabilityId": "transcription",
           "kind": "conditional",
-          "scope": "When speech/lyrics, transcription, alignment, translation or subtitles are applicable; never require subtitles on every deliverable."
+          "scope": "Existing captions/transcript and explicit speech processing where applicable."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Contextual attachment and independent project/piece references."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Selected provider effective access, metadata/acquisition or paid processing only."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Actual requested materialization, transfer or ASR; not mere inspection."
         }
-      ]
+      ],
+      "designId": "AV-004-D22",
+      "preview": {
+        "designId": "AV-004-D22",
+        "query": "",
+        "entry": "Open Original Sources",
+        "scope": "Published interior, in review"
+      }
     },
     {
       "id": "stage-storyboard-ai-storyboard-draft",
@@ -2454,7 +2491,7 @@
         "workflow-config",
         "resource-access"
       ],
-      "scope": "Canonical exact comparison/report, applicable human approval, protected montage, compatible reconciliation, explicit reopening and historical Lock. Fictional preview; no new gate.",
+      "scope": "Canonical exact report, approve/reconcile/unlock, protected match, historical/current/readiness distinction and selective downstream dependencies. Technical contrast consolidated. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "review-gates",
@@ -6535,9 +6572,10 @@
           "tool-content-research",
           "tool-script-and-narrative",
           "stage-summary-storyboard",
-          "stage-hook-studio"
+          "stage-hook-studio",
+          "stage-storyboard-original-sources"
         ],
-        "rule": "Shared source research and editorial evidence; analysis owns source-linked findings and candidates, Storyboard owns narrative cards/order and versioning, Hook Studio owns alternatives and selection. No native cut or second editorial engine in analysis."
+        "rule": "Shared source research and editorial evidence; analysis owns source-linked findings and candidates, Storyboard owns narrative cards/order and versioning, Hook Studio owns alternatives and selection. No native cut or second editorial engine in analysis. Original Sources owns shared source identity, provenance and selection evidence, reusing common authorized storage and references."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."

@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D22",
+  "parent": "AV-004",
+  "title": "Original Sources — Identity, Media & Evidence",
+  "category": "Architecture",
+  "subcategory": "Production Workspace",
+  "version": "0.1",
+  "status": "in-review",
+  "path": "designs/AV-004-D22/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-15",
+  "description": "Shared source registration · independent media/captions readiness, provenance, verified relink and source intervals for the canonical Draft."
+}
