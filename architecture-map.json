@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.14",
+  "version": "1.15",
   "updated": "2026-12-16",
-  "sourceCommit": "b2c66741defebb80beed2fcb6f4ca8ff879c5d01",
+  "sourceCommit": "62562d8cb2f7739f2c5c0a9deb669e80916b28b1",
   "currentNode": "stage-storyboard-original-sources",
   "rootIds": [
     "home",
@@ -1596,7 +1596,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Canonical shared Storyboard: all six named interiors have design references in review (Original Sources, Draft, Rough Cut, Reviewed, Reviewed Transcript, Editorial Lock); integrated navigation/Production Flow and visual acceptance remain to be reviewed.",
+      "scope": "Canonical shared Storyboard: six interior references in review, technical contrasts consolidated. Documentary continuity reviewed; integrated navigation/Production Flow, exact context return and visual acceptance remain open. No new stage or engine.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2227,7 +2227,7 @@
         "provider-auth",
         "jobs"
       ],
-      "scope": "Canonical source registration and evidence; publication vs media identity, independent media/captions availability, verified relink, source intervals and shared Draft/analysis handoff. Fictional preview.",
+      "scope": "Canonical source evidence; contextual registration, independent captions/media, Caption Intake, authorized storage/relink, exact editorial selection provenance. Technical contrast consolidated. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "media-reference",
@@ -2309,7 +2309,7 @@
         "editorial",
         "review-gates"
       ],
-      "scope": "Shared Rough Cut surface in Editorial Storyboard; native assembly, optional Playback Preparation and human review boundary. Independent Reviewed reconstruction linked separately; Transcript and Lock pending.",
+      "scope": "Shared Rough Cut surface in Editorial Storyboard; native assembly, optional Playback Preparation and human review boundary. Reviewed reconstruction, Transcript and Lock have separate published interior references; integration and visual review pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "resolve-context",
