@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.17",
+  "version": "1.18",
   "updated": "2026-12-16",
-  "sourceCommit": "fa5e8b7291ee84a4973d38877c0881dc7e777e1f",
-  "currentNode": "stage-visual-storyboard",
+  "sourceCommit": "c81c94372aa1955891c13739463e25ccd7af48df",
+  "currentNode": "stage-visual-production",
   "rootIds": [
     "home",
     "projects",
@@ -1729,7 +1729,7 @@
         "workflow-config",
         "review-gates"
       ],
-      "scope": "One shared Visual Storyboard interior; scene/shot planning, optional master clock, IN/OUT visual references, prompts, alternatives and continuity; native record unmapped. Fictional preview; standalone persistence and actual handoff remain targets.",
+      "scope": "Shared Visual Storyboard; scoped editorial/music models, optional master clock, typed references, prompts and planned continuity, exact production handoff target. Technical contrast consolidated; fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -1780,42 +1780,91 @@
       "parent": "production-workspaces",
       "title": "Visual Production",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "visual-production",
+        "media-reference",
+        "resource-access",
+        "jobs",
+        "provider-auth",
+        "asset-catalog",
+        "brand-context",
+        "media-processing",
+        "review-gates",
         "project-records",
         "workflow-config",
-        "visual-production",
-        "asset-catalog",
-        "media-reference"
+        "editorial"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Contextual plan orchestration across Audio to Video, Cinematic and Hybrid; shared Generate B-roll recipe/results, exact plan and return. No native placement; fictional preview.",
       "dependencyRequirements": [
-        {
-          "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
-        },
-        {
-          "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
         {
           "capabilityId": "visual-production",
           "kind": "required",
-          "scope": "Core to Visual Production's stated function; apply to the particular operation, not a global execution gate."
-        },
-        {
-          "capabilityId": "asset-catalog",
-          "kind": "optional",
-          "scope": "Optional enhancement; not a prerequisite for independent work."
+          "scope": "Shared recipe/resource lifecycle, selection and review."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact resource/plan/master refs where applicable, not blank independent brief."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized actual files/transfer/package/import/preview."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Actual requested provider or transfer jobs and recovery."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Actual selected provider capability, permission and cost, no fallback."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Reuse existing global assets and catalog."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "conditional",
+          "scope": "Protect applicable authentic assets and composition roles."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "Actual validation, compatible derivatives or preview."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Exact scoped acceptance and authorized attach where applicable."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Contextual plan/piece/project or authorized target only."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Pinned workflow and return for contextual entry."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Planned shot/insert intervals, selected plan and downstream treatment handoff when applicable."
         }
-      ]
+      ],
+      "designId": "AV-004-D25",
+      "preview": {
+        "designId": "AV-004-D25",
+        "query": "mode=stage",
+        "entry": "Open Visual Production",
+        "scope": "Same published interior, distinct entry, in review"
+      }
     },
     {
       "id": "stage-music-analysis",
@@ -3408,7 +3457,7 @@
         "workflow-config",
         "review-gates"
       ],
-      "scope": "One shared Visual Storyboard interior; scene/shot planning, optional master clock, IN/OUT visual references, prompts, alternatives and continuity; native record unmapped. Fictional preview; standalone persistence and actual handoff remain targets.",
+      "scope": "Shared Visual Storyboard; scoped editorial/music models, optional master clock, typed references, prompts and planned continuity, exact production handoff target. Technical contrast consolidated; fictional preview.",
       "preview": {
         "designId": "AV-004-D24",
         "query": "mode=tool",
@@ -3761,48 +3810,91 @@
       "parent": "tool-family-visual",
       "title": "Generate B-roll",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
-        "resource-access",
-        "media-reference",
-        "jobs",
         "visual-production",
-        "asset-catalog"
+        "media-reference",
+        "resource-access",
+        "jobs",
+        "provider-auth",
+        "asset-catalog",
+        "brand-context",
+        "media-processing",
+        "review-gates",
+        "project-records",
+        "workflow-config",
+        "editorial"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Shared resource-production workspace, autonomous/contextual Generate B-roll; no forced project or master. Independent recipe persistence remains target; fictional preview.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=8",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D25",
+        "query": "mode=tool",
+        "entry": "Open Generate B-roll",
+        "scope": "Same published interior, distinct entry, in review"
       },
       "dependencyRequirements": [
         {
-          "capabilityId": "resource-access",
-          "kind": "conditional",
-          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Shared recipe/resource lifecycle, selection and review."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact resource/plan/master refs where applicable, not blank independent brief."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized actual files/transfer/package/import/preview."
         },
         {
           "capabilityId": "jobs",
           "kind": "conditional",
-          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+          "scope": "Actual requested provider or transfer jobs and recovery."
         },
         {
-          "capabilityId": "visual-production",
-          "kind": "required",
-          "scope": "Core to Generate B-roll's stated function; apply to the particular operation, not a global execution gate."
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Actual selected provider capability, permission and cost, no fallback."
         },
         {
           "capabilityId": "asset-catalog",
           "kind": "optional",
-          "scope": "Optional enhancement; not a prerequisite for independent work."
+          "scope": "Reuse existing global assets and catalog."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "conditional",
+          "scope": "Protect applicable authentic assets and composition roles."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "Actual validation, compatible derivatives or preview."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Exact scoped acceptance and authorized attach where applicable."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Contextual plan/piece/project or authorized target only."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Pinned workflow and return for contextual entry."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Planned shot/insert intervals, selected plan and downstream treatment handoff when applicable."
         }
-      ]
+      ],
+      "designId": "AV-004-D25"
     },
     {
       "id": "tool-graphics-static-motion",
@@ -6638,6 +6730,16 @@
           "stage-audio-and-content-analysis"
         ],
         "rule": "Shared source research and editorial evidence; analysis owns source-linked findings and candidates, Storyboard owns narrative cards/order and versioning, Hook Studio owns alternatives and selection. No native cut or second editorial engine in analysis. Original Sources owns shared source identity, provenance and selection evidence, reusing common authorized storage and references. Audio & Content Analysis reuses evidence/editorial services with exact master audio as independent temporal reference; visual planning is downstream."
+      },
+      {
+        "nodes": [
+          "stage-visual-production",
+          "tool-generate-b-roll",
+          "stage-visual-storyboard",
+          "tool-visual-storyboard",
+          "stage-visual-edit"
+        ],
+        "rule": "One shared visual resource production lifecycle. Visual Storyboard plans; contextual Visual Production coordinates plan scope and independent/contextual Generate B-roll uses the same recipe/result services; actual provider authorization, transfer, selection, preview and scoped acceptance separate. Visual Edit owns treatment/placement/readback. No duplicate generator or compositor; no automatic paid fallback."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."

@@ -337,14 +337,29 @@
       "title": "Visual Storyboard — Scenes, Shots & Continuity",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D24/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-16",
-      "description": "Shared stage and Tool · narrative-linked visual planning, optional master clock, IN/OUT references, prompts and alternatives, planned intervals and production handoff."
+      "description": "Shared visual planning · scoped editorial/music schemas, typed resource roles, immutable prompt references, optional continuity and explicit production handoff."
+    },
+    {
+      "id": "AV-004-D25",
+      "parent": "AV-004",
+      "title": "Visual Production — Shared Generate B-roll Workspace",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D25/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-16",
+      "description": "Contextual production queue and autonomous Generate B-roll · versioned recipes, reference reuse, external/direct authorized paths, result recovery and scoped review."
     }
   ]
 }
