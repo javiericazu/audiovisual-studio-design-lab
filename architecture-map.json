@@ -1,0 +1,3335 @@
+{
+  "schemaVersion": 1,
+  "title": "Audiovisual Studio · Architecture Map",
+  "version": "1.0",
+  "updated": "2026-12-15",
+  "sourceCommit": "4648a5371ab8c5f14cb9dc79dca5458d0371f200",
+  "currentNode": "project-overview",
+  "rootIds": [
+    "home",
+    "projects",
+    "tools",
+    "libraries",
+    "data",
+    "guide"
+  ],
+  "designSystem": {
+    "designId": "AV-DS-001",
+    "note": "Shared visual foundation, not a global navigation tab."
+  },
+  "statusLegend": {
+    "approved": "Approved design within stated scope",
+    "inProgress": "In progress / in review, or approved entry with incomplete interior",
+    "pending": "Pending design or final content"
+  },
+  "scope": "Design Freeze reference only. Nodes include screens, groups, format entries, views, components and gates; not a count of separate screens or development tasks. Functional dependencies are conceptual requirements, not verified engines, operation names, permissions or implementation status.",
+  "capabilities": [
+    {
+      "id": "project-records",
+      "description": "Project, piece and revision identity; independent state, last valid workspace and source relationships.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "workflow-config",
+      "description": "Versioned production formats, presets and project/piece snapshots; dynamic stages and execution modes.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "resource-access",
+      "description": "Authorized location registry, effective read/write permissions, common source and destination selection and local materialization when needed.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "media-reference",
+      "description": "Persistent identity and revision separate from physical location; verified copies, missing/offline and relink.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "brand-context",
+      "description": "Brand and optional series, pinned identity and reusable resources; no compulsory association.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "asset-catalog",
+      "description": "Resource metadata, search, tags, collections, provenance, licenses and reuse without physical duplication.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "media-processing",
+      "description": "Shared inspect, preview, conversion, extraction, remux and rendering utilities.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "resolve-context",
+      "description": "Resolve project/timeline identity, editable handoff, native operations and reconciliation of actual timeline changes.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "editorial",
+      "description": "Source analysis, script, timed cards/segments, IN/OUT, edit versions and reviewed structure.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "transcription",
+      "description": "Transcription, translation, time alignment, review, subtitle resources and export.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "review-gates",
+      "description": "Human acceptance tied to exact revision; Editorial Lock, protected originals, technical readiness and explicit reopening.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "visual-production",
+      "description": "Visual planning, generation, composition, graphics, framing, templates and versioned previews.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "audio-processing",
+      "description": "Audio analysis, synchronization, separation, mixing and protected master audio; distinct music/spoken capabilities.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "delivery-records",
+      "description": "Render, audiovisual QA, exact master/subtitle/timeline references, authorized destinations and receipts.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "jobs",
+      "description": "Job progress, transfers, retries, integrity, preflight, audit and receipts.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "provider-auth",
+      "description": "Provider/system authorization, accounts and effective permissions; no credential duplication.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "engine-registry",
+      "description": "Capability inventory and exposure through UI/MCP; distinguish official, implemented, exposed, authorized and verified.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "agent-control",
+      "description": "Agent sessions, execution control and integration contracts; planned bridge is not a verified capability.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "maintenance",
+      "description": "Storage health, temporary files, backup/recovery, safe lifecycle and diagnostics.",
+      "technicalStatus": "not-assessed-in-design-map"
+    },
+    {
+      "id": "guide-content",
+      "description": "Versioned user guidance, history and My Project derived from the same project/workflow state.",
+      "technicalStatus": "not-assessed-in-design-map"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "home",
+      "parent": null,
+      "title": "Home",
+      "kind": "screen",
+      "status": "catalog",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "brand-context"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved first-level screen; logo returns here.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "",
+        "entry": "Open design",
+        "scope": "Published design"
+      }
+    },
+    {
+      "id": "projects",
+      "parent": null,
+      "title": "Projects",
+      "kind": "screen",
+      "status": "catalog",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "brand-context"
+      ],
+      "designId": "AV-004-D04",
+      "scope": "Approved project catalog.",
+      "preview": {
+        "designId": "AV-004-D04",
+        "query": "",
+        "entry": "Open design",
+        "scope": "Published design"
+      }
+    },
+    {
+      "id": "tools",
+      "parent": null,
+      "title": "Tools",
+      "kind": "screen",
+      "status": "catalog",
+      "requires": [
+        "engine-registry",
+        "resource-access"
+      ],
+      "designId": "AV-004-D05",
+      "scope": "Approved catalog of 23 tools, not completed tool workspaces.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "",
+        "entry": "Open design",
+        "scope": "Published design"
+      }
+    },
+    {
+      "id": "libraries",
+      "parent": null,
+      "title": "Libraries",
+      "kind": "screen",
+      "status": "catalog",
+      "requires": [
+        "asset-catalog",
+        "brand-context",
+        "media-reference"
+      ],
+      "designId": "AV-004-D06",
+      "scope": "Approved catalog of six libraries.",
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "",
+        "entry": "Open design",
+        "scope": "Published design"
+      }
+    },
+    {
+      "id": "data",
+      "parent": null,
+      "title": "Data",
+      "kind": "screen",
+      "status": "catalog",
+      "requires": [
+        "resource-access",
+        "engine-registry",
+        "jobs"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved Data Operations Center overview.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "",
+        "entry": "Open design",
+        "scope": "Published design"
+      }
+    },
+    {
+      "id": "guide",
+      "parent": null,
+      "title": "Studio Guide",
+      "kind": "screen",
+      "status": "catalog",
+      "requires": [
+        "guide-content",
+        "project-records"
+      ],
+      "designId": "AV-004-D08",
+      "scope": "Approved structure; final content remains deferred.",
+      "preview": {
+        "designId": "AV-004-D08",
+        "query": "",
+        "entry": "Open design",
+        "scope": "Published design"
+      }
+    },
+    {
+      "id": "formats",
+      "parent": "home",
+      "title": "Production Formats",
+      "kind": "group",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Seven baseline format cards and configuration entry.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "",
+        "entry": "Open Home → Production Formats",
+        "scope": "Seven baseline format cards and configuration entry."
+      }
+    },
+    {
+      "id": "new-project",
+      "parent": "home",
+      "title": "New Project",
+      "kind": "component",
+      "status": "catalog",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "brand-context"
+      ],
+      "designId": "AV-004-D04",
+      "scope": "Shared approved creation dialog.",
+      "preview": {
+        "designId": "AV-004-D04",
+        "query": "new=1",
+        "entry": "Open New Project",
+        "scope": "Shared approved creation dialog."
+      }
+    },
+    {
+      "id": "format-builder",
+      "parent": "home",
+      "title": "Production Format Builder",
+      "kind": "component",
+      "status": "catalog",
+      "requires": [
+        "workflow-config",
+        "engine-registry"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Shared editor used for format, preset and piece/project configuration.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "editor=format&target=music",
+        "entry": "Open Format Builder (Music Video example)",
+        "scope": "Shared editor used for format, preset and piece/project configuration."
+      }
+    },
+    {
+      "id": "default-workflow",
+      "parent": "home",
+      "title": "Default Workflow",
+      "kind": "view",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved selector; detailed routes are not new screens.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "",
+        "entry": "Open Home → Default Workflow",
+        "scope": "Approved selector; detailed routes are not new screens."
+      }
+    },
+    {
+      "id": "recent-projects",
+      "parent": "home",
+      "title": "Recent Projects",
+      "kind": "view",
+      "status": "catalog",
+      "requires": [
+        "project-records",
+        "brand-context"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved multipiece cards and filters.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "",
+        "entry": "Open Home → Recent Projects",
+        "scope": "Approved multipiece cards and filters."
+      }
+    },
+    {
+      "id": "project-overview",
+      "parent": "projects",
+      "title": "Project Overview",
+      "kind": "screen",
+      "status": "catalog",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "media-reference",
+        "delivery-records",
+        "brand-context"
+      ],
+      "designId": "AV-004-D09",
+      "scope": "Full desktop overview in review. Home/Projects currently use earlier approved entry preview; connect to new workspace after approval.",
+      "preview": {
+        "designId": "AV-004-D09",
+        "query": "",
+        "entry": "Open design",
+        "scope": "Published design"
+      }
+    },
+    {
+      "id": "overview-videos",
+      "parent": "project-overview",
+      "title": "Videos",
+      "kind": "view",
+      "status": "catalog",
+      "requires": [
+        "project-records"
+      ],
+      "designId": "AV-004-D09",
+      "scope": "Part of the same overview prototype; not a separate design.",
+      "preview": {
+        "designId": "AV-004-D09",
+        "query": "",
+        "entry": "Open Project Overview → Videos",
+        "scope": "Part of the same overview prototype; not a separate design."
+      }
+    },
+    {
+      "id": "overview-new-video",
+      "parent": "project-overview",
+      "title": "New Video",
+      "kind": "view",
+      "status": "catalog",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "media-reference"
+      ],
+      "designId": "AV-004-D09",
+      "scope": "Part of the same overview prototype; not a separate design.",
+      "preview": {
+        "designId": "AV-004-D09",
+        "query": "",
+        "entry": "Open Project Overview → New Video",
+        "scope": "Part of the same overview prototype; not a separate design."
+      }
+    },
+    {
+      "id": "overview-shared",
+      "parent": "project-overview",
+      "title": "Shared Resources",
+      "kind": "view",
+      "status": "catalog",
+      "requires": [
+        "asset-catalog",
+        "media-reference",
+        "resource-access"
+      ],
+      "designId": "AV-004-D09",
+      "scope": "Part of the same overview prototype; not a separate design.",
+      "preview": {
+        "designId": "AV-004-D09",
+        "query": "",
+        "entry": "Open Project Overview → Shared Resources",
+        "scope": "Part of the same overview prototype; not a separate design."
+      }
+    },
+    {
+      "id": "overview-deliveries",
+      "parent": "project-overview",
+      "title": "Deliveries",
+      "kind": "view",
+      "status": "catalog",
+      "requires": [
+        "delivery-records",
+        "media-reference"
+      ],
+      "designId": "AV-004-D09",
+      "scope": "Part of the same overview prototype; not a separate design.",
+      "preview": {
+        "designId": "AV-004-D09",
+        "query": "",
+        "entry": "Open Project Overview → Deliveries",
+        "scope": "Part of the same overview prototype; not a separate design."
+      }
+    },
+    {
+      "id": "project-start",
+      "parent": "projects",
+      "title": "Project Start",
+      "kind": "workspace",
+      "status": "in-progress",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "resource-access",
+        "media-reference",
+        "brand-context"
+      ],
+      "scope": "Approved entry preview; full source setup, identity, readiness and workflow workspace still to design.",
+      "preview": {
+        "designId": "AV-004-D04",
+        "query": "new=1",
+        "entry": "Open New Project → Continue to Project Start",
+        "scope": "Entry preview only"
+      }
+    },
+    {
+      "id": "project-workflow",
+      "parent": "project-start",
+      "title": "Edit Project Workflow",
+      "kind": "component",
+      "status": "catalog",
+      "requires": [
+        "workflow-config",
+        "project-records",
+        "review-gates"
+      ],
+      "designId": "AV-004-D04",
+      "scope": "Approved shared editor entry; full pinned workspace integration pending.",
+      "preview": {
+        "designId": "AV-004-D04",
+        "query": "new=1",
+        "entry": "New Project → Continue → Edit Project Workflow",
+        "scope": "Approved shared editor entry; full pinned workspace integration pending."
+      }
+    },
+    {
+      "id": "project-sources",
+      "parent": "project-start",
+      "title": "Sources & Resources",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "brand-context",
+        "asset-catalog"
+      ],
+      "scope": "Complete Project Start source and resource selection; reuse common selector."
+    },
+    {
+      "id": "production-workspaces",
+      "parent": "projects",
+      "title": "Production Workspaces",
+      "kind": "group",
+      "status": "pending",
+      "requires": [
+        "workflow-config",
+        "project-records",
+        "review-gates"
+      ],
+      "scope": "Dynamic navigation uses the selected format/preset/piece snapshot. Stages below are shared where appropriate, not a single mandatory sequence."
+    },
+    {
+      "id": "stage-multicam-edit",
+      "parent": "production-workspaces",
+      "title": "Multicam Edit",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "resolve-context",
+        "editorial",
+        "visual-production",
+        "audio-processing",
+        "review-gates",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-hook-studio",
+      "parent": "production-workspaces",
+      "title": "Hook Studio",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "resolve-context",
+        "review-gates",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-visual-edit",
+      "parent": "production-workspaces",
+      "title": "Visual Edit",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "visual-production",
+        "resolve-context",
+        "review-gates",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-sound-design",
+      "parent": "production-workspaces",
+      "title": "Sound Design",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "audio-processing",
+        "asset-catalog",
+        "resolve-context",
+        "review-gates",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-delivery",
+      "parent": "production-workspaces",
+      "title": "Delivery",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "delivery-records",
+        "media-reference",
+        "resource-access",
+        "review-gates",
+        "transcription",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-content-analysis",
+      "parent": "production-workspaces",
+      "title": "Content Analysis",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "transcription",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-summary-storyboard",
+      "parent": "production-workspaces",
+      "title": "Summary Storyboard",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "resolve-context",
+        "review-gates",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-rough-cut",
+      "parent": "production-workspaces",
+      "title": "Rough Cut",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "resolve-context",
+        "review-gates",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-storyboard",
+      "parent": "production-workspaces",
+      "title": "Storyboard",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "resolve-context",
+        "transcription",
+        "review-gates",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-audio-and-content-analysis",
+      "parent": "production-workspaces",
+      "title": "Audio & Content Analysis",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "transcription",
+        "audio-processing",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-visual-storyboard",
+      "parent": "production-workspaces",
+      "title": "Visual Storyboard",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "visual-production",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-visual-production",
+      "parent": "production-workspaces",
+      "title": "Visual Production",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "visual-production",
+        "asset-catalog",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-music-analysis",
+      "parent": "production-workspaces",
+      "title": "Music Analysis",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "audio-processing",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-narrative-storyboard",
+      "parent": "production-workspaces",
+      "title": "Narrative Storyboard",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "visual-production",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-visual-concept",
+      "parent": "production-workspaces",
+      "title": "Visual Concept",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "visual-production",
+        "asset-catalog",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-visual-collections",
+      "parent": "production-workspaces",
+      "title": "Visual Collections",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "visual-production",
+        "asset-catalog",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-lyrics-synchronization",
+      "parent": "production-workspaces",
+      "title": "Lyrics Synchronization",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "audio-processing",
+        "transcription",
+        "visual-production",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-visual-composition",
+      "parent": "production-workspaces",
+      "title": "Visual Composition",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "visual-production",
+        "asset-catalog",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-creative-development",
+      "parent": "production-workspaces",
+      "title": "Creative Development",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "visual-production",
+        "audio-processing",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-presentation-and-branding",
+      "parent": "production-workspaces",
+      "title": "Presentation & Branding",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "visual-production",
+        "brand-context",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-final-assembly",
+      "parent": "production-workspaces",
+      "title": "Final Assembly",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "resolve-context",
+        "delivery-records",
+        "review-gates",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-visual-collection",
+      "parent": "production-workspaces",
+      "title": "Visual Collection",
+      "kind": "workspace",
+      "status": "pending",
+      "requires": [
+        "project-records",
+        "workflow-config",
+        "asset-catalog",
+        "visual-production",
+        "media-reference"
+      ],
+      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation."
+    },
+    {
+      "id": "stage-storyboard-original-sources",
+      "parent": "stage-storyboard",
+      "title": "Original Sources",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "media-reference",
+        "transcription"
+      ],
+      "scope": "Original media and transcripts; no new copy required."
+    },
+    {
+      "id": "stage-storyboard-ai-storyboard-draft",
+      "parent": "stage-storyboard",
+      "title": "AI Storyboard · Draft",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "editorial"
+      ],
+      "scope": "Cards, source segments, IN/OUT, Full Block / By Segment, reversible revisions."
+    },
+    {
+      "id": "stage-storyboard-rough-cut-resolve-review",
+      "parent": "stage-storyboard",
+      "title": "Rough Cut / Resolve review",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "resolve-context",
+        "editorial",
+        "review-gates"
+      ],
+      "scope": "Editable timeline, optional Playback Preparation, actual audiovisual review."
+    },
+    {
+      "id": "stage-storyboard-reviewed-storyboard",
+      "parent": "stage-storyboard",
+      "title": "Reviewed Storyboard",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "editorial",
+        "resolve-context"
+      ],
+      "scope": "Independent reviewed version; Full Card, history and reconciliation."
+    },
+    {
+      "id": "stage-storyboard-reviewed-transcript",
+      "parent": "stage-storyboard",
+      "title": "Reviewed Transcript",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "transcription",
+        "review-gates"
+      ],
+      "scope": "Actual edited audio, card-linked review and explicit acceptance."
+    },
+    {
+      "id": "stage-storyboard-editorial-lock",
+      "parent": "stage-storyboard",
+      "title": "Editorial Lock",
+      "kind": "review gate",
+      "status": "pending",
+      "requires": [
+        "review-gates"
+      ],
+      "scope": "Explicit exact-version gate; not bypassed by Automatic or Disabled."
+    },
+    {
+      "id": "stage-multicam-edit-source-roles-and-synchronization",
+      "parent": "stage-multicam-edit",
+      "title": "Source roles & synchronization",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "resolve-context",
+        "audio-processing"
+      ],
+      "scope": "Source identity and actual sync."
+    },
+    {
+      "id": "stage-multicam-edit-layout-and-framing",
+      "parent": "stage-multicam-edit",
+      "title": "Layout & framing",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "visual-production",
+        "resolve-context"
+      ],
+      "scope": "Native layout intervals and framing."
+    },
+    {
+      "id": "stage-multicam-edit-01-interview-ok",
+      "parent": "stage-multicam-edit",
+      "title": "01_INTERVIEW OK",
+      "kind": "review gate",
+      "status": "pending",
+      "requires": [
+        "review-gates",
+        "resolve-context"
+      ],
+      "scope": "Human audiovisual acceptance before hook."
+    },
+    {
+      "id": "stage-hook-studio-hook-alternatives-and-resolve-review",
+      "parent": "stage-hook-studio",
+      "title": "Hook alternatives & Resolve review",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "editorial",
+        "resolve-context",
+        "review-gates"
+      ],
+      "scope": "Editable alternatives, actual cut reconciliation and human acceptance."
+    },
+    {
+      "id": "stage-visual-edit-treatments-and-previews",
+      "parent": "stage-visual-edit",
+      "title": "Treatments & previews",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "visual-production",
+        "review-gates"
+      ],
+      "scope": "Card/interval treatments, layers, previews and approval."
+    },
+    {
+      "id": "stage-sound-design-sound-timeline-and-review",
+      "parent": "stage-sound-design",
+      "title": "Sound Timeline & Review",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "audio-processing",
+        "review-gates"
+      ],
+      "scope": "Position, trim, volume, fades, listening and transfer."
+    },
+    {
+      "id": "stage-delivery-master-and-qa",
+      "parent": "stage-delivery",
+      "title": "Master & QA",
+      "kind": "review gate",
+      "status": "pending",
+      "requires": [
+        "delivery-records",
+        "review-gates"
+      ],
+      "scope": "Exact revision, MASTER OK and render verification."
+    },
+    {
+      "id": "stage-delivery-subtitles-en-es",
+      "parent": "stage-delivery",
+      "title": "Subtitles EN / ES",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "transcription",
+        "media-reference"
+      ],
+      "scope": "Optional exact-master subtitle references."
+    },
+    {
+      "id": "stage-delivery-destinations-and-receipts",
+      "parent": "stage-delivery",
+      "title": "Destinations & receipts",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "delivery-records",
+        "resource-access",
+        "jobs"
+      ],
+      "scope": "Authorized destinations and verification."
+    },
+    {
+      "id": "format-multicam",
+      "parent": "formats",
+      "title": "Multicam Interview",
+      "kind": "format",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved default format configuration; not a completed production workspace.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "editor=format&target=multicam",
+        "entry": "Open format editor",
+        "scope": "Approved default format configuration; not a completed production workspace."
+      }
+    },
+    {
+      "id": "format-summary",
+      "parent": "formats",
+      "title": "Video Summary",
+      "kind": "format",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved default format configuration; not a completed production workspace.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "editor=format&target=summary",
+        "entry": "Open format editor",
+        "scope": "Approved default format configuration; not a completed production workspace."
+      }
+    },
+    {
+      "id": "format-editorial",
+      "parent": "formats",
+      "title": "Editorial Video",
+      "kind": "format",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved default format configuration; not a completed production workspace.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "editor=format&target=editorial",
+        "entry": "Open format editor",
+        "scope": "Approved default format configuration; not a completed production workspace."
+      }
+    },
+    {
+      "id": "format-audio",
+      "parent": "formats",
+      "title": "Audio to Video",
+      "kind": "format",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved default format configuration; not a completed production workspace.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "editor=format&target=audio",
+        "entry": "Open format editor",
+        "scope": "Approved default format configuration; not a completed production workspace."
+      }
+    },
+    {
+      "id": "format-music",
+      "parent": "formats",
+      "title": "Music Video",
+      "kind": "format",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved default format configuration; not a completed production workspace.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "editor=format&target=music",
+        "entry": "Open format editor",
+        "scope": "Approved default format configuration; not a completed production workspace."
+      }
+    },
+    {
+      "id": "format-music-cinematic",
+      "parent": "format-music",
+      "title": "Cinematic Music Video",
+      "kind": "format approach",
+      "status": "catalog",
+      "requires": [
+        "workflow-config",
+        "audio-processing"
+      ],
+      "designId": "AV-004-D04",
+      "scope": "Approved creative approach entry; select approach in dialog.",
+      "preview": {
+        "designId": "AV-004-D04",
+        "query": "new=1&format=music",
+        "entry": "Open Music Video → select Cinematic Music Video",
+        "scope": "Approved creative approach entry; select approach in dialog."
+      }
+    },
+    {
+      "id": "format-music-thematic",
+      "parent": "format-music",
+      "title": "Thematic Music Video",
+      "kind": "format approach",
+      "status": "catalog",
+      "requires": [
+        "workflow-config",
+        "audio-processing"
+      ],
+      "designId": "AV-004-D04",
+      "scope": "Approved creative approach entry; select approach in dialog.",
+      "preview": {
+        "designId": "AV-004-D04",
+        "query": "new=1&format=music",
+        "entry": "Open Music Video → select Thematic Music Video",
+        "scope": "Approved creative approach entry; select approach in dialog."
+      }
+    },
+    {
+      "id": "format-music-lyric",
+      "parent": "format-music",
+      "title": "Lyric Video",
+      "kind": "format approach",
+      "status": "catalog",
+      "requires": [
+        "workflow-config",
+        "audio-processing"
+      ],
+      "designId": "AV-004-D04",
+      "scope": "Approved creative approach entry; select approach in dialog.",
+      "preview": {
+        "designId": "AV-004-D04",
+        "query": "new=1&format=music",
+        "entry": "Open Music Video → select Lyric Video",
+        "scope": "Approved creative approach entry; select approach in dialog."
+      }
+    },
+    {
+      "id": "format-music-hybrid",
+      "parent": "format-music",
+      "title": "Hybrid Music Video",
+      "kind": "format approach",
+      "status": "catalog",
+      "requires": [
+        "workflow-config",
+        "audio-processing"
+      ],
+      "designId": "AV-004-D04",
+      "scope": "Approved creative approach entry; select approach in dialog.",
+      "preview": {
+        "designId": "AV-004-D04",
+        "query": "new=1&format=music",
+        "entry": "Open Music Video → select Hybrid Music Video",
+        "scope": "Approved creative approach entry; select approach in dialog."
+      }
+    },
+    {
+      "id": "format-featured",
+      "parent": "formats",
+      "title": "Featured Content",
+      "kind": "format",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved default format configuration; not a completed production workspace.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "editor=format&target=featured",
+        "entry": "Open format editor",
+        "scope": "Approved default format configuration; not a completed production workspace."
+      }
+    },
+    {
+      "id": "format-showcase",
+      "parent": "formats",
+      "title": "Image Showcase",
+      "kind": "format",
+      "status": "catalog",
+      "requires": [
+        "workflow-config"
+      ],
+      "designId": "AV-004-D01",
+      "scope": "Approved default format configuration; not a completed production workspace.",
+      "preview": {
+        "designId": "AV-004-D01",
+        "query": "editor=format&target=showcase",
+        "entry": "Open format editor",
+        "scope": "Approved default format configuration; not a completed production workspace."
+      }
+    },
+    {
+      "id": "tool-family-content",
+      "parent": "tools",
+      "title": "Content Tools",
+      "kind": "group",
+      "status": "catalog",
+      "requires": [
+        "engine-registry"
+      ],
+      "designId": "AV-004-D05",
+      "scope": "Approved catalog grouping; tool workspaces are separate.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "",
+        "entry": "Open Tools → Content Tools",
+        "scope": "Approved catalog grouping; tool workspaces are separate."
+      }
+    },
+    {
+      "id": "tool-content-research",
+      "parent": "tool-family-content",
+      "title": "Content Research",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "editorial",
+        "asset-catalog"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=0",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-script-and-narrative",
+      "parent": "tool-family-content",
+      "title": "Script & Narrative",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "editorial"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=1",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-cut-editor",
+      "parent": "tool-family-content",
+      "title": "Cut Editor",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "editorial",
+        "resolve-context"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=2",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-hook-studio",
+      "parent": "tool-family-content",
+      "title": "Hook Studio",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "editorial",
+        "resolve-context",
+        "review-gates"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=3",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-visual-storyboard",
+      "parent": "tool-family-content",
+      "title": "Visual Storyboard",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "editorial",
+        "visual-production"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=16",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-family-layout",
+      "parent": "tools",
+      "title": "Layout Tools",
+      "kind": "group",
+      "status": "catalog",
+      "requires": [
+        "engine-registry"
+      ],
+      "designId": "AV-004-D05",
+      "scope": "Approved catalog grouping; tool workspaces are separate.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "",
+        "entry": "Open Tools → Layout Tools",
+        "scope": "Approved catalog grouping; tool workspaces are separate."
+      }
+    },
+    {
+      "id": "tool-multicam-editor",
+      "parent": "tool-family-layout",
+      "title": "Multicam Editor",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "resolve-context",
+        "audio-processing",
+        "editorial"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=4",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-aspect-ratio-adapter",
+      "parent": "tool-family-layout",
+      "title": "Aspect Ratio Adapter",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "visual-production",
+        "media-processing"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=5",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-layout-composer",
+      "parent": "tool-family-layout",
+      "title": "Layout Composer",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "visual-production",
+        "resolve-context"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=6",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-auto-reframe",
+      "parent": "tool-family-layout",
+      "title": "Auto Reframe",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "visual-production",
+        "resolve-context"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=7",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-image-sequence-composer",
+      "parent": "tool-family-layout",
+      "title": "Image Sequence Composer",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "visual-production",
+        "media-processing",
+        "asset-catalog"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=17",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-family-visual",
+      "parent": "tools",
+      "title": "Visual Tools",
+      "kind": "group",
+      "status": "catalog",
+      "requires": [
+        "engine-registry"
+      ],
+      "designId": "AV-004-D05",
+      "scope": "Approved catalog grouping; tool workspaces are separate.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "",
+        "entry": "Open Tools → Visual Tools",
+        "scope": "Approved catalog grouping; tool workspaces are separate."
+      }
+    },
+    {
+      "id": "tool-generate-b-roll",
+      "parent": "tool-family-visual",
+      "title": "Generate B-roll",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "visual-production",
+        "asset-catalog"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=8",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-graphics-static-motion",
+      "parent": "tool-family-visual",
+      "title": "Graphics Static/Motion",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "visual-production",
+        "asset-catalog"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=9",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-reframe-content",
+      "parent": "tool-family-visual",
+      "title": "Reframe + Content",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "visual-production",
+        "resolve-context"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=10",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-music-visual-composer",
+      "parent": "tool-family-visual",
+      "title": "Music Visual Composer",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "visual-production",
+        "audio-processing",
+        "transcription"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=18",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-audio-visualizer",
+      "parent": "tool-family-visual",
+      "title": "Audio Visualizer",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "audio-processing",
+        "visual-production"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=19",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-family-audio",
+      "parent": "tools",
+      "title": "Audio Tools",
+      "kind": "group",
+      "status": "catalog",
+      "requires": [
+        "engine-registry"
+      ],
+      "designId": "AV-004-D05",
+      "scope": "Approved catalog grouping; tool workspaces are separate.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "",
+        "entry": "Open Tools → Audio Tools",
+        "scope": "Approved catalog grouping; tool workspaces are separate."
+      }
+    },
+    {
+      "id": "tool-sound-design",
+      "parent": "tool-family-audio",
+      "title": "Sound Design",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "audio-processing",
+        "asset-catalog",
+        "resolve-context"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=11",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-music-analyzer",
+      "parent": "tool-family-audio",
+      "title": "Music Analyzer",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "audio-processing"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=20",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-audio-replace-and-sync",
+      "parent": "tool-family-audio",
+      "title": "Audio Replace & Sync",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "audio-processing",
+        "media-processing"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=21",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-audio-separation",
+      "parent": "tool-family-audio",
+      "title": "Audio Separation",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "audio-processing"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=13",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-family-media",
+      "parent": "tools",
+      "title": "Media & Delivery Tools",
+      "kind": "group",
+      "status": "catalog",
+      "requires": [
+        "engine-registry"
+      ],
+      "designId": "AV-004-D05",
+      "scope": "Approved catalog grouping; tool workspaces are separate.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "",
+        "entry": "Open Tools → Media & Delivery Tools",
+        "scope": "Approved catalog grouping; tool workspaces are separate."
+      }
+    },
+    {
+      "id": "tool-subtitles",
+      "parent": "tool-family-media",
+      "title": "Subtitles",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "transcription",
+        "media-processing"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=12",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-media-converter",
+      "parent": "tool-family-media",
+      "title": "Media Converter",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "media-processing"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=14",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-video-patcher",
+      "parent": "tool-family-media",
+      "title": "Video Patcher",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "media-processing",
+        "delivery-records"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=15",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "tool-delivery-manager",
+      "parent": "tool-family-media",
+      "title": "Delivery Manager",
+      "kind": "tool workspace",
+      "status": "pending",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "jobs",
+        "delivery-records",
+        "jobs",
+        "media-processing"
+      ],
+      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "preview": {
+        "designId": "AV-004-D05",
+        "query": "tool=22",
+        "entry": "Open existing tool catalog detail",
+        "scope": "Catalog detail only"
+      }
+    },
+    {
+      "id": "library-templates",
+      "parent": "libraries",
+      "title": "Templates & Presets",
+      "kind": "library workspace",
+      "status": "in-progress",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "workflow-config",
+        "asset-catalog"
+      ],
+      "scope": "Existing library access/details approved; full interior design pending.",
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "library=templates",
+        "entry": "Open existing library view",
+        "scope": "Current preview, not full interior"
+      }
+    },
+    {
+      "id": "library-brand",
+      "parent": "libraries",
+      "title": "Brand Library",
+      "kind": "library workspace",
+      "status": "in-progress",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "brand-context",
+        "asset-catalog"
+      ],
+      "scope": "Existing library access/details approved; full interior design pending.",
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "library=brand",
+        "entry": "Open existing library view",
+        "scope": "Current preview, not full interior"
+      }
+    },
+    {
+      "id": "library-visual",
+      "parent": "libraries",
+      "title": "Visual Library",
+      "kind": "library workspace",
+      "status": "in-progress",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "asset-catalog",
+        "visual-production"
+      ],
+      "scope": "Existing library access/details approved; full interior design pending.",
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "library=visual",
+        "entry": "Open existing library view",
+        "scope": "Current preview, not full interior"
+      }
+    },
+    {
+      "id": "library-graphics",
+      "parent": "libraries",
+      "title": "Graphics Library",
+      "kind": "library workspace",
+      "status": "in-progress",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "asset-catalog",
+        "visual-production"
+      ],
+      "scope": "Existing library access/details approved; full interior design pending.",
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "library=graphics",
+        "entry": "Open existing library view",
+        "scope": "Current preview, not full interior"
+      }
+    },
+    {
+      "id": "library-sound",
+      "parent": "libraries",
+      "title": "Sound Library",
+      "kind": "library workspace",
+      "status": "in-progress",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "asset-catalog",
+        "audio-processing"
+      ],
+      "scope": "Existing library access/details approved; full interior design pending.",
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "library=sound",
+        "entry": "Open existing library view",
+        "scope": "Current preview, not full interior"
+      }
+    },
+    {
+      "id": "library-skills",
+      "parent": "libraries",
+      "title": "Skills Library",
+      "kind": "library workspace",
+      "status": "in-progress",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "asset-catalog",
+        "engine-registry"
+      ],
+      "scope": "Existing library access/details approved; full interior design pending.",
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "library=skills",
+        "entry": "Open existing library view",
+        "scope": "Current preview, not full interior"
+      }
+    },
+    {
+      "id": "workflow-presets",
+      "parent": "library-templates",
+      "title": "Workflow Presets",
+      "kind": "view",
+      "status": "catalog",
+      "requires": [
+        "workflow-config",
+        "brand-context"
+      ],
+      "designId": "AV-004-D06",
+      "scope": "Approved preset entry and shared editor.",
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "library=templates",
+        "entry": "Open Templates & Presets → Workflow Presets",
+        "scope": "Approved preset entry and shared editor."
+      }
+    },
+    {
+      "id": "living-collections",
+      "parent": "library-visual",
+      "title": "Living Collections",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "asset-catalog",
+        "visual-production",
+        "media-reference"
+      ],
+      "scope": "Use / expand / new collection; reuse, adapt and create from reference; full DAM interior pending."
+    },
+    {
+      "id": "visual-browse",
+      "parent": "library-visual",
+      "title": "Browse & preview",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "asset-catalog",
+        "media-processing"
+      ],
+      "scope": "Thumbnails, footage preview, filters and discovery."
+    },
+    {
+      "id": "sound-browse",
+      "parent": "library-sound",
+      "title": "Browse & listen",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "asset-catalog",
+        "audio-processing"
+      ],
+      "scope": "Immediate listening, families, notes, hits, pads, melodies, music and SFX."
+    },
+    {
+      "id": "data-files",
+      "parent": "data",
+      "title": "File Manager",
+      "kind": "workspace",
+      "status": "catalog",
+      "requires": [
+        "resource-access",
+        "media-reference",
+        "media-processing",
+        "jobs"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved File Manager preview, not real filesystem operations.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=files",
+        "entry": "Open File Manager",
+        "scope": "Approved File Manager preview, not real filesystem operations."
+      }
+    },
+    {
+      "id": "data-jobs",
+      "parent": "data",
+      "title": "Jobs & Transfers",
+      "kind": "workspace",
+      "status": "in-progress",
+      "requires": [
+        "jobs",
+        "resource-access"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved overview/initial detail; deeper interactions only as required.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=jobs",
+        "entry": "Open Jobs & Transfers",
+        "scope": "Approved overview/initial detail; deeper interactions only as required."
+      }
+    },
+    {
+      "id": "data-integrations",
+      "parent": "data",
+      "title": "Integrations",
+      "kind": "workspace",
+      "status": "in-progress",
+      "requires": [
+        "provider-auth",
+        "engine-registry"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved overview/initial detail; deeper interactions only as required.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=integrations",
+        "entry": "Open Integrations",
+        "scope": "Approved overview/initial detail; deeper interactions only as required."
+      }
+    },
+    {
+      "id": "data-engines",
+      "parent": "data",
+      "title": "Engines & Services",
+      "kind": "workspace",
+      "status": "in-progress",
+      "requires": [
+        "engine-registry"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved overview/initial detail; deeper interactions only as required.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=engines",
+        "entry": "Open Engines & Services",
+        "scope": "Approved overview/initial detail; deeper interactions only as required."
+      }
+    },
+    {
+      "id": "data-agents",
+      "parent": "data",
+      "title": "Agent Control",
+      "kind": "workspace",
+      "status": "in-progress",
+      "requires": [
+        "agent-control",
+        "engine-registry"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved overview/initial detail; deeper interactions only as required.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=agents",
+        "entry": "Open Agent Control",
+        "scope": "Approved overview/initial detail; deeper interactions only as required."
+      }
+    },
+    {
+      "id": "data-system",
+      "parent": "data",
+      "title": "System & Diagnostics",
+      "kind": "workspace",
+      "status": "in-progress",
+      "requires": [
+        "maintenance",
+        "jobs"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved overview/initial detail; deeper interactions only as required.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=system",
+        "entry": "Open System & Diagnostics",
+        "scope": "Approved overview/initial detail; deeper interactions only as required."
+      }
+    },
+    {
+      "id": "storage-locations",
+      "parent": "data-files",
+      "title": "Storage Locations",
+      "kind": "view",
+      "status": "catalog",
+      "requires": [
+        "resource-access",
+        "provider-auth"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved registry example and Add Storage Location; no actual authorization.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=files",
+        "entry": "File Manager → Storage Locations",
+        "scope": "Approved registry example and Add Storage Location; no actual authorization."
+      }
+    },
+    {
+      "id": "resource-selector",
+      "parent": "data-files",
+      "title": "Universal Resource Selector",
+      "kind": "component",
+      "status": "catalog",
+      "requires": [
+        "resource-access",
+        "provider-auth",
+        "media-reference"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved shared component preview.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=files",
+        "entry": "File Manager → Select source / destination",
+        "scope": "Approved shared component preview."
+      }
+    },
+    {
+      "id": "persistent-refs",
+      "parent": "data-files",
+      "title": "Persistent Media References",
+      "kind": "component",
+      "status": "catalog",
+      "requires": [
+        "media-reference",
+        "resource-access"
+      ],
+      "designId": "AV-004-D07",
+      "scope": "Approved reference/relink example, no actual file changes.",
+      "preview": {
+        "designId": "AV-004-D07",
+        "query": "area=files",
+        "entry": "File Manager → Relink reference",
+        "scope": "Approved reference/relink example, no actual file changes."
+      }
+    },
+    {
+      "id": "user-guide",
+      "parent": "guide",
+      "title": "User Guide",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "guide-content"
+      ],
+      "scope": "Existing article structure approved; final content alignment deferred.",
+      "preview": {
+        "designId": "AV-004-D08",
+        "query": "chapter=welcome",
+        "entry": "Open existing guide",
+        "scope": "Current content reference"
+      }
+    },
+    {
+      "id": "my-project",
+      "parent": "guide",
+      "title": "My Project",
+      "kind": "view",
+      "status": "pending",
+      "requires": [
+        "guide-content",
+        "project-records",
+        "workflow-config"
+      ],
+      "scope": "Existing view preview; final multipiece and dynamic workflow alignment.",
+      "preview": {
+        "designId": "AV-004-D08",
+        "query": "view=project",
+        "entry": "Open My Project",
+        "scope": "Current preview"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "stage-delivery",
+      "to": "stage-final-assembly",
+      "type": "uses",
+      "note": "Final Assembly inside Delivery for Editorial and Multicam; explicit stage in Featured Content. Same capability, no second engine."
+    },
+    {
+      "from": "format-multicam",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-multicam",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-summary",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-summary",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-editorial",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-editorial",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-audio",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-audio",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-music-cinematic",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-music-cinematic",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-music-thematic",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-music-thematic",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-music-lyric",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-music-lyric",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-music-hybrid",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-music-hybrid",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-featured",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-featured",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "format-showcase",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Shared New Project entry; choose format/approach."
+    },
+    {
+      "from": "format-showcase",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Common format editor."
+    },
+    {
+      "from": "stage-multicam-edit",
+      "to": "tool-multicam-editor",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-hook-studio",
+      "to": "tool-hook-studio",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-edit",
+      "to": "tool-graphics-static-motion",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-edit",
+      "to": "tool-generate-b-roll",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-edit",
+      "to": "tool-reframe-content",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-sound-design",
+      "to": "tool-sound-design",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-delivery",
+      "to": "tool-delivery-manager",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-delivery",
+      "to": "tool-subtitles",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-content-analysis",
+      "to": "tool-content-research",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-content-analysis",
+      "to": "tool-script-and-narrative",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-summary-storyboard",
+      "to": "tool-visual-storyboard",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-rough-cut",
+      "to": "tool-cut-editor",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-storyboard",
+      "to": "tool-script-and-narrative",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-storyboard",
+      "to": "tool-cut-editor",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-storyboard",
+      "to": "tool-visual-storyboard",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-audio-and-content-analysis",
+      "to": "tool-content-research",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-storyboard",
+      "to": "tool-visual-storyboard",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-production",
+      "to": "tool-generate-b-roll",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-music-analysis",
+      "to": "tool-music-analyzer",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-narrative-storyboard",
+      "to": "tool-visual-storyboard",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-concept",
+      "to": "tool-music-visual-composer",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-collections",
+      "to": "tool-music-visual-composer",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-lyrics-synchronization",
+      "to": "tool-music-visual-composer",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-composition",
+      "to": "tool-music-visual-composer",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-composition",
+      "to": "tool-image-sequence-composer",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-creative-development",
+      "to": "tool-music-visual-composer",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-presentation-and-branding",
+      "to": "tool-graphics-static-motion",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-final-assembly",
+      "to": "tool-cut-editor",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-final-assembly",
+      "to": "tool-delivery-manager",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "stage-visual-collection",
+      "to": "tool-image-sequence-composer",
+      "type": "uses",
+      "note": "Existing associated tool from default workflow; nonexclusive."
+    },
+    {
+      "from": "recent-projects",
+      "to": "project-overview",
+      "type": "opens",
+      "note": "Canonical Overview; current Home entry preview until D09 approval."
+    },
+    {
+      "from": "projects",
+      "to": "project-overview",
+      "type": "opens",
+      "note": "Canonical Overview; current Projects entry preview until D09 approval."
+    },
+    {
+      "from": "projects",
+      "to": "new-project",
+      "type": "opens",
+      "note": "Same approved New Project component as Home."
+    },
+    {
+      "from": "project-overview",
+      "to": "project-start",
+      "type": "opens",
+      "note": "Open/start a selected piece; single-video direct entry remains possible."
+    },
+    {
+      "from": "project-workflow",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Same editor, piece/project scope."
+    },
+    {
+      "from": "workflow-presets",
+      "to": "format-builder",
+      "type": "uses",
+      "note": "Same editor, preset scope."
+    },
+    {
+      "from": "new-project",
+      "to": "workflow-presets",
+      "type": "uses",
+      "note": "Choose compatible preset independently of brand."
+    },
+    {
+      "from": "project-sources",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common source selection."
+    },
+    {
+      "from": "overview-shared",
+      "to": "persistent-refs",
+      "type": "uses",
+      "note": "Keep references independent of location."
+    },
+    {
+      "from": "overview-shared",
+      "to": "libraries",
+      "type": "opens",
+      "note": "Shared resource exploration."
+    },
+    {
+      "from": "overview-deliveries",
+      "to": "stage-delivery",
+      "type": "uses",
+      "note": "Same version-specific delivery records."
+    },
+    {
+      "from": "stage-delivery",
+      "to": "tool-delivery-manager",
+      "type": "uses",
+      "note": "Standalone and project delivery share services."
+    },
+    {
+      "from": "stage-delivery",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common destination selector."
+    },
+    {
+      "from": "resource-selector",
+      "to": "storage-locations",
+      "type": "uses",
+      "note": "Authorized locations and effective permissions."
+    },
+    {
+      "from": "persistent-refs",
+      "to": "storage-locations",
+      "type": "uses",
+      "note": "Verified copies across authorized storage."
+    },
+    {
+      "from": "storage-locations",
+      "to": "data-integrations",
+      "type": "uses",
+      "note": "Provider authorization; do not duplicate credentials."
+    },
+    {
+      "from": "data-files",
+      "to": "data-jobs",
+      "type": "uses",
+      "note": "Shared transfer jobs and receipts."
+    },
+    {
+      "from": "data-files",
+      "to": "data-system",
+      "type": "uses",
+      "note": "Lifecycle and safe cleanup."
+    },
+    {
+      "from": "tool-content-research",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-script-and-narrative",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-cut-editor",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-hook-studio",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-visual-storyboard",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-multicam-editor",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-aspect-ratio-adapter",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-layout-composer",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-auto-reframe",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-image-sequence-composer",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-generate-b-roll",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-graphics-static-motion",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-reframe-content",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-music-visual-composer",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-audio-visualizer",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-sound-design",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-music-analyzer",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-audio-replace-and-sync",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-audio-separation",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-subtitles",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-media-converter",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-video-patcher",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "tool-delivery-manager",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "library-templates",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "library-brand",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "library-visual",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "library-graphics",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "library-sound",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "library-skills",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common resource/destination selector, not separate file browser."
+    },
+    {
+      "from": "stage-visual-collections",
+      "to": "living-collections",
+      "type": "uses",
+      "note": "Reusable collection service."
+    },
+    {
+      "from": "stage-visual-concept",
+      "to": "library-visual",
+      "type": "uses",
+      "note": "Discover and reuse visual resources."
+    },
+    {
+      "from": "stage-sound-design",
+      "to": "library-sound",
+      "type": "uses",
+      "note": "Discover and listen to sound resources."
+    },
+    {
+      "from": "my-project",
+      "to": "project-overview",
+      "type": "uses",
+      "note": "Derived project/piece state; no second project record."
+    }
+  ],
+  "routes": [
+    {
+      "id": "format-multicam",
+      "formatId": "format-multicam",
+      "approach": "default",
+      "title": "Multicam Interview",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-multicam-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Multicam Editor"
+          ]
+        },
+        {
+          "nodeId": "stage-hook-studio",
+          "mode": "Automatic",
+          "tools": [
+            "Hook Studio"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion",
+            "Generate B-roll",
+            "Reframe + Content"
+          ]
+        },
+        {
+          "nodeId": "stage-sound-design",
+          "mode": "Automatic",
+          "tools": [
+            "Sound Design"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-summary",
+      "formatId": "format-summary",
+      "approach": "default",
+      "title": "Video Summary",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-content-analysis",
+          "mode": "Automatic",
+          "tools": [
+            "Content Research",
+            "Script & Narrative"
+          ]
+        },
+        {
+          "nodeId": "stage-summary-storyboard",
+          "mode": "Automatic",
+          "tools": [
+            "Visual Storyboard"
+          ]
+        },
+        {
+          "nodeId": "stage-rough-cut",
+          "mode": "Automatic",
+          "tools": [
+            "Cut Editor"
+          ]
+        },
+        {
+          "nodeId": "stage-hook-studio",
+          "mode": "Automatic",
+          "tools": [
+            "Hook Studio"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion",
+            "Generate B-roll",
+            "Reframe + Content"
+          ]
+        },
+        {
+          "nodeId": "stage-sound-design",
+          "mode": "Automatic",
+          "tools": [
+            "Sound Design"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-editorial",
+      "formatId": "format-editorial",
+      "approach": "default",
+      "title": "Editorial Video",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-storyboard",
+          "mode": "Automatic",
+          "tools": [
+            "Script & Narrative",
+            "Cut Editor",
+            "Visual Storyboard"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion",
+            "Generate B-roll",
+            "Reframe + Content"
+          ]
+        },
+        {
+          "nodeId": "stage-sound-design",
+          "mode": "Automatic",
+          "tools": [
+            "Sound Design"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-audio",
+      "formatId": "format-audio",
+      "approach": "default",
+      "title": "Audio to Video",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-audio-and-content-analysis",
+          "mode": "Automatic",
+          "tools": [
+            "Content Research"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-storyboard",
+          "mode": "Automatic",
+          "tools": [
+            "Visual Storyboard"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-production",
+          "mode": "Automatic",
+          "tools": [
+            "Generate B-roll"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion",
+            "Generate B-roll",
+            "Reframe + Content"
+          ]
+        },
+        {
+          "nodeId": "stage-sound-design",
+          "mode": "Automatic",
+          "tools": [
+            "Sound Design"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-music-cinematic",
+      "formatId": "format-music",
+      "approach": "cinematic",
+      "title": "Cinematic Music Video",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-music-analysis",
+          "mode": "Automatic",
+          "tools": [
+            "Music Analyzer"
+          ]
+        },
+        {
+          "nodeId": "stage-narrative-storyboard",
+          "mode": "Automatic",
+          "tools": [
+            "Visual Storyboard"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-production",
+          "mode": "Automatic",
+          "tools": [
+            "Generate B-roll"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion",
+            "Generate B-roll",
+            "Reframe + Content"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-music-thematic",
+      "formatId": "format-music",
+      "approach": "thematic",
+      "title": "Thematic Music Video",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-music-analysis",
+          "mode": "Automatic",
+          "tools": [
+            "Music Analyzer"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-concept",
+          "mode": "Automatic",
+          "tools": [
+            "Music Visual Composer"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-collections",
+          "mode": "Automatic",
+          "tools": [
+            "Music Visual Composer"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion",
+            "Generate B-roll",
+            "Reframe + Content"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-music-lyric",
+      "formatId": "format-music",
+      "approach": "lyric",
+      "title": "Lyric Video",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-music-analysis",
+          "mode": "Automatic",
+          "tools": [
+            "Music Analyzer"
+          ]
+        },
+        {
+          "nodeId": "stage-lyrics-synchronization",
+          "mode": "Automatic",
+          "tools": [
+            "Music Visual Composer"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-composition",
+          "mode": "Automatic",
+          "tools": [
+            "Music Visual Composer",
+            "Image Sequence Composer"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion",
+            "Generate B-roll",
+            "Reframe + Content"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-music-hybrid",
+      "formatId": "format-music",
+      "approach": "hybrid",
+      "title": "Hybrid Music Video",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-music-analysis",
+          "mode": "Automatic",
+          "tools": [
+            "Music Analyzer"
+          ]
+        },
+        {
+          "nodeId": "stage-creative-development",
+          "mode": "Automatic",
+          "tools": [
+            "Music Visual Composer"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-production",
+          "mode": "Automatic",
+          "tools": [
+            "Generate B-roll"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-edit",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion",
+            "Generate B-roll",
+            "Reframe + Content"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-featured",
+      "formatId": "format-featured",
+      "approach": "default",
+      "title": "Featured Content",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-content-analysis",
+          "mode": "Automatic",
+          "tools": [
+            "Content Research",
+            "Script & Narrative"
+          ]
+        },
+        {
+          "nodeId": "stage-hook-studio",
+          "mode": "Automatic",
+          "tools": [
+            "Hook Studio"
+          ]
+        },
+        {
+          "nodeId": "stage-presentation-and-branding",
+          "mode": "Automatic",
+          "tools": [
+            "Graphics Static/Motion"
+          ]
+        },
+        {
+          "nodeId": "stage-final-assembly",
+          "mode": "Automatic",
+          "tools": [
+            "Cut Editor",
+            "Delivery Manager"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-showcase",
+      "formatId": "format-showcase",
+      "approach": "default",
+      "title": "Image Showcase",
+      "stages": [
+        {
+          "nodeId": "project-start",
+          "mode": "Automatic",
+          "tools": []
+        },
+        {
+          "nodeId": "stage-visual-collection",
+          "mode": "Automatic",
+          "tools": [
+            "Image Sequence Composer"
+          ]
+        },
+        {
+          "nodeId": "stage-visual-composition",
+          "mode": "Automatic",
+          "tools": [
+            "Music Visual Composer",
+            "Image Sequence Composer"
+          ]
+        },
+        {
+          "nodeId": "stage-sound-design",
+          "mode": "Automatic",
+          "tools": [
+            "Sound Design"
+          ]
+        },
+        {
+          "nodeId": "stage-delivery",
+          "mode": "Automatic",
+          "tools": [
+            "Delivery Manager",
+            "Subtitles"
+          ]
+        }
+      ]
+    }
+  ]
+}
