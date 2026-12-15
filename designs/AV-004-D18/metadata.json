@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D18",
+  "parent": "AV-004",
+  "title": "Rough Cut — Native Editorial Assembly & Recovery",
+  "category": "Architecture",
+  "subcategory": "Production Workspace",
+  "version": "0.1",
+  "status": "in-review",
+  "path": "designs/AV-004-D18/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-15",
+  "description": "Shared native assembly · exact draft, action-specific preflight, existing timeline recovery, linked A/V readback and separate editorial review."
+}

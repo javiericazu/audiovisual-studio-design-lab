@@ -232,14 +232,29 @@
       "title": "Summary Storyboard — Shared Editorial Draft",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D17/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-15",
-      "description": "Shared narrative Full Cards · pinned analysis, source-linked segments, alternatives, revisions and Rough Cut handoff without invented record timing."
+      "description": "Shared editorial draft · exact analysis and source references, independent versions, technical alignment status and scoped native handoff."
+    },
+    {
+      "id": "AV-004-D18",
+      "parent": "AV-004",
+      "title": "Rough Cut — Native Editorial Assembly & Recovery",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D18/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-15",
+      "description": "Shared native assembly · exact draft, action-specific preflight, existing timeline recovery, linked A/V readback and separate editorial review."
     }
   ]
 }
