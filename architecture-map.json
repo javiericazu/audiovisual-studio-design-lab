@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.8",
+  "version": "1.9",
   "updated": "2026-12-15",
-  "sourceCommit": "5f2db13fe6453574fdc58aac5d575131c8e4d423",
-  "currentNode": "stage-content-analysis",
+  "sourceCommit": "a5d46ef593c151e0b15bd81ae9a1c0aff08ff84d",
+  "currentNode": "stage-summary-storyboard",
   "rootIds": [
     "home",
     "projects",
@@ -1385,7 +1385,7 @@
         "jobs",
         "provider-auth"
       ],
-      "scope": "Shared source analysis: brief, exact source revision, transcript evidence, themes, source-linked editorial candidates and draft handoff. Video Summary and Featured Content; independent analysis without synthetic project. Fictional preview.",
+      "scope": "Shared analysis, literal transcript search, distinct identity/location/revision/cue and unmapped Shot/Record time, source-linked selections, separate action readiness. Technical contrast consolidated. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -1446,48 +1446,67 @@
       "parent": "production-workspaces",
       "title": "Summary Storyboard",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "editorial",
+        "media-reference",
         "project-records",
         "workflow-config",
-        "editorial",
+        "transcription",
+        "resource-access",
         "resolve-context",
-        "review-gates",
-        "media-reference"
+        "review-gates"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Shared editorial draft builder for Summary: exact analysis input, Full Cards, narrative order, source segments, alternatives and revisions; no native timeline or record mapping. Fictional preview.",
       "dependencyRequirements": [
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Shared card/segment narrative order, alternatives and draft revision."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Exact source references for source-linked cards; blank/planned cards may be unresolved."
+        },
         {
           "capabilityId": "project-records",
           "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
+          "scope": "Contextual project/piece/revision and analysis handoff."
         },
         {
           "capabilityId": "workflow-config",
           "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+          "scope": "Pinned workflow and next-stage routing."
         },
         {
-          "capabilityId": "editorial",
-          "kind": "required",
-          "scope": "Core to Summary Storyboard's stated function; apply to the particular operation, not a global execution gate."
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "Exact readable source evidence where speech applies; edited-audio transcript is downstream."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Source retrieval/playback/materialization when invoked; textual draft can remain available."
         },
         {
           "capabilityId": "resolve-context",
           "kind": "conditional",
-          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+          "scope": "Downstream native Rough Cut/preflight/reconciliation; not required for narrative editing."
         },
         {
           "capabilityId": "review-gates",
           "kind": "conditional",
-          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
-        },
-        {
-          "capabilityId": "media-reference",
-          "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Applicable narrative review and later explicit human audiovisual/lock gates; never inferred from draft."
         }
-      ]
+      ],
+      "designId": "AV-004-D17",
+      "preview": {
+        "designId": "AV-004-D17",
+        "query": "",
+        "entry": "Open Summary Storyboard",
+        "scope": "Published draft workspace, in review"
+      }
     },
     {
       "id": "stage-rough-cut",
@@ -1552,7 +1571,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Canonical shared Storyboard. Draft builder reference published via Summary/Editorial entry; Original Sources, native review, Reviewed Storyboard/Transcript and Editorial Lock full interiors remain pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -1589,7 +1608,13 @@
           "kind": "conditional",
           "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
         }
-      ]
+      ],
+      "preview": {
+        "designId": "AV-004-D17",
+        "query": "mode=editorial",
+        "entry": "Open shared editorial draft builder",
+        "scope": "Draft interior only; full canonical workspace pending"
+      }
     },
     {
       "id": "stage-audio-and-content-analysis",
@@ -2191,18 +2216,25 @@
       "parent": "stage-storyboard",
       "title": "AI Storyboard · Draft",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "editorial"
       ],
-      "scope": "Cards, source segments, IN/OUT, Full Block / By Segment, reversible revisions.",
+      "scope": "Shared narrative Full Cards, source fragments, alternatives and draft versions. Reviewed full-card playback and native reconciliation remain downstream.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
           "kind": "required",
           "scope": "Core to AI Storyboard · Draft's stated function; apply to the particular operation, not a global execution gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D17",
+      "preview": {
+        "designId": "AV-004-D17",
+        "query": "mode=editorial",
+        "entry": "Open shared Draft example",
+        "scope": "Draft builder in review"
+      }
     },
     {
       "id": "stage-storyboard-rough-cut-resolve-review",
@@ -5698,6 +5730,12 @@
       "to": "overview-deliveries",
       "type": "uses",
       "note": "Same exact revision render/destination/receipt records."
+    },
+    {
+      "from": "stage-summary-storyboard",
+      "to": "stage-storyboard",
+      "type": "uses",
+      "note": "Same canonical editorial card/segment and version builder; Summary is contextual entry, not a second engine."
     }
   ],
   "routes": [
@@ -6258,9 +6296,10 @@
           "tool-hook-studio",
           "stage-hook-studio",
           "stage-storyboard",
-          "stage-rough-cut"
+          "stage-rough-cut",
+          "stage-summary-storyboard"
         ],
-        "rule": "Shared editorial cut and native timeline reconciliation; Hook Studio specializes in alternatives and selection, Storyboard owns narrative/version state, not independent cut engines."
+        "rule": "Shared editorial card/segment, versions, cut and native reconciliation. Summary uses the canonical Storyboard draft builder for narrative order and alternatives; Rough Cut materializes; Hook specializes in candidates and selection. No duplicate engines."
       },
       {
         "nodes": [

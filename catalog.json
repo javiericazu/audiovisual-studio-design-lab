@@ -217,14 +217,29 @@
       "title": "Content Analysis — Source & Editorial Evidence",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D16/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-15",
-      "description": "Shared source analysis · brief, transcript evidence, themes and editorial candidates · contextual or standalone, no native edit."
+      "description": "Shared source analysis · exact source/transcript provenance, literal search, unmapped record time, independent action readiness and draft handoff."
+    },
+    {
+      "id": "AV-004-D17",
+      "parent": "AV-004",
+      "title": "Summary Storyboard — Shared Editorial Draft",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D17/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-15",
+      "description": "Shared narrative Full Cards · pinned analysis, source-linked segments, alternatives, revisions and Rough Cut handoff without invented record timing."
     }
   ]
 }
