@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.15",
+  "version": "1.16",
   "updated": "2026-12-16",
-  "sourceCommit": "62562d8cb2f7739f2c5c0a9deb669e80916b28b1",
-  "currentNode": "stage-storyboard-original-sources",
+  "sourceCommit": "bd811168811ecce9a79a3ec7517302047006326c",
+  "currentNode": "stage-audio-and-content-analysis",
   "rootIds": [
     "home",
     "projects",
@@ -767,7 +767,7 @@
         "review-gates"
       ],
       "designId": "AV-004-D04",
-      "scope": "Existing approved shared editor reused inside Project Start; new piece-snapshot integration and return in review. Existing editor approval is retained at the canonical Format Builder node; this new integration has not been visually approved.",
+      "scope": "Existing approved shared editor reused inside Project Start; new piece-snapshot integration and return in review. Existing editor approval is retained at the canonical Format Builder node; this new integration has not been visually approved. P0 common contextual return and pinned workflow documented; integration remains in review.",
       "preview": {
         "designId": "AV-004-D10",
         "query": "",
@@ -1596,7 +1596,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Canonical shared Storyboard: six interior references in review, technical contrasts consolidated. Documentary continuity reviewed; integrated navigation/Production Flow, exact context return and visual acceptance remain open. No new stage or engine.",
+      "scope": "P0 conceptual/documentary continuity closed; six interior references and contrasts preserved. Integrated navigation/Production Flow/Versions, exact context return and visual acceptance still open; see docs/editorial-continuity.md. No seventh interior.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -1646,48 +1646,73 @@
       "parent": "production-workspaces",
       "title": "Audio & Content Analysis",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "editorial",
+        "media-reference",
+        "audio-processing",
+        "transcription",
         "project-records",
         "workflow-config",
-        "editorial",
-        "transcription",
-        "audio-processing",
-        "media-reference"
+        "resource-access",
+        "jobs",
+        "provider-auth"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Audio-first content analysis; exact protected Master Audio Time independent of route/native timeline, narrative intervals, transcript and measurement readiness, planned visual handoff. Fictional preview, joint master identity remains architecture target.",
       "dependencyRequirements": [
-        {
-          "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
-        },
-        {
-          "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
         {
           "capabilityId": "editorial",
           "kind": "required",
-          "scope": "Core to Audio & Content Analysis's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Content analysis, narrative intervals and evidence."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "required",
+          "scope": "Exact master audio identity/revision as independent temporal reference; unresolved reference may still permit conceptual notes."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "Actual probe, playback or authorized acoustic/audio processing; not reading retained evidence."
         },
         {
           "capabilityId": "transcription",
           "kind": "conditional",
-          "scope": "When speech/lyrics, transcription, alignment, translation or subtitles are applicable; never require subtitles on every deliverable."
+          "scope": "Existing speech transcript or requested ASR when applicable."
         },
         {
-          "capabilityId": "audio-processing",
-          "kind": "required",
-          "scope": "Core to Audio & Content Analysis's stated function; apply to the particular operation, not a global execution gate."
-        },
-        {
-          "capabilityId": "media-reference",
+          "capabilityId": "project-records",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Contextual attachment and exact project/piece/revision; independent reading need not create project."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Contextual workflow and return; never defines master time."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Actual authorized access or relink."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Explicit processing jobs only."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Only selected provider needs applicable access/cost authorization."
         }
-      ]
+      ],
+      "designId": "AV-004-D23",
+      "preview": {
+        "designId": "AV-004-D23",
+        "query": "",
+        "entry": "Open Audio & Content Analysis",
+        "scope": "Published interior, in review"
+      }
     },
     {
       "id": "stage-visual-storyboard",
@@ -3170,7 +3195,7 @@
         "editorial",
         "asset-catalog"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Reuse D22/D16; independent research brief/findings/revisions and authorized attach remain pending. P0 continuity documented; no new workspace or engine.",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=0",
@@ -3217,7 +3242,7 @@
         "jobs",
         "editorial"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Reuse D16/D17; independent textual scripts/alternatives/revisions and attach remain pending. P0 continuity documented; no new workspace or engine.",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=1",
@@ -3260,7 +3285,7 @@
         "editorial",
         "resolve-context"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Reuse D17/D18/D19/D12; independent input/native target, preflight/recovery and return remain pending. P0 continuity documented; no new workspace or engine.",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=2",
@@ -6532,9 +6557,11 @@
           "tool-audio-replace-and-sync",
           "tool-audio-separation",
           "tool-music-analyzer",
-          "tool-audio-visualizer"
+          "tool-audio-visualizer",
+          "stage-audio-and-content-analysis",
+          "stage-music-analysis"
         ],
-        "rule": "Shared audio analysis/processing; mixing vs synchronization/remux vs isolation/stems vs analysis vs signal-driven graphics are different responsibilities, not competing engines."
+        "rule": "Shared audio analysis/processing; mixing vs synchronization/remux vs isolation/stems vs analysis vs signal-driven graphics are different responsibilities, not competing engines. Shared audio identity/time and measurement primitives; spoken content analysis and musical interpretation remain distinct."
       },
       {
         "nodes": [
@@ -6573,9 +6600,10 @@
           "tool-script-and-narrative",
           "stage-summary-storyboard",
           "stage-hook-studio",
-          "stage-storyboard-original-sources"
+          "stage-storyboard-original-sources",
+          "stage-audio-and-content-analysis"
         ],
-        "rule": "Shared source research and editorial evidence; analysis owns source-linked findings and candidates, Storyboard owns narrative cards/order and versioning, Hook Studio owns alternatives and selection. No native cut or second editorial engine in analysis. Original Sources owns shared source identity, provenance and selection evidence, reusing common authorized storage and references."
+        "rule": "Shared source research and editorial evidence; analysis owns source-linked findings and candidates, Storyboard owns narrative cards/order and versioning, Hook Studio owns alternatives and selection. No native cut or second editorial engine in analysis. Original Sources owns shared source identity, provenance and selection evidence, reusing common authorized storage and references. Audio & Content Analysis reuses evidence/editorial services with exact master audio as independent temporal reference; visual planning is downstream."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."

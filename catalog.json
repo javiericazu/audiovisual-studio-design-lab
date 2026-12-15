@@ -315,6 +315,21 @@
       "preview": null,
       "updated": "2026-12-16",
       "description": "Shared source evidence · contextual registration, independent media/captions, Caption Intake, authorized storage/relink and exact editorial selection provenance."
+    },
+    {
+      "id": "AV-004-D23",
+      "parent": "AV-004",
+      "title": "Audio & Content Analysis — Master Audio Clock",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D23/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-16",
+      "description": "Audio-first content analysis · exact protected master reference, narrative intervals, independent transcript and measurement readiness, visual planning handoff."
     }
   ]
 }
