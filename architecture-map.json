@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.5",
+  "version": "1.6",
   "updated": "2026-12-15",
-  "sourceCommit": "cc470a27c8c1a9468c195e9a88565777d49d68b8",
-  "currentNode": "stage-visual-edit",
+  "sourceCommit": "5969c005ef874bfdc3736d2f18cc973116ef4d03",
+  "currentNode": "stage-sound-design",
   "rootIds": [
     "home",
     "projects",
@@ -1093,7 +1093,7 @@
         "media-processing",
         "jobs"
       ],
-      "scope": "Visual Edit in review: full cards, continuous composition, layered treatments, independent resource preparation, exact approval and native placement. Pending hook/timing blocks dependent placement only. Fictional schematic.",
+      "scope": "Visual Edit in review: full cards, continuous composition, layered treatments, independent resource preparation, exact approval and native placement. Pending hook/timing blocks dependent placement only. Fictional schematic. v0.2 technical design contrast consolidated: exact format handoff, scoped invalidation, distinct recipe/file/approval/placement, protected copy and selective repair. Current proxy Lock limitation retained; independent preparation objective. Visual review pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "visual-production",
@@ -1179,54 +1179,85 @@
       "parent": "production-workspaces",
       "title": "Sound Design",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "audio-processing",
         "project-records",
         "workflow-config",
-        "audio-processing",
         "asset-catalog",
+        "media-reference",
+        "resource-access",
+        "editorial",
         "resolve-context",
         "review-gates",
-        "media-reference"
+        "media-processing",
+        "jobs"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Sound Design in review: protected mix base, empty creative layers, Sound Timeline/Review, source measurement vs listening vs native verification, exact approval and plan/apply/verify. Visual optional; fictional sample.",
       "dependencyRequirements": [
-        {
-          "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
-        },
-        {
-          "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
         {
           "capabilityId": "audio-processing",
           "kind": "required",
-          "scope": "Core to Sound Design's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Creative sound composition and protected mix base."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "required",
+          "scope": "Exact contextual piece/revision; standalone independent context objective."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "required",
+          "scope": "Pinned contextual route; Sound optional."
         },
         {
           "capabilityId": "asset-catalog",
           "kind": "optional",
-          "scope": "Optional enhancement; not a prerequisite for independent work."
-        },
-        {
-          "capabilityId": "resolve-context",
-          "kind": "conditional",
-          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
-        },
-        {
-          "capabilityId": "review-gates",
-          "kind": "conditional",
-          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+          "scope": "Reuse shared Sound Library families/variants and Skills."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact base/source/asset identity when used."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Effective access only for requested media operation."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Narrative intervals and exact time map when used."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "Native plan/apply/verify/readback and native listening when requested."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Exact human sound approval and applicable preflight/authorization for dependent transfer."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "Source measurement/decoding/preview as needed."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Tracked media or native work only when invoked."
         }
-      ]
+      ],
+      "designId": "AV-004-D14",
+      "preview": {
+        "designId": "AV-004-D14",
+        "query": "",
+        "entry": "Open Sound Design",
+        "scope": "Published prototype, in review"
+      }
     },
     {
       "id": "stage-delivery",
@@ -2316,7 +2347,7 @@
         "visual-production",
         "review-gates"
       ],
-      "scope": "Full Card, Context, Entire Project; layered treatments and versions, exact preview and approval; actual render and acceptance pending.",
+      "scope": "Full Card, Context, Entire Project; layered treatments and versions, exact preview and approval; actual render and acceptance pending. Whole preview range readiness and actual dependencies; no-op/cosmetic metadata do not invalidate; preserve effective parameters and exceptions.",
       "dependencyRequirements": [
         {
           "capabilityId": "visual-production",
@@ -2342,12 +2373,12 @@
       "parent": "stage-sound-design",
       "title": "Sound Timeline & Review",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "audio-processing",
         "review-gates"
       ],
-      "scope": "Position, trim, volume, fades, listening and transfer.",
+      "scope": "Sound Timeline and Sound Review: library references, narrative range, trim/move/slip/gain/fades, Quick Mix, revision review; source measurement and listening/native verification distinct. No real acceptance.",
       "dependencyRequirements": [
         {
           "capabilityId": "audio-processing",
@@ -2359,7 +2390,14 @@
           "kind": "conditional",
           "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
         }
-      ]
+      ],
+      "designId": "AV-004-D14",
+      "preview": {
+        "designId": "AV-004-D14",
+        "query": "",
+        "entry": "Sound Design → Sound Timeline / Sound Review",
+        "scope": "Internal views in review"
+      }
     },
     {
       "id": "stage-delivery-master-and-qa",
@@ -3581,7 +3619,7 @@
       "parent": "tool-family-audio",
       "title": "Sound Design",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -3590,12 +3628,12 @@
         "asset-catalog",
         "resolve-context"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Shared Sound Design surface shown in contextual stage and standalone example; project-free integrated contract and tool interior pending. Same sound service.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=11",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D14",
+        "query": "mode=standalone",
+        "entry": "Open Sound Design standalone example",
+        "scope": "Shared surface; standalone integration pending"
       },
       "dependencyRequirements": [
         {
@@ -5516,6 +5554,24 @@
       "to": "stage-sound-design",
       "type": "opens",
       "note": "Actual applicable visual or editorial base; independent optional stages."
+    },
+    {
+      "from": "stage-sound-design",
+      "to": "library-skills",
+      "type": "uses",
+      "note": "Optional reusable sound guidance."
+    },
+    {
+      "from": "stage-sound-design",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Common authorized resource references."
+    },
+    {
+      "from": "stage-sound-design",
+      "to": "stage-delivery",
+      "type": "opens",
+      "note": "Exact approved sound revision and verified native return when applicable; sound not required distinguished from incomplete."
     }
   ],
   "routes": [

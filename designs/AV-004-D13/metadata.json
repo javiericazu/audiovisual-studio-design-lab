@@ -4,12 +4,12 @@
   "title": "Visual Edit — Continuous Visual Composition",
   "category": "Architecture",
   "subcategory": "Production Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D13/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Full Card, continuous composition, layered treatments, independent visual resource preparation and verified placement."
+  "description": "Full Card · scoped readiness and invalidation, resource lifecycle and independent visual/sound handoffs."
 }
