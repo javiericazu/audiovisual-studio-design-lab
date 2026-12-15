@@ -24,3 +24,6 @@ Required: common project/piece identity and workflow snapshot for setup; title b
 6. Master Audio protection/timebase, roles for multicam, optional per-language references and shared/individual assets: supported contracts vs design requirement?
 7. Distinguish actual workflow review and editorial lock, and return/readback from standalone/contextual tools; no automatic acceptance.
 No implementation or new technical audits now. Reuse existing contracts, document gaps in private inventory. Preview uses sessionStorage and fictional fixtures; no real media, job, provider call or project mutation. No browser runtime verified by author; visual approval deferred to Javier.
+
+### Preview examples
+Existing optional presets can be selected in compatible format examples, including `?format=showcase&preset=silent`. Each preset example has a separate fictional piece snapshot; no propagation to existing pieces. Source role buttons explicitly demonstrate selection and relink-needed states, not actual storage. The inherited source identity is visible before resource access is checked.

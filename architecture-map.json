@@ -760,14 +760,14 @@
       "parent": "project-start",
       "title": "Edit Project Workflow",
       "kind": "component",
-      "status": "catalog",
+      "status": "in-progress",
       "requires": [
         "workflow-config",
         "project-records",
         "review-gates"
       ],
       "designId": "AV-004-D04",
-      "scope": "Existing approved shared editor reused inside Project Start; new piece-snapshot integration and return in review.",
+      "scope": "Existing approved shared editor reused inside Project Start; new piece-snapshot integration and return in review. Existing editor approval is retained at the canonical Format Builder node; this new integration has not been visually approved.",
       "preview": {
         "designId": "AV-004-D10",
         "query": "",
