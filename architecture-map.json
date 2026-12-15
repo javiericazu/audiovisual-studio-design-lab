@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.2",
+  "version": "1.3",
   "updated": "2026-12-15",
-  "sourceCommit": "7c4f497f7d2385365fce8919cd0535076cc00e70",
-  "currentNode": "project-start",
+  "sourceCommit": "d829197186cf7a9d273cda248923d944427c57cc",
+  "currentNode": "stage-multicam-edit",
   "rootIds": [
     "home",
     "projects",
@@ -684,7 +684,7 @@
         "provider-auth",
         "review-gates"
       ],
-      "scope": "Full shared Project Start design in review: identity/brief, sources/resources, production settings, pinned workflow and contextual readiness. Reuse existing editor and selector; no live execution. Exact piece context from Overview.",
+      "scope": "Full shared Project Start design in review: identity/brief, sources/resources, production settings, pinned workflow and contextual readiness. Reuse existing editor and selector; no live execution. Exact piece context from Overview. v0.2 technical design contrast consolidated: separate Workspace Ready / Action Readiness, handoff Preview → Import → Readback, distinct configuration scopes, requested vs verified native context; implementation gaps and visual review remain open.",
       "preview": {
         "designId": "AV-004-D10",
         "query": "",
@@ -894,60 +894,97 @@
       "parent": "production-workspaces",
       "title": "Multicam Edit",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "project-records",
         "workflow-config",
-        "resolve-context",
         "editorial",
+        "resolve-context",
         "visual-production",
         "audio-processing",
         "review-gates",
-        "media-reference"
+        "media-reference",
+        "resource-access",
+        "asset-catalog",
+        "brand-context",
+        "transcription",
+        "jobs"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Contextual Multicam Edit workspace in review. Reuses Multicam Editor service; source roles/sync, layout/framing, native reconciliation and exact-version 01_INTERVIEW OK. Fictional schematic, no native execution or implementation claim.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
+          "kind": "required",
+          "scope": "Exact project/piece/revision context for contextual stage; standalone tool does not require project."
         },
         {
           "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
-        {
-          "capabilityId": "resolve-context",
           "kind": "required",
-          "scope": "Core to Multicam Edit's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Pinned piece workflow and stage identity."
         },
         {
           "capabilityId": "editorial",
           "kind": "required",
-          "scope": "Core to Multicam Edit's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Editable layout proposal and separate content-cut context."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "Native sync, transfer, framing, reconciliation and actual audiovisual review require verified native context."
         },
         {
           "capabilityId": "visual-production",
-          "kind": "required",
-          "scope": "Core to Multicam Edit's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "Frames, layout and framing operations use shared visual service."
         },
         {
           "capabilityId": "audio-processing",
-          "kind": "required",
-          "scope": "Core to Multicam Edit's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "Actual dialogue/sync/level operations, including applicable track FX."
         },
         {
           "capabilityId": "review-gates",
           "kind": "conditional",
-          "scope": "When an applicable explicit human acceptance, protected revision, lock, source readiness or preflight gate is reached; enforce that gate before the dependent action."
+          "scope": "Preflight and actual human 01_INTERVIEW OK before protected hook handoff."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact source/timeline/resource reference when used; offline references remain visible."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Effective access only for requested media operation."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Reuse existing graphics/brand resources where applicable."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "optional",
+          "scope": "Pinned brand identity if selected; no compulsory association."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "conditional",
+          "scope": "Optional VTT and transcript evidence for screen-share markers; no invented IN/OUT."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Transfer or tracked preparation jobs when invoked."
         }
-      ]
+      ],
+      "designId": "AV-004-D11",
+      "preview": {
+        "designId": "AV-004-D11",
+        "query": "",
+        "entry": "Open Multicam Edit",
+        "scope": "Published prototype, in review"
+      }
     },
     {
       "id": "stage-hook-studio",
@@ -2052,12 +2089,12 @@
       "parent": "stage-multicam-edit",
       "title": "Source roles & synchronization",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "resolve-context",
         "audio-processing"
       ],
-      "scope": "Source identity and actual sync.",
+      "scope": "Source roles, native context and XML/sync preflight; actual evidence separate.",
       "dependencyRequirements": [
         {
           "capabilityId": "resolve-context",
@@ -2069,19 +2106,26 @@
           "kind": "required",
           "scope": "Core to Source roles & synchronization's stated function; apply to the particular operation, not a global execution gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D11",
+      "preview": {
+        "designId": "AV-004-D11",
+        "query": "",
+        "entry": "Multicam Edit → Source roles & synchronization",
+        "scope": "Internal view/gate in review"
+      }
     },
     {
       "id": "stage-multicam-edit-layout-and-framing",
       "parent": "stage-multicam-edit",
       "title": "Layout & framing",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "visual-production",
         "resolve-context"
       ],
-      "scope": "Native layout intervals and framing.",
+      "scope": "Proposal intervals, shared frame lookup, first-framing and marker controls; actual native propagation pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "visual-production",
@@ -2093,19 +2137,26 @@
           "kind": "required",
           "scope": "Core to Layout & framing's stated function; apply to the particular operation, not a global execution gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D11",
+      "preview": {
+        "designId": "AV-004-D11",
+        "query": "",
+        "entry": "Multicam Edit → Layout & framing",
+        "scope": "Internal view/gate in review"
+      }
     },
     {
       "id": "stage-multicam-edit-01-interview-ok",
       "parent": "stage-multicam-edit",
       "title": "01_INTERVIEW OK",
       "kind": "review gate",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "review-gates",
         "resolve-context"
       ],
-      "scope": "Human audiovisual acceptance before hook.",
+      "scope": "Actual native readback and human audiovisual gate; simulated receipt never approves.",
       "dependencyRequirements": [
         {
           "capabilityId": "review-gates",
@@ -2117,7 +2168,14 @@
           "kind": "required",
           "scope": "Core to 01_INTERVIEW OK's stated function; apply to the particular operation, not a global execution gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D11",
+      "preview": {
+        "designId": "AV-004-D11",
+        "query": "",
+        "entry": "Multicam Edit → Review & reconciliation → 01_INTERVIEW OK",
+        "scope": "Internal view/gate in review"
+      }
     },
     {
       "id": "stage-hook-studio-hook-alternatives-and-resolve-review",
@@ -2869,7 +2927,7 @@
       "parent": "tool-family-layout",
       "title": "Multicam Editor",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -2878,12 +2936,12 @@
         "audio-processing",
         "editorial"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Shared contextual editor surface now published in Multicam Edit; standalone variation demonstrated, universal input/result integration and standalone acceptance still pending. One service, no duplicate engine.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=4",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D11",
+        "query": "mode=standalone",
+        "entry": "Open shared Multicam Editor standalone example",
+        "scope": "Shared surface, standalone integration pending"
       },
       "dependencyRequirements": [
         {
@@ -5280,6 +5338,30 @@
       "to": "storage-locations",
       "type": "uses",
       "note": "Only when access is needed."
+    },
+    {
+      "from": "stage-multicam-edit",
+      "to": "tool-cut-editor",
+      "type": "uses",
+      "note": "Separate content cuts using shared service."
+    },
+    {
+      "from": "stage-multicam-edit",
+      "to": "tool-graphics-static-motion",
+      "type": "uses",
+      "note": "Shared frame recipe and existing resource reuse, no second renderer."
+    },
+    {
+      "from": "stage-multicam-edit",
+      "to": "resource-selector",
+      "type": "uses",
+      "note": "Existing authorized resource selector."
+    },
+    {
+      "from": "stage-multicam-edit-01-interview-ok",
+      "to": "stage-hook-studio",
+      "type": "opens",
+      "note": "Exact accepted interview required before protected hook handoff; no implicit approval."
     }
   ],
   "routes": [

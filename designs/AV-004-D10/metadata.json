@@ -4,12 +4,12 @@
   "title": "Project Start — Shared Production Setup",
   "category": "Architecture",
   "subcategory": "Project Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D10/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-15",
-  "description": "Shared desktop project/piece setup · source references, pinned workflow, action-specific readiness and contextual continuation."
+  "description": "Shared setup · separate workspace/action readiness, handoff readback and native context verification."
 }

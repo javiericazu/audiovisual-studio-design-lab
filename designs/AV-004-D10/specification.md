@@ -1,5 +1,5 @@
 # Project Start — Shared production setup
-AV-004-D10 · Version 0.1 · In review
+AV-004-D10 · Version 0.2 · In review
 
 ## Scope and entry
 Single common desktop workspace, seven approved production formats and ten routes; no seven parallel apps. Entry from New Project, a planned or existing piece in Overview, or a research handoff; direct single-piece work remains valid. Existing horizontal access components remain frozen pending final integration. Overview v0.2 links here with exact projectId and pieceId in the same session; unresolved context must not silently open another piece. Media-neutral project/piece/revision identity, blank piece may have no revision. Brand and series independent and optional, identity version pinned; explicit override > pinned brand > template defaults. Editing setup must never mutate approved original/master or reopen locks implicitly.
@@ -27,3 +27,6 @@ No implementation or new technical audits now. Reuse existing contracts, documen
 
 ### Preview examples
 Existing optional presets can be selected in compatible format examples, including `?format=showcase&preset=silent`. Each preset example has a separate fictional piece snapshot; no propagation to existing pieces. Source role buttons explicitly demonstrate selection and relink-needed states, not actual storage. The inherited source identity is visible before resource access is checked.
+
+## Inventory contrast — consolidated v0.2
+Compatible at design level. Workspace Ready (identity, context, pinned workflow and applicable setup review) is separate from Action Readiness (effective per-operation permissions, online references, connected engines and preflight). Offline resources and disconnected engines do not lock unrelated work. Research Handoff: Preview → Import → Readback; preserve exact identity/provenance, explicit unknown intervals, no fabricated IN/OUT; idempotence is a pending technical contract, not demonstrated by the sample. Editing this piece's workflow, saving a reusable preset, and editing general format defaults are separate scopes. No silent propagation. Resolve Reuse Existing / Prepare New are requests; native context is verified only by readback of identity/location/effective settings. Untitled/Rough Cut precedent does not certify standalone native creation. Protected Master Audio, independent EN/ES references by exact revision, shared versus piece-specific resource relationships, no duplicate files. UI/MCP use common identity, persistent state, results and review state; execution never implies approval or removal of gates. Multi-Piece and durable piece-scoped workflow coverage remain pending. Technical design contrast closed, visual review pending; no claim of implementation or testing.
