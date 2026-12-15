@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.10",
+  "version": "1.11",
   "updated": "2026-12-15",
-  "sourceCommit": "8702abb67b82ca52c8f125d83fe934f94dfe8add",
-  "currentNode": "stage-rough-cut",
+  "sourceCommit": "865e33094345b3f6d9d86a2c0cbbd95055702c07",
+  "currentNode": "stage-storyboard-reviewed-storyboard",
   "rootIds": [
     "home",
     "projects",
@@ -1525,7 +1525,7 @@
         "jobs",
         "media-processing"
       ],
-      "scope": "Shared native assembly: pinned draft or existing timeline, preflight, create/recover, registration/readback, optional playback preparation and actual review handoff. Fictional preview; reconciliation interiors pending.",
+      "scope": "Shared native assembly; readable/valid/executable/authorized distinctions, scoped recovery and readback, optional pre-review preparation, independent Reviewed proposal handoff. Technical contrast consolidated. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -1596,7 +1596,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "Canonical shared Storyboard. Draft builder and native Rough Cut reference published through shared entries; Original Sources, Reviewed Storyboard/Transcript and Editorial Lock full interiors remain pending.",
+      "scope": "Canonical shared Storyboard. Draft, native Rough Cut and independent Reviewed reconstruction interiors published in review; Original Sources, Reviewed Transcript and Editorial Lock full interiors remain pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2272,7 +2272,7 @@
         "editorial",
         "review-gates"
       ],
-      "scope": "Shared Rough Cut surface in Editorial Storyboard; native assembly, optional Playback Preparation and human review boundary. Reconciliation/Reviewed interiors remain pending.",
+      "scope": "Shared Rough Cut surface in Editorial Storyboard; native assembly, optional Playback Preparation and human review boundary. Independent Reviewed reconstruction linked separately; Transcript and Lock pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "resolve-context",
@@ -2303,24 +2303,61 @@
       "parent": "stage-storyboard",
       "title": "Reviewed Storyboard",
       "kind": "view",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "editorial",
-        "resolve-context"
+        "project-records",
+        "resolve-context",
+        "media-reference",
+        "resource-access",
+        "review-gates",
+        "transcription"
       ],
-      "scope": "Independent reviewed version; Full Card, history and reconciliation.",
+      "scope": "Independent native reconstruction proposal and confirmation; Full Card, folded technical cuts, optional Draft comparison, stale/incomplete proposals and immutable history. Fictional preview; Transcript and Lock interiors pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
           "kind": "required",
-          "scope": "Core to Reviewed Storyboard's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Independent Reviewed proposal/version and Full Card membership, optional Draft comparison."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Exact contextual project/piece/revision, registered montage and version history."
         },
         {
           "capabilityId": "resolve-context",
-          "kind": "required",
-          "scope": "Core to Reviewed Storyboard's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "Build/verify proposal or inspect actual native timeline; historical version reading can be offline."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "Exact native source/timeline refs and timebase for reconstruction or playback."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized media/context for actual inspection or playback."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Explicit human audiovisual review and exact proposal confirmation; Lock remains separate."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "optional",
+          "scope": "Read existing exact-version reviewed transcript if available; no automatic ASR."
         }
-      ]
+      ],
+      "designId": "AV-004-D19",
+      "preview": {
+        "designId": "AV-004-D19",
+        "query": "",
+        "entry": "Open Reviewed Storyboard",
+        "scope": "Published interior, in review"
+      }
     },
     {
       "id": "stage-storyboard-reviewed-transcript",
@@ -6330,9 +6367,10 @@
           "stage-storyboard",
           "stage-rough-cut",
           "stage-summary-storyboard",
-          "stage-storyboard-rough-cut-resolve-review"
+          "stage-storyboard-rough-cut-resolve-review",
+          "stage-storyboard-reviewed-storyboard"
         ],
-        "rule": "Shared editorial card/segment and versions, cut and native reconciliation. Summary uses canonical Storyboard builder; Rough Cut and Editorial Rough Cut review share native materialization/recovery/readback; Hook specializes in alternatives and selection. No duplicate engines."
+        "rule": "Shared editorial card/segment and versions, cut and native reconciliation. Summary uses canonical Draft; Rough Cut materializes/recovers; Reviewed constructs independent snapshots from actual native montage (not direct Draft reconciliation); Hook specializes in alternatives and selection. No duplicate engines."
       },
       {
         "nodes": [
