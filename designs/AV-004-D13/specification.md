@@ -33,3 +33,5 @@ Fictional three complete cards, 30 fps schematic, microcuts, layers, source/reco
 
 ### Scoped readiness and preview receipts
 In the pending-hook fixture the opening and development have dependent timing; the closing card has a separately verified independent anchor in the fixture, not an inferred downstream time. Its draft placement and simulated contextual preview remain available with sample access. Preparation always remains available. Each treatment retains its own sample preview receipt; editing that treatment invalidates that receipt, not those of unrelated treatments. The sample does not implement actual temporal reconciliation or render/cache invalidation.
+
+Preview readiness evaluates the entire selected Full Card / Context / Entire Project range, not just the selected treatment; an independent anchored card does not make a larger range with unresolved timing ready. The example records preview scope and invalidates overlapping contextual receipts when placement changes, preserving nonoverlapping receipts. This is only illustrative dependency behavior.
