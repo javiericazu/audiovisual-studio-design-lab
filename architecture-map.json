@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.35",
+  "version": "1.36",
   "updated": "2026-12-16",
-  "sourceCommit": "afee32bfaa2fe4d9434e8f3a6e1cfc026e6dcbe6",
-  "currentNode": "stage-visual-concept",
+  "sourceCommit": "0ee505eb8781aae9868a9c8f2b24f7c4a4cf4686",
+  "currentNode": "stage-creative-development",
   "rootIds": [
     "home",
     "projects",
@@ -2173,7 +2173,7 @@
       "parent": "production-workspaces",
       "title": "Creative Development",
       "kind": "workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "project-records",
         "workflow-config",
@@ -2182,7 +2182,7 @@
         "audio-processing",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "H1 v0.1 contextual review annex of D06, reusing C1/C2 with optional D24 references and D26 protected master. Local creative decisions and logical D25 needs/return only; not integrated or approved. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=hybrid&example=1",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
