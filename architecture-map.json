@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.39",
+  "version": "1.40",
   "updated": "2026-12-16",
-  "sourceCommit": "79e5747c49506e0d3ef470dfd38cd974614ee408",
-  "currentNode": "stage-lyrics-synchronization",
+  "sourceCommit": "6da953b0a99702a08cdb00ec2b2b73cb32032b60",
+  "currentNode": "stage-visual-composition",
   "rootIds": [
     "home",
     "projects",
@@ -2131,7 +2131,7 @@
       "parent": "production-workspaces",
       "title": "Visual Composition",
       "kind": "workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "project-records",
         "workflow-config",
@@ -2139,7 +2139,7 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "V1 v0.1 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=music",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -3885,7 +3885,7 @@
       "parent": "tool-family-layout",
       "title": "Image Sequence Composer",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -3894,7 +3894,7 @@
         "media-processing",
         "asset-catalog"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "V1 v0.1 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=showcase",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=17",
@@ -4237,7 +4237,7 @@
       "parent": "tool-family-visual",
       "title": "Music Visual Composer",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -4246,7 +4246,7 @@
         "audio-processing",
         "transcription"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "V1 v0.1 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=music",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=18",
@@ -4277,7 +4277,7 @@
         {
           "capabilityId": "audio-processing",
           "kind": "required",
-          "scope": "Core to Music Visual Composer's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Core for actual music/audio operations when applicable; existing master reference and visual planning do not require new processing."
         },
         {
           "capabilityId": "transcription",
