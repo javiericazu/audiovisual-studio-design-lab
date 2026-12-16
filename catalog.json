@@ -337,14 +337,14 @@
       "title": "Visual Storyboard — Scenes, Shots & Continuity",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.2",
+      "version": "0.3",
       "status": "in-review",
       "path": "designs/AV-004-D24/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-16",
-      "description": "Shared visual planning · scoped editorial/music schemas, typed resource roles, immutable prompt references, optional continuity and explicit production handoff."
+      "description": "Shared visual scenes and shots · consolidated v0.2 core plus Cinematic contextual music entry, protected master, structure associations and D25 return."
     },
     {
       "id": "AV-004-D25",
@@ -442,14 +442,14 @@
       "title": "Presentation & Branding — Featured Content",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D31/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-16",
-      "description": "Contextual presentation plan for existing content · optional presenter/voice, exact hook and brand resources, titles, CTA, closing and Final Assembly return."
+      "description": "Featured contextual orchestration · logical plan, independent access and rights, exact Hook presence, compatible Assembly bridge."
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.26",
+  "version": "1.27",
   "updated": "2026-12-16",
-  "sourceCommit": "fd15d38a232a0e02209aa7ffa2c54615af509322",
-  "currentNode": "stage-presentation-and-branding",
+  "sourceCommit": "04e6174a080aa62e5aaed80e23daabadf93d3851",
+  "currentNode": "stage-narrative-storyboard",
   "rootIds": [
     "home",
     "projects",
@@ -1938,42 +1938,61 @@
       "parent": "production-workspaces",
       "title": "Narrative Storyboard",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "editorial",
         "project-records",
         "workflow-config",
-        "editorial",
+        "media-reference",
+        "resource-access",
         "visual-production",
-        "media-reference"
+        "review-gates"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Cinematic musical contextual entry of existing D24 Visual Storyboard, D26 protected master/structure/marker evidence, explicit shot associations and D25 plan handoff. Variant in review, no new builder, O3 contrast pending.",
       "dependencyRequirements": [
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Same D24 scene/shot planning and explicit musical associations."
+        },
         {
           "capabilityId": "project-records",
           "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
+          "scope": "Pinned Cinematic piece/revision context."
         },
         {
           "capabilityId": "workflow-config",
           "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
-        {
-          "capabilityId": "editorial",
-          "kind": "required",
-          "scope": "Core to Narrative Storyboard's stated function; apply to the particular operation, not a global execution gate."
-        },
-        {
-          "capabilityId": "visual-production",
-          "kind": "conditional",
-          "scope": "When creating, adapting, composing or previewing visual assets."
+          "scope": "Pinned Cinematic workflow and return."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact protected master and existing visual refs."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized actual reference access or attachment."
+        },
+        {
+          "capabilityId": "visual-production",
+          "kind": "conditional",
+          "scope": "Plan handoff to D25; no generation in D24."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Applicable selection/attachment, not new approval gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D24",
+      "preview": {
+        "designId": "AV-004-D24",
+        "query": "mode=cinematic",
+        "entry": "Open shared Narrative Storyboard",
+        "scope": "Same D24 published interior, musical variant in review"
+      }
     },
     {
       "id": "stage-visual-concept",
@@ -2218,7 +2237,7 @@
         "jobs",
         "resolve-context"
       ],
-      "scope": "Contextual Featured Content presentation orchestration: exact external content, optional recorded presenter/voice, opening/selected hook, titles/CTA/closing, ordered blocks and scoped overlays, Brand/Graphics/Reframe/Layout reuse, D15 Final Assembly return. Fictional plan, no editor or execution.",
+      "scope": "Contextual Featured orchestration, logical joint plan over existing records, independent technical access/rights, exact Hook presence prevents duplication, compatible D15 role bridge required. Technical contrast consolidated, fictional plan.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -6938,9 +6957,10 @@
           "stage-storyboard-reviewed-storyboard",
           "stage-storyboard-editorial-lock",
           "stage-visual-storyboard",
-          "tool-visual-storyboard"
+          "tool-visual-storyboard",
+          "stage-narrative-storyboard"
         ],
-        "rule": "Shared editorial card/segment and versions, cut and native reconciliation. Summary uses canonical Draft; Rough Cut materializes/recovers; Reviewed constructs independent snapshots from actual native montage (not direct Draft reconciliation); Hook specializes in alternatives and selection. No duplicate engines. One canonical exact-version Editorial Lock protects applicable montage; compatible reconciliation and explicit reopening preserve historical approval, no blanket tool gate. Visual Storyboard shares scene/card/shot/versions and resource references, adds planned visual time and optional IN/OUT continuity, without second editor or generation engine."
+        "rule": "Shared editorial card/segment and versions, cut and native reconciliation. Summary uses canonical Draft; Rough Cut materializes/recovers; Reviewed constructs independent snapshots from actual native montage (not direct Draft reconciliation); Hook specializes in alternatives and selection. No duplicate engines. One canonical exact-version Editorial Lock protects applicable montage; compatible reconciliation and explicit reopening preserve historical approval, no blanket tool gate. Visual Storyboard shares scene/card/shot/versions and resource references, adds planned visual time and optional IN/OUT continuity, without second editor or generation engine. Cinematic Narrative Storyboard uses the same D24 constructor, D26 master/structure/evidence context and D25 return; no new builder or automatic music cuts."
       },
       {
         "nodes": [
@@ -7014,9 +7034,10 @@
           "tool-generate-b-roll",
           "stage-visual-storyboard",
           "tool-visual-storyboard",
-          "stage-visual-edit"
+          "stage-visual-edit",
+          "stage-narrative-storyboard"
         ],
-        "rule": "One shared visual resource production lifecycle. Visual Storyboard plans; contextual Visual Production coordinates plan scope and independent/contextual Generate B-roll uses the same recipe/result services; actual provider authorization, transfer, selection, preview and scoped acceptance separate. Visual Edit owns treatment/placement/readback. No duplicate generator or compositor; no automatic paid fallback."
+        "rule": "One shared visual resource production lifecycle. Visual Storyboard plans; contextual Visual Production coordinates plan scope and independent/contextual Generate B-roll uses the same recipe/result services; actual provider authorization, transfer, selection, preview and scoped acceptance separate. Visual Edit owns treatment/placement/readback. No duplicate generator or compositor; no automatic paid fallback. Cinematic Narrative Storyboard uses the same D24 constructor, D26 master/structure/evidence context and D25 return; no new builder or automatic music cuts."
       },
       {
         "nodes": [

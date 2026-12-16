@@ -4,12 +4,12 @@
   "title": "Visual Storyboard — Scenes, Shots & Continuity",
   "category": "Architecture",
   "subcategory": "Production Workspace",
-  "version": "0.2",
+  "version": "0.3",
   "status": "in-review",
   "path": "designs/AV-004-D24/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-16",
-  "description": "Shared visual planning · scoped editorial/music schemas, typed resource roles, immutable prompt references, optional continuity and explicit production handoff."
+  "description": "Shared visual scenes and shots · consolidated v0.2 core plus Cinematic contextual music entry, protected master, structure associations and D25 return."
 }
