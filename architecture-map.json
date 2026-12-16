@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.46",
+  "version": "1.47",
   "updated": "2026-12-16",
-  "sourceCommit": "b6eb77b4fcaae7f07bd8ec68e2a83e54fe5a9195",
-  "currentNode": "tool-audio-separation",
+  "sourceCommit": "15a5fc68cc1b81446843dd1e8d87d9af5978599a",
+  "currentNode": "production-workspaces",
   "rootIds": [
     "home",
     "projects",
@@ -864,13 +864,13 @@
       "parent": "projects",
       "title": "Production Workspaces",
       "kind": "group",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "workflow-config",
         "project-records",
         "review-gates"
       ],
-      "scope": "Dynamic navigation uses the selected format/preset/piece snapshot. Stages below are shared where appropriate, not a single mandatory sequence.",
+      "scope": "Joint global continuity scope consolidated: dynamic pinned format/preset/piece workflow, exact media-neutral identity, last valid opened context, same-identity fallback and action readiness; reuse D01/D04/D09/D10. Actual integrated navigation, Multi-Piece persistence and contextual restore/return pending. Reference: docs/global-workspace-continuity.md",
       "dependencyRequirements": [
         {
           "capabilityId": "workflow-config",
@@ -1586,7 +1586,7 @@
       "parent": "production-workspaces",
       "title": "Storyboard",
       "kind": "workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "project-records",
         "workflow-config",
@@ -1596,7 +1596,7 @@
         "review-gates",
         "media-reference"
       ],
-      "scope": "P0 conceptual/documentary continuity closed; six interior references and contrasts preserved. Integrated navigation/Production Flow/Versions, exact context return and visual acceptance still open; see docs/editorial-continuity.md. No seventh interior.",
+      "scope": "Joint global continuity scope consolidated: P0 historical agreement and six interiors D22/D17/D18/D19/D20/D21 preserved; Production Flow/Versions are views, exact revision and contextual return documented. In progress is documentary only, not actual integration or visual approval. No seventh interior. Reference: docs/global-workspace-continuity.md",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -5478,11 +5478,11 @@
       "parent": "guide",
       "title": "User Guide",
       "kind": "view",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "guide-content"
       ],
-      "scope": "Existing article structure approved; final content alignment deferred.",
+      "scope": "Joint global continuity scope consolidated: preserve approved D08 v0.3 structure and practical English manual, evidence-aligned content criteria and distinct documentation responsibilities. Actual guide rewrite/publication, operational alignment and persistent edit/restore not certified. Reference: docs/global-workspace-continuity.md",
       "preview": {
         "designId": "AV-004-D08",
         "query": "chapter=welcome",
@@ -5502,13 +5502,13 @@
       "parent": "guide",
       "title": "My Project",
       "kind": "view",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "guide-content",
         "project-records",
         "workflow-config"
       ],
-      "scope": "Existing view preview; final multipiece and dynamic workflow alignment.",
+      "scope": "Joint global continuity scope consolidated: D08/D09/D10 and effective editorial/visual/sound/assembly/delivery/jobs records projected per piece/revision; actual states, evidence and next decisions, no parallel registry or artificial progress. Integrated live projection and visual review pending. Reference: docs/global-workspace-continuity.md",
       "preview": {
         "designId": "AV-004-D08",
         "query": "view=project",
