@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.45",
+  "version": "1.46",
   "updated": "2026-12-16",
-  "sourceCommit": "a6f81b58d6a84b58c36bc98fe1ee87ccb259c077",
-  "currentNode": "visual-browse",
+  "sourceCommit": "b6eb77b4fcaae7f07bd8ec68e2a83e54fe5a9195",
+  "currentNode": "tool-audio-separation",
   "rootIds": [
     "home",
     "projects",
@@ -4534,14 +4534,14 @@
       "parent": "tool-family-audio",
       "title": "Audio Separation",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
         "jobs",
         "audio-processing"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Independent documentary Audio Separation scope consolidated: existing D05 Partial identity, scoped Voice Isolation and pending Stem Separation, recover originals/derivatives/jobs, protected source and exact association/QA; reuse D07/D14/D23/D26/D30/D32 and M1–M3. Actual interior, generalized persistence/placement, stems and visual approval pending. D05 preview catalog detail only. Reference: docs/shared-media-operations-continuity.md#audio-separation--independent-documentary-consolidation--2026-12-16",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=13",
