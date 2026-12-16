@@ -367,14 +367,29 @@
       "title": "Music Analysis — Shared Music Analyzer Workspace",
       "category": "Architecture",
       "subcategory": "Production Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D26/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-16",
-      "description": "Protected master audio clock · musical structure, manual markers, measured acoustic evidence, transparent derived estimates and route-specific handoff."
+      "description": "Shared musical analysis · exact master reference, contextual structure contracts, acoustic provenance, conditional local tempo and route-specific handoff."
+    },
+    {
+      "id": "AV-004-D27",
+      "parent": "AV-004",
+      "title": "Graphics Static/Motion — Shared Composition Workspace",
+      "category": "Architecture",
+      "subcategory": "Tool Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D27/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-16",
+      "description": "One static/motion composition model · canvas, regions, editable text, layers, geometry, resources, keyframes, presets, exact preview and scoped review."
     }
   ]
 }

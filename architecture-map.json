@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.20",
+  "version": "1.21",
   "updated": "2026-12-16",
-  "sourceCommit": "db184b9f0b839a683f4061fbbf2c34e5ba3d27c6",
-  "currentNode": "stage-music-analysis",
+  "sourceCommit": "cc32049358b024a9e84986db6148a9c46ad98cc2",
+  "currentNode": "tool-graphics-static-motion",
   "rootIds": [
     "home",
     "projects",
@@ -1882,7 +1882,7 @@
         "jobs",
         "transcription"
       ],
-      "scope": "Shared Music Analysis across four musical variants; D23 clock, existing Music Workspace, musical structure and provenance, route-specific handoff, no advanced detector claim. Fictional preview.",
+      "scope": "Shared Music Analysis / Music Analyzer, exact protected master, contextual structure, acoustic provenance and conditional local tempo. Four route handoffs and autonomous target; technical contrast consolidated. Fit Section residual and advanced analysis not accredited. Fictional preview.",
       "dependencyRequirements": [
         {
           "capabilityId": "audio-processing",
@@ -3932,48 +3932,85 @@
       "parent": "tool-family-visual",
       "title": "Graphics Static/Motion",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
-        "resource-access",
-        "media-reference",
-        "jobs",
         "visual-production",
-        "asset-catalog"
+        "asset-catalog",
+        "media-reference",
+        "resource-access",
+        "brand-context",
+        "jobs",
+        "media-processing",
+        "review-gates",
+        "project-records",
+        "workflow-config",
+        "resolve-context"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Single static/motion authoring surface, shared canvas/geometry/layers/resources/text/animation/presets/preview/review and return; future Reframe/Layout reuse, not completed interiors. Local fictional simulation.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=9",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D27",
+        "query": "mode=tool&type=static",
+        "entry": "Open Graphics Static/Motion",
+        "scope": "Published interior, in review"
       },
       "dependencyRequirements": [
         {
-          "capabilityId": "resource-access",
-          "kind": "conditional",
-          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
-        },
-        {
-          "capabilityId": "media-reference",
-          "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
-        },
-        {
-          "capabilityId": "jobs",
-          "kind": "conditional",
-          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
-        },
-        {
           "capabilityId": "visual-production",
           "kind": "required",
-          "scope": "Core to Graphics Static/Motion's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Existing shared declarative graphics/composition, not a new renderer."
         },
         {
           "capabilityId": "asset-catalog",
           "kind": "optional",
-          "scope": "Optional enhancement; not a prerequisite for independent work."
+          "scope": "Reuse presets and catalog assets."
+        },
+        {
+          "capabilityId": "media-reference",
+          "kind": "conditional",
+          "scope": "Exact resource versions and provenance when actual resources used."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized actual resource selection, preview, output and attachment."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "conditional",
+          "scope": "Applicable authentic brand resources and protected originals."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Actual renderer requests and recovery only."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "Actual technical validation and compatible output only."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Applicable exact preview and human result review, not conceptual authoring."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Contextual work or explicit destination only."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Pinned workflow and return when contextual."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "Actual native transfer/placement only, never blank independent graphics."
         }
-      ]
+      ],
+      "designId": "AV-004-D27"
     },
     {
       "id": "tool-reframe-content",
@@ -4220,7 +4257,7 @@
         "jobs",
         "transcription"
       ],
-      "scope": "Shared Music Analyzer, independent/contextual entry; master clock, registered/manual structure, measured/declared/derived/interpretative evidence, advanced coverage pending; standalone persistence target. Fictional preview.",
+      "scope": "Shared Music Analysis / Music Analyzer, exact protected master, contextual structure, acoustic provenance and conditional local tempo. Four route handoffs and autonomous target; technical contrast consolidated. Fit Section residual and advanced analysis not accredited. Fictional preview.",
       "preview": {
         "designId": "AV-004-D26",
         "query": "mode=tool",
@@ -6730,7 +6767,7 @@
           "tool-graphics-static-motion",
           "stage-visual-edit"
         ],
-        "rule": "Shared composition/framing/render primitives; layout places sources, ratio adapts framing, auto reframe tracks subjects, reframe+content adds composition, graphics creates reusable graphics; stage coordinates treatments."
+        "rule": "Shared composition/framing/render primitives; layout places sources, ratio adapts framing, auto reframe tracks subjects, reframe+content adds composition, graphics creates reusable graphics; stage coordinates treatments. D27 defines common canvas, regions/geometry, layered editable elements/resources, parametric timing, presets and exact preview/review/return. Reframe adds primary source framing and complementary content; Layout adds multiple source roles/regions and synchronization. Existing renderer-specific coverage only; no duplicate compositor or completed downstream interior."
       },
       {
         "nodes": [
