@@ -427,14 +427,29 @@
       "title": "Subtitles — Shared Transcript & Caption Workspace",
       "category": "Architecture",
       "subcategory": "Tool Workspace",
-      "version": "0.1",
+      "version": "0.2",
       "status": "in-review",
       "path": "designs/AV-004-D30/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-16",
-      "description": "Three independent temporal references · recovery first, persistent media jobs, protected raw response, editable cue derivatives, bilingual QA and exact Delivery return."
+      "description": "Three independent temporal identities · scoped Media Utilities jobs, protected original, simulated cue/translation revisions and distinct Delivery selection."
+    },
+    {
+      "id": "AV-004-D31",
+      "parent": "AV-004",
+      "title": "Presentation & Branding — Featured Content",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D31/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-16",
+      "description": "Contextual presentation plan for existing content · optional presenter/voice, exact hook and brand resources, titles, CTA, closing and Final Assembly return."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D31",
+  "parent": "AV-004",
+  "title": "Presentation & Branding — Featured Content",
+  "category": "Architecture",
+  "subcategory": "Production Workspace",
+  "version": "0.1",
+  "status": "in-review",
+  "path": "designs/AV-004-D31/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-16",
+  "description": "Contextual presentation plan for existing content · optional presenter/voice, exact hook and brand resources, titles, CTA, closing and Final Assembly return."
+}

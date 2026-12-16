@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.25",
+  "version": "1.26",
   "updated": "2026-12-16",
-  "sourceCommit": "9db002aaa22300e71b2f58f4d63ea78c26000320",
-  "currentNode": "tool-subtitles",
+  "sourceCommit": "fd15d38a232a0e02209aa7ffa2c54615af509322",
+  "currentNode": "stage-presentation-and-branding",
   "rootIds": [
     "home",
     "projects",
@@ -2202,42 +2202,97 @@
       "parent": "production-workspaces",
       "title": "Presentation & Branding",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "project-records",
         "workflow-config",
         "visual-production",
         "brand-context",
-        "media-reference"
+        "media-reference",
+        "resource-access",
+        "editorial",
+        "asset-catalog",
+        "audio-processing",
+        "review-gates",
+        "delivery-records",
+        "jobs",
+        "resolve-context"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Contextual Featured Content presentation orchestration: exact external content, optional recorded presenter/voice, opening/selected hook, titles/CTA/closing, ordered blocks and scoped overlays, Brand/Graphics/Reframe/Layout reuse, D15 Final Assembly return. Fictional plan, no editor or execution.",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
+          "kind": "required",
+          "scope": "Exact Featured Content piece/revision context."
         },
         {
           "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
+          "kind": "required",
+          "scope": "Pinned Featured workflow, optional elements and contextual return."
         },
         {
           "capabilityId": "visual-production",
           "kind": "required",
-          "scope": "Core to Presentation & Branding's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Presentation plan and shared treatment references, not another editor."
         },
         {
           "capabilityId": "brand-context",
           "kind": "optional",
-          "scope": "Optional enhancement; not a prerequisite for independent work."
+          "scope": "Applicable pinned brand and authentic resources."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact external content, hook and resource versions."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Authorized actual source/resource selection or preview."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Exact selected hook and source intervals where applicable."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Reuse existing presentation assets and presets."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "Applicable protected audio, optional recorded voice, actual listening."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Exact applicable review evidence and downstream readiness."
+        },
+        {
+          "capabilityId": "delivery-records",
+          "kind": "conditional",
+          "scope": "Exact Final Assembly return and downstream records."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Actual tracked downstream execution only."
+        },
+        {
+          "capabilityId": "resolve-context",
+          "kind": "conditional",
+          "scope": "Actual downstream materialization/readback only."
         }
-      ]
+      ],
+      "designId": "AV-004-D31",
+      "preview": {
+        "designId": "AV-004-D31",
+        "query": "state=ready",
+        "entry": "Open Presentation & Branding",
+        "scope": "Published interior, in review"
+      }
     },
     {
       "id": "stage-final-assembly",
@@ -4539,7 +4594,7 @@
         "delivery-records",
         "review-gates"
       ],
-      "scope": "One standalone/contextual Subtitles workspace; source, edited dialogue and accepted master clocks distinct; recovery-first Media Utilities, raw provenance, derived EN/ES cue editing, structural/human QA and exact D15 return. Fictional preview, persistent translation/general binding not certified.",
+      "scope": "Shared standalone/contextual Subtitles; three temporal identities, distinct persistent ASR job, derived cue/language revision and D15 language selection. Scoped Media Utilities recovery/export, media_select isolated dialogue only. Technical contrast consolidated, fictional preview.",
       "preview": {
         "designId": "AV-004-D30",
         "query": "mode=tool&ref=source",
@@ -6917,7 +6972,7 @@
           "stage-delivery-subtitles-en-es",
           "stage-storyboard-reviewed-transcript"
         ],
-        "rule": "Shared transcription/translation/alignment and edited-audio provenance; Reviewed Transcript owns full-card text, corrections, attribution and textual review; final-master subtitles have distinct master/delivery context. One service, no automatic Lock. D30 shared Tool distinguishes source, edited-dialogue and accepted-master clocks; recover original work before authorized ASR, immutable raw response, independent derived language revisions, structural versus human QA, export and D15 exact-master return. No automatic Lock, duplicate Delivery, or lyrics alignment claim."
+        "rule": "Shared transcription/translation/alignment and edited-audio provenance; Reviewed Transcript owns full-card text, corrections, attribution and textual review; final-master subtitles have distinct master/delivery context. One service, no automatic Lock. D30 shared Tool distinguishes source, edited-dialogue and accepted-master clocks; recover original work before authorized ASR, immutable raw response, independent derived language revisions, structural versus human QA, export and D15 exact-master return. No automatic Lock, duplicate Delivery, or lyrics alignment claim. D30 v0.2 separates ASR job, derived revision and D15 linguistic selection; media_select is isolated dialogue only."
       },
       {
         "nodes": [
@@ -6962,6 +7017,12 @@
           "stage-visual-edit"
         ],
         "rule": "One shared visual resource production lifecycle. Visual Storyboard plans; contextual Visual Production coordinates plan scope and independent/contextual Generate B-roll uses the same recipe/result services; actual provider authorization, transfer, selection, preview and scoped acceptance separate. Visual Edit owns treatment/placement/readback. No duplicate generator or compositor; no automatic paid fallback."
+      },
+      {
+        "nodes": [
+          "stage-presentation-and-branding"
+        ],
+        "rule": "D31 contextual Featured orchestration reuses D06 Brand, D12 Hook, D13 treatments, D27 Graphics, D28 Reframe, D29 Layout and D15 Final Assembly; selects and orders existing exact references, not another authoring editor or assembly/acceptance service."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."
