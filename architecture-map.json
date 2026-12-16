@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.32",
+  "version": "1.33",
   "updated": "2026-12-16",
-  "sourceCommit": "8e65c59b5550bcd025d7370758734df888ebc632",
-  "currentNode": "tool-audio-replace-and-sync",
+  "sourceCommit": "89023f14e5875013a37e994be568a803ca179b38",
+  "currentNode": "library-visual",
   "rootIds": [
     "home",
     "projects",
@@ -4911,12 +4911,12 @@
         "asset-catalog",
         "visual-production"
       ],
-      "scope": "Existing library access/details approved; full interior design pending.",
+      "scope": "C1 deeper Visual Library interior candidate, D06 v0.7 approved overview unchanged. Separate review annex v0.1; local reference-only simulation, no persistent DAM certification. C2/C3 pending.",
       "preview": {
         "designId": "AV-004-D06",
         "query": "library=visual",
-        "entry": "Open existing library view",
-        "scope": "Current preview, not full interior"
+        "entry": "Approved D06 entry (C1 annex separate)",
+        "scope": "Approved overview only; deeper C1 candidate at designs/AV-004-D06/c1-visual-library.html"
       },
       "dependencyRequirements": [
         {
@@ -5103,13 +5103,13 @@
       "parent": "library-visual",
       "title": "Living Collections",
       "kind": "view",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "asset-catalog",
         "visual-production",
         "media-reference"
       ],
-      "scope": "Use / expand / new collection; reuse, adapt and create from reference; full DAM interior pending.",
+      "scope": "C1 Living Collections and internal Collection Builder candidate, D06 v0.7 approved overview unchanged. Separate review annex v0.1; local reference-only simulation, no persistent DAM certification. C2/C3 pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "asset-catalog",
@@ -5126,7 +5126,13 @@
           "kind": "conditional",
           "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
         }
-      ]
+      ],
+      "preview": {
+        "designId": "AV-004-D06",
+        "query": "library=visual",
+        "entry": "Approved D06 entry (C1 annex separate)",
+        "scope": "Approved overview only; deeper C1 candidate at designs/AV-004-D06/c1-visual-library.html"
+      }
     },
     {
       "id": "visual-browse",
