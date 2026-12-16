@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.40",
+  "version": "1.41",
   "updated": "2026-12-16",
-  "sourceCommit": "6da953b0a99702a08cdb00ec2b2b73cb32032b60",
+  "sourceCommit": "6d83ed370b1028e667de119741b783688a178858",
   "currentNode": "stage-visual-composition",
   "rootIds": [
     "home",
@@ -2139,7 +2139,7 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "V1 v0.1 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=music",
+      "scope": "V1 v0.2 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, declarative per-element framing/style, independent logo/text/background/decoration, musical reference ruler, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Configurable by Design concept only; no universal UI configuration contract. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=music",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -3894,7 +3894,7 @@
         "media-processing",
         "asset-catalog"
       ],
-      "scope": "V1 v0.1 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=showcase",
+      "scope": "V1 v0.2 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, declarative per-element framing/style, independent logo/text/background/decoration, musical reference ruler, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Configurable by Design concept only; no universal UI configuration contract. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=showcase",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=17",
@@ -4246,7 +4246,7 @@
         "audio-processing",
         "transcription"
       ],
-      "scope": "V1 v0.1 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=music",
+      "scope": "V1 v0.2 Shared Visual Composition, unnumbered shared review reference; fictional still-image sequence, localized order/duration edits, declarative per-element framing/style, independent logo/text/background/decoration, musical reference ruler, proposal history, conceptual output and logical return. No actual playback, motion, rendering, persistence or integration. Configurable by Design concept only; no universal UI configuration contract. Human visual review pending. Direct reference: designs/shared-visual-composition/prototype.html?mode=music",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=18",
