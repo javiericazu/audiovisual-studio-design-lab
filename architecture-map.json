@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.33",
+  "version": "1.34",
   "updated": "2026-12-16",
-  "sourceCommit": "89023f14e5875013a37e994be568a803ca179b38",
-  "currentNode": "library-visual",
+  "sourceCommit": "86d375b0e742fc3828193178f066979cea4ebba9",
+  "currentNode": "stage-visual-concept",
   "rootIds": [
     "home",
     "projects",
@@ -1999,7 +1999,7 @@
       "parent": "production-workspaces",
       "title": "Visual Concept",
       "kind": "workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "project-records",
         "workflow-config",
@@ -2007,7 +2007,7 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "C2 v0.1 contextual review annex using C1 selector, mode=thematic. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=thematic",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2041,7 +2041,7 @@
       "parent": "production-workspaces",
       "title": "Visual Collections",
       "kind": "workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "project-records",
         "workflow-config",
@@ -2049,7 +2049,7 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "C2 v0.1 contextual review annex using C1 selector, mode=thematic&view=selection. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=thematic&view=selection",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2373,7 +2373,7 @@
       "parent": "production-workspaces",
       "title": "Visual Collection",
       "kind": "workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "project-records",
         "workflow-config",
@@ -2381,7 +2381,7 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "C2 v0.1 contextual review annex using C1 selector, mode=showcase. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=showcase",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -4911,7 +4911,7 @@
         "asset-catalog",
         "visual-production"
       ],
-      "scope": "C1 deeper Visual Library interior candidate, D06 v0.7 approved overview unchanged. Separate review annex v0.1; local reference-only simulation, no persistent DAM certification. C2/C3 pending.",
+      "scope": "C1 v0.2 technical contrast consolidated as D06 review annex; reference-only local simulation, approved D06 navigation unchanged, persistence and visual approval pending.",
       "preview": {
         "designId": "AV-004-D06",
         "query": "library=visual",
@@ -5109,7 +5109,7 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "C1 Living Collections and internal Collection Builder candidate, D06 v0.7 approved overview unchanged. Separate review annex v0.1; local reference-only simulation, no persistent DAM certification. C2/C3 pending.",
+      "scope": "C1 v0.2 technical contrast consolidated as D06 review annex; reference-only local simulation, approved D06 navigation unchanged, persistence and visual approval pending.",
       "dependencyRequirements": [
         {
           "capabilityId": "asset-catalog",
