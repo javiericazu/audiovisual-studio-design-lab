@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.19",
+  "version": "1.20",
   "updated": "2026-12-16",
-  "sourceCommit": "e85058ada6a1b0d4fe745ae7c4431ce921377870",
-  "currentNode": "stage-visual-production",
+  "sourceCommit": "db184b9f0b839a683f4061fbbf2c34e5ba3d27c6",
+  "currentNode": "stage-music-analysis",
   "rootIds": [
     "home",
     "projects",
@@ -1871,36 +1871,67 @@
       "parent": "production-workspaces",
       "title": "Music Analysis",
       "kind": "workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
+        "audio-processing",
+        "editorial",
+        "media-reference",
+        "resource-access",
         "project-records",
         "workflow-config",
-        "audio-processing",
-        "media-reference"
+        "jobs",
+        "transcription"
       ],
-      "scope": "Full workspace design pending. Existing workflow definitions and prior production evidence remain authoritative; this is not a claim of missing implementation.",
+      "scope": "Shared Music Analysis across four musical variants; D23 clock, existing Music Workspace, musical structure and provenance, route-specific handoff, no advanced detector claim. Fictional preview.",
       "dependencyRequirements": [
-        {
-          "capabilityId": "project-records",
-          "kind": "conditional",
-          "scope": "When working in project/piece context, or reading/writing a specific production."
-        },
-        {
-          "capabilityId": "workflow-config",
-          "kind": "conditional",
-          "scope": "When selecting, configuring or executing a stage under a pinned project/format/preset workflow."
-        },
         {
           "capabilityId": "audio-processing",
           "kind": "required",
-          "scope": "Core to Music Analysis's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Shared musical analysis and actual acoustic measurements within scope; not a gate for reading retained structure."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Existing Music structure, annotations, creative context and handoff."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Pinned exact master/track/stream and evidence for timed work."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Actual authorized audio, measurement or attachment."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Contextual project/piece/revision or valid target only."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Selected musical route and contextual return."
+        },
+        {
+          "capabilityId": "jobs",
+          "kind": "conditional",
+          "scope": "Actual authorized processing only."
+        },
+        {
+          "capabilityId": "transcription",
+          "kind": "optional",
+          "scope": "Existing lyric/text evidence where applicable; no compulsory ASR or alignment."
         }
-      ]
+      ],
+      "designId": "AV-004-D26",
+      "preview": {
+        "designId": "AV-004-D26",
+        "query": "mode=cinematic",
+        "entry": "Open Music Analysis",
+        "scope": "Same published interior, in review"
+      }
     },
     {
       "id": "stage-narrative-storyboard",
@@ -4178,42 +4209,67 @@
       "parent": "tool-family-audio",
       "title": "Music Analyzer",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
-        "resource-access",
+        "audio-processing",
+        "editorial",
         "media-reference",
+        "resource-access",
+        "project-records",
+        "workflow-config",
         "jobs",
-        "audio-processing"
+        "transcription"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Shared Music Analyzer, independent/contextual entry; master clock, registered/manual structure, measured/declared/derived/interpretative evidence, advanced coverage pending; standalone persistence target. Fictional preview.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=20",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D26",
+        "query": "mode=tool",
+        "entry": "Open Music Analyzer",
+        "scope": "Same published interior, in review"
       },
       "dependencyRequirements": [
         {
-          "capabilityId": "resource-access",
-          "kind": "conditional",
-          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+          "capabilityId": "audio-processing",
+          "kind": "required",
+          "scope": "Shared musical analysis and actual acoustic measurements within scope; not a gate for reading retained structure."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "required",
+          "scope": "Existing Music structure, annotations, creative context and handoff."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Pinned exact master/track/stream and evidence for timed work."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Actual authorized audio, measurement or attachment."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Contextual project/piece/revision or valid target only."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Selected musical route and contextual return."
         },
         {
           "capabilityId": "jobs",
           "kind": "conditional",
-          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+          "scope": "Actual authorized processing only."
         },
         {
-          "capabilityId": "audio-processing",
-          "kind": "required",
-          "scope": "Core to Music Analyzer's stated function; apply to the particular operation, not a global execution gate."
+          "capabilityId": "transcription",
+          "kind": "optional",
+          "scope": "Existing lyric/text evidence where applicable; no compulsory ASR or alignment."
         }
-      ]
+      ],
+      "designId": "AV-004-D26"
     },
     {
       "id": "tool-audio-replace-and-sync",
@@ -6687,7 +6743,7 @@
           "stage-audio-and-content-analysis",
           "stage-music-analysis"
         ],
-        "rule": "Shared audio analysis/processing; mixing vs synchronization/remux vs isolation/stems vs analysis vs signal-driven graphics are different responsibilities, not competing engines. Shared audio identity/time and measurement primitives; spoken content analysis and musical interpretation remain distinct."
+        "rule": "Shared audio analysis/processing; mixing vs synchronization/remux vs isolation/stems vs analysis vs signal-driven graphics are different responsibilities, not competing engines. Shared audio identity/time and measurement primitives; spoken content analysis and musical interpretation remain distinct. Music Analysis / Music Analyzer share Music Workspace and the D23 clock; measured acoustics, registered/manual structure, declared/derived and interpretative evidence separate. No new engine or automatic detector claim."
       },
       {
         "nodes": [

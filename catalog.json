@@ -360,6 +360,21 @@
       "preview": null,
       "updated": "2026-12-16",
       "description": "Shared resource production · scoped B-roll contracts, three execution paths, exact recipe and result provenance, recovery and independent acceptance."
+    },
+    {
+      "id": "AV-004-D26",
+      "parent": "AV-004",
+      "title": "Music Analysis — Shared Music Analyzer Workspace",
+      "category": "Architecture",
+      "subcategory": "Production Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D26/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-16",
+      "description": "Protected master audio clock · musical structure, manual markers, measured acoustic evidence, transparent derived estimates and route-specific handoff."
     }
   ]
 }
