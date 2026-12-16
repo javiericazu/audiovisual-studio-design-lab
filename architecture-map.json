@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.44",
+  "version": "1.45",
   "updated": "2026-12-16",
-  "sourceCommit": "d631945546e1ff8ff4d8e4eda6091904a4e78b30",
-  "currentNode": "tool-content-research",
+  "sourceCommit": "a6f81b58d6a84b58c36bc98fe1ee87ccb259c077",
+  "currentNode": "visual-browse",
   "rootIds": [
     "home",
     "projects",
@@ -4772,7 +4772,7 @@
       "parent": "tool-family-media",
       "title": "Delivery Manager",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -4780,7 +4780,7 @@
         "delivery-records",
         "media-processing"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Joint delivery documentary scope consolidated: standalone existing external file or contextual exact master, recover before processing, direct compatible delivery, D07/D15/D32 scoped QA/transfer/receipt/recovery. No universal provider/persistence/integration, working interior or visual approval certified. D05 preview catalog detail only. Reference: docs/resource-discovery-and-delivery-continuity.md",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=22",
@@ -5139,12 +5139,12 @@
       "parent": "library-visual",
       "title": "Browse & preview",
       "kind": "view",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "asset-catalog",
         "media-processing"
       ],
-      "scope": "Thumbnails, footage preview, filters and discovery.",
+      "scope": "Joint resource discovery documentary scope consolidated: D06/C1/C2/D07 exact asset/collection/usage references, authorized search/filter/inspection and scoped previews; rights/access/availability/approval/eligibility separate. Semantic discovery, continuous playback, actual interior and visual approval pending. Reference: docs/resource-discovery-and-delivery-continuity.md",
       "dependencyRequirements": [
         {
           "capabilityId": "asset-catalog",
@@ -5163,12 +5163,12 @@
       "parent": "library-sound",
       "title": "Browse & listen",
       "kind": "view",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "asset-catalog",
         "audio-processing"
       ],
-      "scope": "Immediate listening, families, notes, hits, pads, melodies, music and SFX.",
+      "scope": "Joint resource discovery documentary scope consolidated: D14 Sound Library/Skills, families/variants, exact refs and scoped audition/measurement; resource, audition, measurement, selection, placement and mix distinct. Actual interior, generalized playback/persistence and visual approval pending. Reference: docs/resource-discovery-and-delivery-continuity.md",
       "dependencyRequirements": [
         {
           "capabilityId": "asset-catalog",
