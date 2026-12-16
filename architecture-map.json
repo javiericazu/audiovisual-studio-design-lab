@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.43",
+  "version": "1.44",
   "updated": "2026-12-16",
-  "sourceCommit": "2c8afeb0e9fc9b83b48351303be3ff6564208356",
-  "currentNode": "tool-aspect-ratio-adapter",
+  "sourceCommit": "d631945546e1ff8ff4d8e4eda6091904a4e78b30",
+  "currentNode": "tool-content-research",
   "rootIds": [
     "home",
     "projects",
@@ -3360,7 +3360,7 @@
       "parent": "tool-family-content",
       "title": "Content Research",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -3368,7 +3368,7 @@
         "editorial",
         "asset-catalog"
       ],
-      "scope": "Reuse D22/D16; independent research brief/findings/revisions and authorized attach remain pending. P0 continuity documented; no new workspace or engine.",
+      "scope": "Joint editorial autonomy documentary scope consolidated: independent/contextual research brief, authorized sources, provenance, findings, uncertainties and revision/return; reuse D22/D16/P0. ChatGPT research is not universal Studio access/persistence. Actual interior, generalized research storage/search/attach and visual approval pending. D05 preview catalog detail only. Reference: docs/editorial-continuity.md#editorial-autonomy--joint-documentary-consolidation--2026-12-16",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=0",
@@ -3408,14 +3408,14 @@
       "parent": "tool-family-content",
       "title": "Script & Narrative",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
         "jobs",
         "editorial"
       ],
-      "scope": "Reuse D16/D17; independent textual scripts/alternatives/revisions and attach remain pending. P0 continuity documented; no new workspace or engine.",
+      "scope": "Joint editorial autonomy documentary scope consolidated: pure-text independent script, narrative structure, versions/alternatives and optional authorized later card attachment; reuse D16/D17/P0. No compulsory media, project, timeline or Lock. Actual interior, standalone persistence, versioned attach and visual approval pending. D05 preview catalog detail only. Reference: docs/editorial-continuity.md#editorial-autonomy--joint-documentary-consolidation--2026-12-16",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=1",
@@ -3450,7 +3450,7 @@
       "parent": "tool-family-content",
       "title": "Cut Editor",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -3458,7 +3458,7 @@
         "editorial",
         "resolve-context"
       ],
-      "scope": "Reuse D17/D18/D19/D12; independent input/native target, preflight/recovery and return remain pending. P0 continuity documented; no new workspace or engine.",
+      "scope": "Joint editorial autonomy documentary scope consolidated: conceptual decisions/selection, plan, scoped preflight/execution, readback/reconciliation/acceptance; reuse D17–D19/D12/P0, protect linked A/V and clocks. Actual interior, generalized standalone/native editing, draft binding, Undo/recovery and visual approval pending. D05 preview catalog detail only. Reference: docs/editorial-continuity.md#editorial-autonomy--joint-documentary-consolidation--2026-12-16",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=2",
