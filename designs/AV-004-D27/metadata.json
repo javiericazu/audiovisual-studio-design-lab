@@ -4,12 +4,12 @@
   "title": "Graphics Static/Motion — Shared Composition Workspace",
   "category": "Architecture",
   "subcategory": "Tool Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D27/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-16",
-  "description": "One static/motion composition model · canvas, regions, editable text, layers, geometry, resources, keyframes, presets, exact preview and scoped review."
+  "description": "Shared static/motion composition · scoped GRAPHIC, element editing and Text Highlight contracts; versioned resources, standalone render and exact review."
 }
