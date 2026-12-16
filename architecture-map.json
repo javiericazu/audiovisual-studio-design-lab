@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.23",
+  "version": "1.24",
   "updated": "2026-12-16",
-  "sourceCommit": "b8b4fe31b53d73f9bb8e776f99659ff2c67a17ab",
+  "sourceCommit": "0e1621fb8dc431c903bdb1f719da3bd125bf2cbd",
   "currentNode": "tool-layout-composer",
   "rootIds": [
     "home",
@@ -3682,7 +3682,7 @@
         "review-gates",
         "resolve-context"
       ],
-      "scope": "Shared D27/D28 composition plus multiple source roles, per-source regions/framing, Solo/Split presets, candidate time correspondence and independent audio intent. Split3 and Screen Share automation not certified; D11/D13 context return. Fictional preview.",
+      "scope": "Shared D27/D28 composition, scoped host/guest Multicam contracts, independent registration/visibility/dialogue/synchronization, per-source candidate correspondence, Screen Share point and exact return. Split3 partial historical evidence; technical contrast consolidated. N1–N4 documentary closure; docs/music-and-composition-continuity.md. Fictional preview.",
       "preview": {
         "designId": "AV-004-D29",
         "query": "mode=tool",
