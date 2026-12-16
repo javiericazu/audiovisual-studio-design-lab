@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.29",
+  "version": "1.30",
   "updated": "2026-12-16",
-  "sourceCommit": "e9ebd681b4e3b0296d4d018383545a9bbfbca531",
-  "currentNode": "tool-media-converter",
+  "sourceCommit": "18cb7547bc0f78367841062948d4378b90ec5ebf",
+  "currentNode": "tool-video-patcher",
   "rootIds": [
     "home",
     "projects",
@@ -4686,12 +4686,12 @@
         "jobs",
         "media-processing"
       ],
-      "scope": "M1 shared media operations base, Converter only: exact input/streams, inspection, rational clocks, operation-specific copy/transcode, proposed preflight, protected derivative, jobs/recovery, QA and D15/D30 return. Simulation, no universal compatibility or preflight certification.",
+      "scope": "M1 Converter technical contrast consolidated v0.2: installed inventory vs exposed contracts vs case compatibility vs verified result, exact stream index/ordinal, scoped processing/recovery/transfer and QA. In review.",
       "preview": {
         "designId": "AV-004-D32",
         "query": "mode=tool",
         "entry": "Open Media Converter",
-        "scope": "Published interior, in review"
+        "scope": "Shared D32 Converter, contrast consolidated, in review"
       },
       "dependencyRequirements": [
         {
@@ -4722,7 +4722,7 @@
       "parent": "tool-family-media",
       "title": "Video Patcher",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "resource-access",
         "media-reference",
@@ -4730,12 +4730,12 @@
         "media-processing",
         "delivery-records"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "M2 shared D32 tail-only Video Patcher variant, exact original and replacement, frame-exclusive intervals, candidate GOP/clock/stream compatibility, protected audio, QA and D15/D30 return. Specific contrast pending; no universal patch or smart rendering.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=15",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D32",
+        "query": "mode=patcher",
+        "entry": "Open Video Patcher",
+        "scope": "Same D32 interior, tail-only simulated variant in review"
       },
       "dependencyRequirements": [
         {
@@ -4763,7 +4763,8 @@
           "kind": "conditional",
           "scope": "When repairing a master in an existing delivery context; preserve original and register revision explicitly."
         }
-      ]
+      ],
+      "designId": "AV-004-D32"
     },
     {
       "id": "tool-delivery-manager",
@@ -7052,7 +7053,7 @@
           "tool-video-patcher",
           "tool-audio-replace-and-sync"
         ],
-        "rule": "One shared technical media operations interior and Media Utilities/FFmpeg/FFprobe core. M1 D32 Converter only; Patcher and Audio Replace & Sync preserve identities and pending specific contrasts, no additional IDs or engines. Operation-specific inspection/plan/copy-transcode/QA/recovery and authorized return; no universal preflight or repair/sync claim."
+        "rule": "Shared media operations D32 v0.2, M1 Converter consolidated and M2 tail-only Patcher variant in review, M3 Audio Replace & Sync pending. Three identities, one FFmpeg/FFprobe/Media Utilities core; no universal compatibility, preflight, GOP patch, coding resume or sync certification."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."

@@ -4,12 +4,12 @@
   "title": "Media Converter — Shared Media Operations",
   "category": "Architecture",
   "subcategory": "Tool Workspace",
-  "version": "0.1",
+  "version": "0.2",
   "status": "in-review",
   "path": "designs/AV-004-D32/",
   "prototype": "prototype.html",
   "specification": "specification.md",
   "preview": null,
   "updated": "2026-12-16",
-  "description": "Shared technical operations workspace · conversion only · exact stream identity, inspection, explicit copy/transcode, provisional preflight, protected derivatives, recovery and QA."
+  "description": "Shared media operations · Converter technical contrast consolidated and Video Patcher tail-only contextual variant in review; explicit stream identity, compatibility, protected derivatives and recovery."
 }
