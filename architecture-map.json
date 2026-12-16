@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.27",
+  "version": "1.28",
   "updated": "2026-12-16",
-  "sourceCommit": "04e6174a080aa62e5aaed80e23daabadf93d3851",
+  "sourceCommit": "2c6a6a245558a5e1f79fa3fcdf56195d82e161d3",
   "currentNode": "stage-narrative-storyboard",
   "rootIds": [
     "home",
@@ -1948,7 +1948,7 @@
         "visual-production",
         "review-gates"
       ],
-      "scope": "Cinematic musical contextual entry of existing D24 Visual Storyboard, D26 protected master/structure/marker evidence, explicit shot associations and D25 plan handoff. Variant in review, no new builder, O3 contrast pending.",
+      "scope": "Shared D24 Cinematic entry; O3 and O1–O3 documentary closure. Protected D26 master, creative associations distinct from temporal overlap, exact D25 handoff target; persistent many-to-many, joint lineage, selective invalidation and idempotent return not certified. In review.",
       "dependencyRequirements": [
         {
           "capabilityId": "editorial",
@@ -1991,7 +1991,7 @@
         "designId": "AV-004-D24",
         "query": "mode=cinematic",
         "entry": "Open shared Narrative Storyboard",
-        "scope": "Same D24 published interior, musical variant in review"
+        "scope": "Same D24 published interior, technical contrast consolidated, in review"
       }
     },
     {
