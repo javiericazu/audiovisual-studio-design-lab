@@ -457,14 +457,14 @@
       "title": "Media Converter — Shared Media Operations",
       "category": "Architecture",
       "subcategory": "Tool Workspace",
-      "version": "0.3",
+      "version": "0.4",
       "status": "in-review",
       "path": "designs/AV-004-D32/",
       "prototype": "prototype.html",
       "specification": "specification.md",
       "preview": null,
       "updated": "2026-12-16",
-      "description": "Shared media operations · Converter and tail-only Video Patcher contrasted; full Audio Replace & Sync variant in review. Exact streams, clock correspondence, protected derivatives, QA and recovery."
+      "description": "Shared media operations · M1 Converter, M2 tail-only Video Patcher and M3 full Audio Replace & Sync contrasts consolidated. Documentary closure, integration and visual acceptance pending."
     }
   ]
 }

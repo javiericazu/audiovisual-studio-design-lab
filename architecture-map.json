@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.31",
+  "version": "1.32",
   "updated": "2026-12-16",
-  "sourceCommit": "baed89f4d046417b2dcc6dafb0c24eda044ed7f2",
+  "sourceCommit": "8e65c59b5550bcd025d7370758734df888ebc632",
   "currentNode": "tool-audio-replace-and-sync",
   "rootIds": [
     "home",
@@ -4493,12 +4493,12 @@
         "audio-processing",
         "media-processing"
       ],
-      "scope": "M3 shared D32 full audio replacement only: exact stream selection, preserved video, compatible audio preparation + REMUX MAP candidate, explicit clock/offset intent, QA/listening, recovery and D15/D30 return. Specific contrast pending; no automatic sync/drift/partial repair.",
+      "scope": "M3 full replacement contrast consolidated; compatible audio preparation and authorized interstage input resolution, REMUX MAP candidate, manual offset intent, QA and listening with picture, protected master/captions. M1–M3 documentary closure; implementation and visual review pending.",
       "preview": {
         "designId": "AV-004-D32",
         "query": "mode=audio-replace",
         "entry": "Open Audio Replace & Sync",
-        "scope": "Same D32 interior, full replacement simulated variant in review"
+        "scope": "Same D32 interior, full replacement technical contrast consolidated, in review"
       },
       "dependencyRequirements": [
         {
@@ -7054,7 +7054,7 @@
           "tool-video-patcher",
           "tool-audio-replace-and-sync"
         ],
-        "rule": "Shared media operations D32 v0.3: M1 Converter and M2 tail-only Patcher technical contrasts consolidated; M3 full Audio Replace & Sync variant in review. Three Tool identities, one shared core; no certified universal frame/GOP patch, joint multistage transaction, stream preservation or automatic synchronization."
+        "rule": "Shared media operations D32 v0.4; M1–M3 technical contrasts documentarily closed, all in review. Three Tool identities, one core; universal compatibility/preflight/frame patch, interstage reference resolution/transaction, stream preservation, synchronization and exact D15/D30 return remain unverified."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."
