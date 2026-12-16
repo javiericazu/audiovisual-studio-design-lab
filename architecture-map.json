@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.47",
+  "version": "1.48",
   "updated": "2026-12-16",
-  "sourceCommit": "15a5fc68cc1b81446843dd1e8d87d9af5978599a",
-  "currentNode": "production-workspaces",
+  "sourceCommit": "9ddccfeeb958e19a953f2975daf56affde75f049",
+  "currentNode": "initial-library-consolidation",
   "rootIds": [
     "home",
     "projects",
@@ -5538,7 +5538,7 @@
       "parent": "libraries",
       "title": "Initial Library Consolidation",
       "kind": "future cross-library process",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "asset-catalog",
         "resource-access",
@@ -5548,7 +5548,7 @@
         "provider-auth",
         "maintenance"
       ],
-      "scope": "Future controlled discovery, inventory/import, safe deduplication (distinguish backups), visual/semantic/technical tagging, provenance/licensing, consolidation to authorized master locations and publication of references across the six libraries. Preserve existing project references and legitimate backup copies; no scan, move, deletion, import or implementation now. Not a seventh library or a prerequisite for using existing resources.",
+      "scope": "Future cross-library procedure, documentary scope consolidated: authorized discovery/inventory, reference-first registration, safe deduplication distinguishing versions, backups and active/offline references, evidenced classification/provenance/licensing, verified internal reference publication and risk-proportionate authorization/recovery. Reuse D06/C1/C2, D07 and D14. No physical consolidation, scan, import, deletion, implementation, universal deduplication/rollback or visual approval certified; not a seventh library or prerequisite for existing resource use. Reference: docs/resource-discovery-and-delivery-continuity.md#initial-library-consolidation--future-procedure-documentary-closure--2026-12-16",
       "dependencyRequirements": [
         {
           "capabilityId": "asset-catalog",
