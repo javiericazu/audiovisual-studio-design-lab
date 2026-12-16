@@ -450,6 +450,21 @@
       "preview": null,
       "updated": "2026-12-16",
       "description": "Featured contextual orchestration · logical plan, independent access and rights, exact Hook presence, compatible Assembly bridge."
+    },
+    {
+      "id": "AV-004-D32",
+      "parent": "AV-004",
+      "title": "Media Converter — Shared Media Operations",
+      "category": "Architecture",
+      "subcategory": "Tool Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D32/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-16",
+      "description": "Shared technical operations workspace · conversion only · exact stream identity, inspection, explicit copy/transcode, provisional preflight, protected derivatives, recovery and QA."
     }
   ]
 }

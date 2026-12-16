@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.28",
+  "version": "1.29",
   "updated": "2026-12-16",
-  "sourceCommit": "2c6a6a245558a5e1f79fa3fcdf56195d82e161d3",
-  "currentNode": "stage-narrative-storyboard",
+  "sourceCommit": "e9ebd681b4e3b0296d4d018383545a9bbfbca531",
+  "currentNode": "tool-media-converter",
   "rootIds": [
     "home",
     "projects",
@@ -4679,19 +4679,19 @@
       "parent": "tool-family-media",
       "title": "Media Converter",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "resource-access",
         "media-reference",
         "jobs",
         "media-processing"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "M1 shared media operations base, Converter only: exact input/streams, inspection, rational clocks, operation-specific copy/transcode, proposed preflight, protected derivative, jobs/recovery, QA and D15/D30 return. Simulation, no universal compatibility or preflight certification.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=14",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D32",
+        "query": "mode=tool",
+        "entry": "Open Media Converter",
+        "scope": "Published interior, in review"
       },
       "dependencyRequirements": [
         {
@@ -4714,7 +4714,8 @@
           "kind": "required",
           "scope": "Core to Media Converter's stated function; apply to the particular operation, not a global execution gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D32"
     },
     {
       "id": "tool-video-patcher",
@@ -7044,6 +7045,14 @@
           "stage-presentation-and-branding"
         ],
         "rule": "D31 contextual Featured orchestration reuses D06 Brand, D12 Hook, D13 treatments, D27 Graphics, D28 Reframe, D29 Layout and D15 Final Assembly; selects and orders existing exact references, not another authoring editor or assembly/acceptance service."
+      },
+      {
+        "nodes": [
+          "tool-media-converter",
+          "tool-video-patcher",
+          "tool-audio-replace-and-sync"
+        ],
+        "rule": "One shared technical media operations interior and Media Utilities/FFmpeg/FFprobe core. M1 D32 Converter only; Patcher and Audio Replace & Sync preserve identities and pending specific contrasts, no additional IDs or engines. Operation-specific inspection/plan/copy-transcode/QA/recovery and authorized return; no universal preflight or repair/sync claim."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."
