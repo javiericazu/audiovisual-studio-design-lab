@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.30",
+  "version": "1.31",
   "updated": "2026-12-16",
-  "sourceCommit": "18cb7547bc0f78367841062948d4378b90ec5ebf",
-  "currentNode": "tool-video-patcher",
+  "sourceCommit": "baed89f4d046417b2dcc6dafb0c24eda044ed7f2",
+  "currentNode": "tool-audio-replace-and-sync",
   "rootIds": [
     "home",
     "projects",
@@ -4485,7 +4485,7 @@
       "parent": "tool-family-audio",
       "title": "Audio Replace & Sync",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
         "resource-access",
         "media-reference",
@@ -4493,12 +4493,12 @@
         "audio-processing",
         "media-processing"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "M3 shared D32 full audio replacement only: exact stream selection, preserved video, compatible audio preparation + REMUX MAP candidate, explicit clock/offset intent, QA/listening, recovery and D15/D30 return. Specific contrast pending; no automatic sync/drift/partial repair.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=21",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D32",
+        "query": "mode=audio-replace",
+        "entry": "Open Audio Replace & Sync",
+        "scope": "Same D32 interior, full replacement simulated variant in review"
       },
       "dependencyRequirements": [
         {
@@ -4526,7 +4526,8 @@
           "kind": "required",
           "scope": "Core to Audio Replace & Sync's stated function; apply to the particular operation, not a global execution gate."
         }
-      ]
+      ],
+      "designId": "AV-004-D32"
     },
     {
       "id": "tool-audio-separation",
@@ -4730,12 +4731,12 @@
         "media-processing",
         "delivery-records"
       ],
-      "scope": "M2 shared D32 tail-only Video Patcher variant, exact original and replacement, frame-exclusive intervals, candidate GOP/clock/stream compatibility, protected audio, QA and D15/D30 return. Specific contrast pending; no universal patch or smart rendering.",
+      "scope": "M2 tail-only Video Patcher contrast consolidated; exact frame/clock boundaries as intent, prefix correspondence, GOP evidence, protected audio and staged recovery gaps; no universal patch/stream preservation or multistage transaction. In review.",
       "preview": {
         "designId": "AV-004-D32",
         "query": "mode=patcher",
         "entry": "Open Video Patcher",
-        "scope": "Same D32 interior, tail-only simulated variant in review"
+        "scope": "Same D32 interior, tail-only technical contrast consolidated, in review"
       },
       "dependencyRequirements": [
         {
@@ -7053,7 +7054,7 @@
           "tool-video-patcher",
           "tool-audio-replace-and-sync"
         ],
-        "rule": "Shared media operations D32 v0.2, M1 Converter consolidated and M2 tail-only Patcher variant in review, M3 Audio Replace & Sync pending. Three identities, one FFmpeg/FFprobe/Media Utilities core; no universal compatibility, preflight, GOP patch, coding resume or sync certification."
+        "rule": "Shared media operations D32 v0.3: M1 Converter and M2 tail-only Patcher technical contrasts consolidated; M3 full Audio Replace & Sync variant in review. Three Tool identities, one shared core; no certified universal frame/GOP patch, joint multistage transaction, stream preservation or automatic synchronization."
       }
     ],
     "note": "Refine input, control, result and return boundaries when designing interiors; do not add engines or audits now."
