@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.24",
+  "version": "1.25",
   "updated": "2026-12-16",
-  "sourceCommit": "0e1621fb8dc431c903bdb1f719da3bd125bf2cbd",
-  "currentNode": "tool-layout-composer",
+  "sourceCommit": "9db002aaa22300e71b2f58f4d63ea78c26000320",
+  "currentNode": "tool-subtitles",
   "rootIds": [
     "home",
     "projects",
@@ -4526,48 +4526,79 @@
       "parent": "tool-family-media",
       "title": "Subtitles",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
-        "resource-access",
-        "media-reference",
-        "jobs",
         "transcription",
-        "media-processing"
+        "media-reference",
+        "resource-access",
+        "jobs",
+        "media-processing",
+        "provider-auth",
+        "editorial",
+        "project-records",
+        "delivery-records",
+        "review-gates"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "One standalone/contextual Subtitles workspace; source, edited dialogue and accepted master clocks distinct; recovery-first Media Utilities, raw provenance, derived EN/ES cue editing, structural/human QA and exact D15 return. Fictional preview, persistent translation/general binding not certified.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=12",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D30",
+        "query": "mode=tool&ref=source",
+        "entry": "Open Subtitles",
+        "scope": "Published interior, in review"
       },
       "dependencyRequirements": [
         {
-          "capabilityId": "resource-access",
-          "kind": "conditional",
-          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+          "capabilityId": "transcription",
+          "kind": "required",
+          "scope": "Shared caption/transcript recovery and editing, not mandatory ASR."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact source, edited audio or accepted master and cue revision."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Actual authorized input/output or artifact recovery."
         },
         {
           "capabilityId": "jobs",
           "kind": "conditional",
-          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
-        },
-        {
-          "capabilityId": "transcription",
-          "kind": "required",
-          "scope": "Core to Subtitles's stated function; apply to the particular operation, not a global execution gate."
+          "scope": "Actual media processing attempts, recovery and export receipts."
         },
         {
           "capabilityId": "media-processing",
           "kind": "conditional",
-          "scope": "When inspecting, previewing, converting, rendering or repairing actual media."
+          "scope": "Actual stream inspection, conversion and format validation."
+        },
+        {
+          "capabilityId": "provider-auth",
+          "kind": "conditional",
+          "scope": "Explicit authorized external processing and spend only."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Exact Reviewed dialogue context where used; no second gate."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Explicit contextual target only; no synthetic project."
+        },
+        {
+          "capabilityId": "delivery-records",
+          "kind": "conditional",
+          "scope": "Exact accepted master and selected language references where applicable."
+        },
+        {
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Applicable human review and destination requirements, not conceptual editing."
         }
-      ]
+      ],
+      "designId": "AV-004-D30"
     },
     {
       "id": "tool-media-converter",
@@ -6886,7 +6917,7 @@
           "stage-delivery-subtitles-en-es",
           "stage-storyboard-reviewed-transcript"
         ],
-        "rule": "Shared transcription/translation/alignment and edited-audio provenance; Reviewed Transcript owns full-card text, corrections, attribution and textual review; final-master subtitles have distinct master/delivery context. One service, no automatic Lock."
+        "rule": "Shared transcription/translation/alignment and edited-audio provenance; Reviewed Transcript owns full-card text, corrections, attribution and textual review; final-master subtitles have distinct master/delivery context. One service, no automatic Lock. D30 shared Tool distinguishes source, edited-dialogue and accepted-master clocks; recover original work before authorized ASR, immutable raw response, independent derived language revisions, structural versus human QA, export and D15 exact-master return. No automatic Lock, duplicate Delivery, or lyrics alignment claim."
       },
       {
         "nodes": [

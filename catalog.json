@@ -420,6 +420,21 @@
       "preview": null,
       "updated": "2026-12-16",
       "description": "Shared multi-source composition · scoped Multicam contracts, independent registration/visibility/audio/sync, exact correspondence and Screen Share markers, recovery and return."
+    },
+    {
+      "id": "AV-004-D30",
+      "parent": "AV-004",
+      "title": "Subtitles — Shared Transcript & Caption Workspace",
+      "category": "Architecture",
+      "subcategory": "Tool Workspace",
+      "version": "0.1",
+      "status": "in-review",
+      "path": "designs/AV-004-D30/",
+      "prototype": "prototype.html",
+      "specification": "specification.md",
+      "preview": null,
+      "updated": "2026-12-16",
+      "description": "Three independent temporal references · recovery first, persistent media jobs, protected raw response, editable cue derivatives, bilingual QA and exact Delivery return."
     }
   ]
 }
