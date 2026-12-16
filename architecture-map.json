@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.42",
+  "version": "1.43",
   "updated": "2026-12-16",
-  "sourceCommit": "5e0fed28e99fc79d791e6fca6d3b13f71cb17839",
-  "currentNode": "stage-visual-composition",
+  "sourceCommit": "2c8afeb0e9fc9b83b48351303be3ff6564208356",
+  "currentNode": "tool-aspect-ratio-adapter",
   "rootIds": [
     "home",
     "projects",
@@ -3692,7 +3692,7 @@
       "parent": "tool-family-layout",
       "title": "Aspect Ratio Adapter",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -3700,7 +3700,7 @@
         "visual-production",
         "media-processing"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Joint documentary design scope consolidated: destination aspect/format, proportional per-element framing, safe margins, independent text/logo and versioned comparison; reuse D27–D29 and V1. No universal layer-aware adaptation, working standalone/contextual UI, rendering or visual approval certified. D05 preview remains catalog detail. Reference: docs/adaptive-and-reactive-visual-capabilities.md",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=5",
@@ -3837,7 +3837,7 @@
       "parent": "tool-family-layout",
       "title": "Auto Reframe",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -3845,7 +3845,7 @@
         "visual-production",
         "resolve-context"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Joint documentary design scope consolidated: separate framing decision from execution; fixed framing or evidence-linked trajectory, subject, bounds, mapping, uncertainty and review; reuse D27–D29 and V1. No universal detection/tracking, arbitrary source-video keyframes, native return, working UI or visual approval certified. D05 preview remains catalog detail. Reference: docs/adaptive-and-reactive-visual-capabilities.md",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=7",
@@ -4291,7 +4291,7 @@
       "parent": "tool-family-visual",
       "title": "Audio Visualizer",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "media-reference",
@@ -4299,7 +4299,7 @@
         "audio-processing",
         "visual-production"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Joint documentary design scope consolidated: Music and Speaker modes, protected exact audio/attributed evidence, optional reusable visual response configuration; reuse D23/D26, D27–D29, V1 and D13. FFT/spectrum, automatic attribution, universal reactive render and standalone/contextual UI not certified. Audio Separation optional; no separate A1 phase or visual approval. D05 preview remains catalog detail. Reference: docs/adaptive-and-reactive-visual-capabilities.md",
       "preview": {
         "designId": "AV-004-D05",
         "query": "tool=19",
