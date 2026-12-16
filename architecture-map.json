@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.34",
+  "version": "1.35",
   "updated": "2026-12-16",
-  "sourceCommit": "86d375b0e742fc3828193178f066979cea4ebba9",
+  "sourceCommit": "afee32bfaa2fe4d9434e8f3a6e1cfc026e6dcbe6",
   "currentNode": "stage-visual-concept",
   "rootIds": [
     "home",
@@ -2007,7 +2007,7 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "C2 v0.1 contextual review annex using C1 selector, mode=thematic. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=thematic",
+      "scope": "C2 v0.2 consolidated technical review annex using C1 selector, mode=thematic. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Visual approval pending. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=thematic",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2049,7 +2049,7 @@
         "asset-catalog",
         "media-reference"
       ],
-      "scope": "C2 v0.1 contextual review annex using C1 selector, mode=thematic&view=selection. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=thematic&view=selection",
+      "scope": "C2 v0.2 consolidated technical review annex using C1 selector, mode=thematic&view=selection. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Visual approval pending. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=thematic&view=selection",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2381,7 +2381,7 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "C2 v0.1 contextual review annex using C1 selector, mode=showcase. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=showcase",
+      "scope": "C2 v0.2 consolidated technical review annex using C1 selector, mode=showcase. Logical planning/selection and route-specific return only; no composer, timing, production or persistent integration. Visual approval pending. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=showcase",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
