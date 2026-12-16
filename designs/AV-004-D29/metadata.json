@@ -1,0 +1,15 @@
+{
+  "id": "AV-004-D29",
+  "parent": "AV-004",
+  "title": "Layout Composer — Shared Multi-source Composition",
+  "category": "Architecture",
+  "subcategory": "Tool Workspace",
+  "version": "0.1",
+  "status": "in-review",
+  "path": "designs/AV-004-D29/",
+  "prototype": "prototype.html",
+  "specification": "specification.md",
+  "preview": null,
+  "updated": "2026-12-16",
+  "description": "Shared D27/D28 canvas and layers · multiple source roles, Solo/Split regions, independent framing, explicit time correspondence, protected audio and contextual return."
+}

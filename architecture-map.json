@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.22",
+  "version": "1.23",
   "updated": "2026-12-16",
-  "sourceCommit": "9786362d55167798891cff6787c7aac520a433c8",
-  "currentNode": "tool-reframe-content",
+  "sourceCommit": "b8b4fe31b53d73f9bb8e776f99659ff2c67a17ab",
+  "currentNode": "tool-layout-composer",
   "rootIds": [
     "home",
     "projects",
@@ -3666,48 +3666,97 @@
       "parent": "tool-family-layout",
       "title": "Layout Composer",
       "kind": "tool workspace",
-      "status": "pending",
+      "status": "catalog",
       "requires": [
-        "resource-access",
-        "media-reference",
-        "jobs",
         "visual-production",
+        "media-reference",
+        "resource-access",
+        "asset-catalog",
+        "brand-context",
+        "project-records",
+        "workflow-config",
+        "editorial",
+        "audio-processing",
+        "media-processing",
+        "jobs",
+        "review-gates",
         "resolve-context"
       ],
-      "scope": "Standalone/contextual workspace pending. Existing catalog detail is approved; it is not the full workspace.",
+      "scope": "Shared D27/D28 composition plus multiple source roles, per-source regions/framing, Solo/Split presets, candidate time correspondence and independent audio intent. Split3 and Screen Share automation not certified; D11/D13 context return. Fictional preview.",
       "preview": {
-        "designId": "AV-004-D05",
-        "query": "tool=6",
-        "entry": "Open existing tool catalog detail",
-        "scope": "Catalog detail only"
+        "designId": "AV-004-D29",
+        "query": "mode=tool",
+        "entry": "Open Layout Composer",
+        "scope": "Published interior, in review"
       },
       "dependencyRequirements": [
         {
-          "capabilityId": "resource-access",
-          "kind": "conditional",
-          "scope": "When selecting, reading, materializing, writing or delivering actual media/resources; enforce effective permissions for that action."
+          "capabilityId": "visual-production",
+          "kind": "required",
+          "scope": "Shared D27/D28 composition, source regions and per-source framing."
         },
         {
           "capabilityId": "media-reference",
           "kind": "conditional",
-          "scope": "When a resource, source revision, master or output reference is needed; blank setup or unrelated work does not require all media online."
+          "scope": "Exact source/resource identities, versions and timebase where used."
+        },
+        {
+          "capabilityId": "resource-access",
+          "kind": "conditional",
+          "scope": "Actual source access, preview or output only."
+        },
+        {
+          "capabilityId": "asset-catalog",
+          "kind": "optional",
+          "scope": "Reuse presets and versioned neutral frame overlays."
+        },
+        {
+          "capabilityId": "brand-context",
+          "kind": "conditional",
+          "scope": "Applicable protected brand references."
+        },
+        {
+          "capabilityId": "project-records",
+          "kind": "conditional",
+          "scope": "Pinned contextual project/piece/revision or explicit target."
+        },
+        {
+          "capabilityId": "workflow-config",
+          "kind": "conditional",
+          "scope": "Contextual modality constraints and return."
+        },
+        {
+          "capabilityId": "editorial",
+          "kind": "conditional",
+          "scope": "Verified temporal correspondence and interval scope when needed."
+        },
+        {
+          "capabilityId": "audio-processing",
+          "kind": "conditional",
+          "scope": "Protected dialogue/master and explicit audio policy, not automatic mix."
+        },
+        {
+          "capabilityId": "media-processing",
+          "kind": "conditional",
+          "scope": "Actual compatible preview only."
         },
         {
           "capabilityId": "jobs",
           "kind": "conditional",
-          "scope": "When an operation runs as an asynchronous job, transfer or tracked execution; browsing and simple edits are not blocked."
+          "scope": "Actual tracked execution/recovery only."
         },
         {
-          "capabilityId": "visual-production",
-          "kind": "required",
-          "scope": "Core to Layout Composer's stated function; apply to the particular operation, not a global execution gate."
+          "capabilityId": "review-gates",
+          "kind": "conditional",
+          "scope": "Applicable exact review and downstream gates."
         },
         {
           "capabilityId": "resolve-context",
           "kind": "conditional",
-          "scope": "When native Resolve editing, transfer, playback, review or reconciliation is used; not for unrelated standalone or conceptual work."
+          "scope": "Actual authorized native transfer/readback only."
         }
-      ]
+      ],
+      "designId": "AV-004-D29"
     },
     {
       "id": "tool-auto-reframe",
@@ -4033,7 +4082,7 @@
         "review-gates",
         "resolve-context"
       ],
-      "scope": "Shared D27 composition plus primary source framing, complementary content, four presets, intervals/audio and D13 contextual treatment return. Standalone conceptual entry; actual insert coverage scoped. Fictional preview; no native placement.",
+      "scope": "Shared D27 composition, scoped ReframeContent/insert/Fusion/D13 contracts; independent window/inner framing/dimmer, Full Card, protected audio, exact review and return. Technical contrast consolidated. Fictional preview.",
       "preview": {
         "designId": "AV-004-D28",
         "query": "mode=tool",
@@ -6816,7 +6865,7 @@
           "tool-graphics-static-motion",
           "stage-visual-edit"
         ],
-        "rule": "Shared composition/framing/render primitives; layout places sources, ratio adapts framing, auto reframe tracks subjects, reframe+content adds composition, graphics creates reusable graphics; stage coordinates treatments. D27 defines common canvas, regions/geometry, layered editable elements/resources, parametric timing, presets and exact preview/review/return. Reframe adds primary source framing and complementary content; Layout adds multiple source roles/regions and synchronization. Existing renderer-specific coverage only; no duplicate compositor or completed downstream interior. D28 reuses D27 composition controls and D13 treatment contracts; adds source region versus internal framing, content presets, interval/audio and contextual return. Layout Composer still pending; no new compositor or native placement claim."
+        "rule": "Shared composition/framing/render primitives; layout places sources, ratio adapts framing, auto reframe tracks subjects, reframe+content adds composition, graphics creates reusable graphics; stage coordinates treatments. D27 defines common canvas, regions/geometry, layered editable elements/resources, parametric timing, presets and exact preview/review/return. Reframe adds primary source framing and complementary content; Layout adds multiple source roles/regions and synchronization. Existing renderer-specific coverage only; no duplicate compositor or completed downstream interior. D28 reuses D27 composition controls and D13 treatment contracts; adds source region versus internal framing, content presets, interval/audio and contextual return. Layout Composer still pending; no new compositor or native placement claim. D29 reuses D27/D28 canvas and inspector, extends source roles/regions/inner framing/time correspondence/audio intent and D11/D13 return; Split 3 and Screen Share automation not certified. No duplicate compositor or new stage."
       },
       {
         "nodes": [
