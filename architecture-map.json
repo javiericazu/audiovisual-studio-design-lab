@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.36",
+  "version": "1.37",
   "updated": "2026-12-16",
-  "sourceCommit": "0ee505eb8781aae9868a9c8f2b24f7c4a4cf4686",
+  "sourceCommit": "59afd889cd611517db7248858b2fd4ac17302a1f",
   "currentNode": "stage-creative-development",
   "rootIds": [
     "home",
@@ -2182,7 +2182,7 @@
         "audio-processing",
         "media-reference"
       ],
-      "scope": "H1 v0.1 contextual review annex of D06, reusing C1/C2 with optional D24 references and D26 protected master. Local creative decisions and logical D25 needs/return only; not integrated or approved. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=hybrid&example=1",
+      "scope": "H1 v0.2 contextual review annex of D06, reusing C1/C2, exact fixed usages, optional D24 references and D26 protected master. Local creative decisions, coverage, fixed-plan history and logical D25 return only; browser/visual review and integration pending. Direct annex: designs/AV-004-D06/c1-visual-library.html?mode=hybrid&example=1&v=0.2",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
@@ -2196,13 +2196,13 @@
         },
         {
           "capabilityId": "editorial",
-          "kind": "required",
-          "scope": "Core to Creative Development's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "When using narrative planning or a compatible editorial context; Hybrid concept and selection do not require a narrative storyboard."
         },
         {
           "capabilityId": "visual-production",
-          "kind": "required",
-          "scope": "Core to Creative Development's stated function; apply to the particular operation, not a global execution gate."
+          "kind": "conditional",
+          "scope": "When preparing or returning resource requirements to Visual Production; existing-resource planning does not require generation."
         },
         {
           "capabilityId": "audio-processing",
