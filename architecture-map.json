@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.38",
+  "version": "1.39",
   "updated": "2026-12-16",
-  "sourceCommit": "cb452172bc81aed0997ab8e196f97efaa77ca39d",
+  "sourceCommit": "79e5747c49506e0d3ef470dfd38cd974614ee408",
   "currentNode": "stage-lyrics-synchronization",
   "rootIds": [
     "home",
@@ -2092,7 +2092,7 @@
         "visual-production",
         "media-reference"
       ],
-      "scope": "L1 v0.1 contextual annex of D30, referencing D26/D23. Lyric-first fictional local review, repeated occurrences, uncertainty, corrections, history and logical Visual Composition return. Agent First, Human Friendly. No actual singing alignment, playback, persistence or integration; visual review pending. Direct annex: designs/AV-004-D30/l1-lyrics-synchronization.html",
+      "scope": "L1 v0.1 contextual annex of D30, referencing D26/D23. Lyric-first fictional local review, repeated occurrences, uncertainty, corrections, history and logical Visual Composition return. Agent First, Human Friendly. No actual singing alignment, playback, persistence or integration; human lyric-review interface visually approved by Javier 2026-12-16 (simulation only; full functional/integration scope not approved). Direct annex: designs/AV-004-D30/l1-lyrics-synchronization.html",
       "dependencyRequirements": [
         {
           "capabilityId": "project-records",
