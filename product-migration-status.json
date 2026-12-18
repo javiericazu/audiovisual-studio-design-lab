@@ -7,7 +7,7 @@
   "nodes": {
     "home": {
       "status": "verified",
-      "note": "Development build and focused browser/MCP acceptance passed for persisted project state, filters and last workspace. Managed image and Production promotion pending."
+      "note": "Scoped Development acceptance passed; exact OCI image built, managed slot acceptance and Production promotion pending."
     },
     "data": {
       "status": "partial",
@@ -38,8 +38,8 @@
       "note": "Development fixture with two sources, three regions and explicit audio passed; contextual presets and synchronization pending."
     },
     "project-overview": {
-      "status": "working",
-      "note": "Last workspace recovery implemented; exact piece/revision identity and pinned workflow continuation in progress."
+      "status": "verified",
+      "note": "Scoped browser and MCP acceptance passed for independent pieces, immutable revisions, pinned workflow and exact Continue target. Downstream receipt binding pending."
     },
     "recent-projects": {
       "status": "partial",
@@ -51,7 +51,7 @@
     },
     "projects": {
       "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+      "note": "Shared Home/Projects entry resolver implemented and tested within scoped continuity acceptance."
     },
     "new-project": {
       "status": "partial",
