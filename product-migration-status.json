@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "architectureVersion": "1.49",
-  "currentNode": "formats",
+  "currentNode": "stage-multicam-edit",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -30,8 +30,8 @@
       "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "formats": {
-      "status": "working",
-      "note": "Top-level format support verified; seven production routes and four music approaches now under review."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "new-project": {
       "status": "verified",
@@ -182,12 +182,12 @@
       "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "project-sources": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "stage-multicam-edit": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Exact piece revision camera/audio roles and existing synchronization preflight in progress."
     },
     "stage-content-analysis": {
       "status": "partial",
@@ -262,32 +262,32 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "format-multicam": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-summary": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-editorial": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-audio": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-music": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-featured": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-showcase": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "tool-script-and-narrative": {
       "status": "partial",
@@ -422,20 +422,20 @@
       "note": "Exact implementation coverage not yet assessed."
     },
     "format-music-cinematic": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-music-thematic": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-music-lyric": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "format-music-hybrid": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "tool-content-research": {
       "status": "unassessed",
