@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "architectureVersion": "1.49",
-  "currentNode": "libraries",
+  "currentNode": "guide",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -26,8 +26,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "libraries": {
-      "status": "working",
-      "note": "Scoped top-level Development verification reported; shared resource and library continuity now in progress."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "formats": {
       "status": "verified",
@@ -174,8 +174,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "guide": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Studio Guide and shared navigation migration in progress."
     },
     "format-builder": {
       "status": "partial",
@@ -334,32 +334,32 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "library-brand": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "library-visual": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "library-graphics": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "library-sound": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "library-skills": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "visual-browse": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "sound-browse": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "data-jobs": {
       "status": "partial",
@@ -390,8 +390,8 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "persistent-refs": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "user-guide": {
       "status": "partial",
@@ -466,8 +466,8 @@
       "note": "Exact implementation coverage not yet assessed."
     },
     "workflow-presets": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "partial",
+      "note": "Baseline reference support; editable versioned presets pending."
     },
     "living-collections": {
       "status": "unassessed",
