@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "architectureVersion": "1.49",
-  "currentNode": "stage-multicam-edit",
+  "currentNode": "stage-content-analysis",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -186,12 +186,12 @@
       "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "stage-multicam-edit": {
-      "status": "working",
-      "note": "Exact piece revision camera/audio roles and existing synchronization preflight in progress."
+      "status": "verified",
+      "note": "Scoped browser/MCP and adapter fixture verification of exact revision entry, source roles and framing. Native Resolve acceptance pending."
     },
     "stage-content-analysis": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Editorial and content analysis continuity in progress."
     },
     "stage-rough-cut": {
       "status": "partial",
@@ -250,12 +250,12 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "stage-multicam-edit-source-roles-and-synchronization": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped browser/MCP and adapter fixture verification of exact revision entry, source roles and framing. Native Resolve acceptance pending."
     },
     "stage-multicam-edit-layout-and-framing": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped browser/MCP and adapter fixture verification of exact revision entry, source roles and framing. Native Resolve acceptance pending."
     },
     "stage-multicam-edit-01-interview-ok": {
       "status": "partial",
