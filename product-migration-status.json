@@ -2,28 +2,148 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "architectureVersion": "1.49",
-  "currentNode": "project-overview",
+  "currentNode": "libraries",
   "defaultStatus": "unassessed",
   "nodes": {
+    "data": {
+      "status": "partial",
+      "note": "Operations Center active in Production; full branch coverage incomplete."
+    },
+    "data-files": {
+      "status": "partial",
+      "note": "Active Production scope; trash/restore and cross-volume recovery tests pending."
+    },
     "home": {
       "status": "verified",
       "note": "Scoped Development acceptance passed; exact OCI image built, managed slot acceptance and Production promotion pending."
     },
-    "data": {
-      "status": "partial",
-      "note": "Operations Center active; full scope acceptance remains incomplete."
-    },
-    "data-agents": {
-      "status": "production",
-      "note": "Agent Control and scoped authorization operations are active and verified within the delivered scope."
-    },
-    "data-files": {
-      "status": "partial",
-      "note": "File Manager available; native trash/restore and cross-volume recovery checks remain pending."
+    "projects": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "tools": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "libraries": {
+      "status": "working",
+      "note": "Scoped top-level Development verification reported; shared resource and library continuity now in progress."
+    },
+    "formats": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "new-project": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "default-workflow": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "recent-projects": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "project-overview": {
+      "status": "verified",
+      "note": "Scoped browser and MCP acceptance passed for independent pieces, immutable revisions, pinned workflow and exact Continue target. Downstream receipt binding pending."
+    },
+    "overview-videos": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "overview-new-video": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "overview-shared": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "overview-deliveries": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "project-start": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "project-workflow": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "production-workspaces": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-visual-edit": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-sound-design": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-delivery": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-summary-storyboard": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-storyboard": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-final-assembly": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-storyboard-reviewed-storyboard": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-storyboard-reviewed-transcript": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-visual-edit-treatments-and-previews": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-sound-design-sound-timeline-and-review": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-delivery-master-and-qa": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-delivery-subtitles-en-es": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "stage-delivery-destinations-and-receipts": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "tool-family-content": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "tool-family-layout": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "tool-layout-composer": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "tool-family-visual": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "tool-graphics-static-motion": {
       "status": "verified",
@@ -33,57 +153,329 @@
       "status": "verified",
       "note": "Development HTTP/MCP and decoded video/audio acceptance passed. Creative review and product acceptance pending."
     },
-    "tool-layout-composer": {
-      "status": "partial",
-      "note": "Development fixture with two sources, three regions and explicit audio passed; contextual presets and synchronization pending."
-    },
-    "project-overview": {
-      "status": "verified",
-      "note": "Scoped browser and MCP acceptance passed for independent pieces, immutable revisions, pinned workflow and exact Continue target. Downstream receipt binding pending."
-    },
-    "recent-projects": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
-    },
-    "formats": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
-    },
-    "projects": {
-      "status": "partial",
-      "note": "Shared Home/Projects entry resolver implemented and tested within scoped continuity acceptance."
-    },
-    "new-project": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
-    },
-    "library-templates": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
-    },
-    "tool-family-content": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
-    },
-    "tool-family-layout": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
-    },
-    "tool-family-visual": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
-    },
     "tool-family-audio": {
-      "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "tool-audio-replace-and-sync": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "tool-family-media": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "tool-media-converter": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "library-templates": {
+      "status": "verified",
+      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+    },
+    "guide": {
       "status": "partial",
-      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "format-builder": {
       "status": "partial",
       "note": "Metadata registration on existing workspace implemented; versioned workflow scope pending."
+    },
+    "project-sources": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-multicam-edit": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-content-analysis": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-rough-cut": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-audio-and-content-analysis": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-visual-storyboard": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-visual-production": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-music-analysis": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-narrative-storyboard": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-lyrics-synchronization": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-visual-composition": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-creative-development": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-presentation-and-branding": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-storyboard-original-sources": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-storyboard-ai-storyboard-draft": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-storyboard-rough-cut-resolve-review": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-storyboard-editorial-lock": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-multicam-edit-source-roles-and-synchronization": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-multicam-edit-layout-and-framing": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-multicam-edit-01-interview-ok": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "format-multicam": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "format-summary": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "format-editorial": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "format-audio": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "format-music": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "format-featured": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "format-showcase": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-script-and-narrative": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-cut-editor": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-visual-storyboard": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-multicam-editor": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-generate-b-roll": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-music-visual-composer": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-sound-design": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-music-analyzer": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-audio-separation": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-subtitles": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "tool-delivery-manager": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "library-brand": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "library-visual": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "library-graphics": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "library-sound": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "library-skills": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "visual-browse": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "sound-browse": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "data-jobs": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "data-integrations": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "data-engines": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "data-agents": {
+      "status": "production",
+      "note": "Agent Control active and verified in delivered scope; broader capability coverage remains separate."
+    },
+    "data-system": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "storage-locations": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "resource-selector": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "persistent-refs": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "user-guide": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "my-project": {
+      "status": "partial",
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+    },
+    "stage-hook-studio": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "stage-visual-concept": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "stage-visual-collections": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "stage-visual-collection": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "stage-hook-studio-hook-alternatives-and-resolve-review": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "format-music-cinematic": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "format-music-thematic": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "format-music-lyric": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "format-music-hybrid": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "tool-content-research": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "tool-hook-studio": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "tool-aspect-ratio-adapter": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "tool-auto-reframe": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "tool-image-sequence-composer": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "tool-audio-visualizer": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "tool-video-patcher": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "workflow-presets": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "living-collections": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
+    },
+    "initial-library-consolidation": {
+      "status": "unassessed",
+      "note": "Exact implementation coverage not yet assessed."
     }
   }
 }
