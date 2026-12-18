@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "architectureVersion": "1.49",
-  "currentNode": "stage-content-analysis",
+  "currentNode": "data",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -190,12 +190,12 @@
       "note": "Scoped browser/MCP and adapter fixture verification of exact revision entry, source roles and framing. Native Resolve acceptance pending."
     },
     "stage-content-analysis": {
-      "status": "working",
-      "note": "Editorial and content analysis continuity in progress."
+      "status": "verified",
+      "note": "Scoped Development editorial continuity and synthetic preflight verified; native transfer, listening and current Lock acceptance pending."
     },
     "stage-rough-cut": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development editorial continuity and synthetic preflight verified; native transfer, listening and current Lock acceptance pending."
     },
     "stage-audio-and-content-analysis": {
       "status": "partial",
@@ -238,16 +238,16 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "stage-storyboard-ai-storyboard-draft": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development editorial continuity and synthetic preflight verified; native transfer, listening and current Lock acceptance pending."
     },
     "stage-storyboard-rough-cut-resolve-review": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development editorial continuity and synthetic preflight verified; native transfer, listening and current Lock acceptance pending."
     },
     "stage-storyboard-editorial-lock": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development editorial continuity and synthetic preflight verified; native transfer, listening and current Lock acceptance pending."
     },
     "stage-multicam-edit-source-roles-and-synchronization": {
       "status": "verified",
