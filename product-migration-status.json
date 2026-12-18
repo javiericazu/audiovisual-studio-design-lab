@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-18",
+  "architectureVersion": "1.49",
+  "currentNode": "tool-graphics-static-motion",
+  "defaultStatus": "unassessed",
+  "nodes": {
+    "home": {
+      "status": "unassessed",
+      "note": "Existing screen; migration to the target design has not yet been assessed."
+    },
+    "data": {
+      "status": "partial",
+      "note": "Operations Center active; full scope acceptance remains incomplete."
+    },
+    "data-agents": {
+      "status": "production",
+      "note": "Agent Control and scoped authorization operations are active and verified within the delivered scope."
+    },
+    "data-files": {
+      "status": "partial",
+      "note": "File Manager available; native trash/restore and cross-volume recovery checks remain pending."
+    },
+    "tools": {
+      "status": "partial",
+      "note": "Selected tool workspaces are being migrated; full catalog coverage not yet assessed."
+    },
+    "tool-graphics-static-motion": {
+      "status": "working",
+      "note": "Migration and regression checks in progress."
+    },
+    "tool-reframe-content": {
+      "status": "working",
+      "note": "Migration and audiovisual acceptance in progress."
+    }
+  }
+}

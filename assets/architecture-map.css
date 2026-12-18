@@ -2,3 +2,5 @@
 .map-route-alias{background:var(--node-bg);border-color:var(--node-border);color:var(--text);display:grid;gap:2px}.map-route-alias small{font-size:11px;color:var(--node-ink)}
 
 .map-dep-heading{font-size:14px;font-weight:600;margin:18px 0 4px;color:var(--text)}.map-cap .map-dep-scope{color:var(--text);line-height:1.45;margin:6px 0 8px}
+
+.map-tabs{display:flex;gap:8px;margin:18px 0 0}.map-tabs button{padding:10px 18px;border:1px solid #485365;border-radius:8px;background:#1f2431;color:#f1f3f7}.map-tabs button[aria-pressed=true]{border-color:#ebcf59;color:#ebcf59;background:#303a4b}.unassessed,.queued{--node-bg:#252d39;--node-border:#667386;--node-ink:#b5c0d0}.working{--node-bg:#54451e;--node-border:#d9b84d;--node-ink:#f3d87c}.partial,.implemented{--node-bg:#503221;--node-border:#b7774f;--node-ink:#f1b08a}.verified,.production{--node-bg:#244b39;--node-border:#65a780;--node-ink:#a5e0bb}.production{--node-border:#85ceaa}.blocked{--node-bg:#502b30;--node-border:#e58a84;--node-ink:#ffc1ba}
