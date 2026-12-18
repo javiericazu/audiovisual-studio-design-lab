@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "architectureVersion": "1.49",
-  "currentNode": "home",
+  "currentNode": "project-overview",
   "defaultStatus": "unassessed",
   "nodes": {
     "home": {
-      "status": "working",
-      "note": "Top-level architecture and Home migration in progress."
+      "status": "verified",
+      "note": "Development build and focused browser/MCP acceptance passed for persisted project state, filters and last workspace. Managed image and Production promotion pending."
     },
     "data": {
       "status": "partial",
@@ -23,7 +23,7 @@
     },
     "tools": {
       "status": "partial",
-      "note": "Selected tool entries connected to existing services; complete catalog coverage pending."
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
     },
     "tool-graphics-static-motion": {
       "status": "verified",
@@ -38,8 +38,52 @@
       "note": "Development fixture with two sources, three regions and explicit audio passed; contextual presets and synchronization pending."
     },
     "project-overview": {
+      "status": "working",
+      "note": "Last workspace recovery implemented; exact piece/revision identity and pinned workflow continuation in progress."
+    },
+    "recent-projects": {
       "status": "partial",
-      "note": "Last valid project surface recovery implemented in UI and MCP; piece/revision continuity pending."
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "formats": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "projects": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "new-project": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "library-templates": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "tool-family-content": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "tool-family-layout": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "tool-family-visual": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "tool-family-audio": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "tool-family-media": {
+      "status": "partial",
+      "note": "Top-level candidate includes scoped implementation; full node acceptance pending."
+    },
+    "format-builder": {
+      "status": "partial",
+      "note": "Metadata registration on existing workspace implemented; versioned workflow scope pending."
     }
   }
 }
