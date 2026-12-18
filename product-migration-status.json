@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "architectureVersion": "1.49",
-  "currentNode": "guide",
+  "currentNode": "formats",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -30,8 +30,8 @@
       "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "formats": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "Top-level format support verified; seven production routes and four music approaches now under review."
     },
     "new-project": {
       "status": "verified",
@@ -174,12 +174,12 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "guide": {
-      "status": "working",
-      "note": "Studio Guide and shared navigation migration in progress."
+      "status": "verified",
+      "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "format-builder": {
-      "status": "partial",
-      "note": "Metadata registration on existing workspace implemented; versioned workflow scope pending."
+      "status": "verified",
+      "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "project-sources": {
       "status": "partial",
@@ -394,12 +394,12 @@
       "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "user-guide": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "my-project": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "stage-hook-studio": {
       "status": "unassessed",
@@ -466,8 +466,8 @@
       "note": "Exact implementation coverage not yet assessed."
     },
     "workflow-presets": {
-      "status": "partial",
-      "note": "Baseline reference support; editable versioned presets pending."
+      "status": "verified",
+      "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "living-collections": {
       "status": "unassessed",
