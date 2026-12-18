@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "updated": "2026-12-18",
   "architectureVersion": "1.49",
-  "currentNode": "tool-graphics-static-motion",
+  "currentNode": "home",
   "defaultStatus": "unassessed",
   "nodes": {
     "home": {
-      "status": "unassessed",
-      "note": "Existing screen; migration to the target design has not yet been assessed."
+      "status": "working",
+      "note": "Top-level architecture and Home migration in progress."
     },
     "data": {
       "status": "partial",
@@ -23,15 +23,23 @@
     },
     "tools": {
       "status": "partial",
-      "note": "Selected tool workspaces are being migrated; full catalog coverage not yet assessed."
+      "note": "Selected tool entries connected to existing services; complete catalog coverage pending."
     },
     "tool-graphics-static-motion": {
-      "status": "working",
-      "note": "Migration and regression checks in progress."
+      "status": "verified",
+      "note": "Development render acceptance passed for recovered exact render: decoded alpha, six frames, no audio. Creative review and product acceptance pending."
     },
     "tool-reframe-content": {
-      "status": "working",
-      "note": "Migration and audiovisual acceptance in progress."
+      "status": "verified",
+      "note": "Development HTTP/MCP and decoded video/audio acceptance passed. Creative review and product acceptance pending."
+    },
+    "tool-layout-composer": {
+      "status": "partial",
+      "note": "Development fixture with two sources, three regions and explicit audio passed; contextual presets and synchronization pending."
+    },
+    "project-overview": {
+      "status": "partial",
+      "note": "Last valid project surface recovery implemented in UI and MCP; piece/revision continuity pending."
     }
   }
 }
