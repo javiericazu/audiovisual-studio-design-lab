@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "title": "Audiovisual Studio · Architecture Map",
-  "version": "1.48",
-  "updated": "2026-12-16",
+  "version": "1.49",
+  "updated": "2026-12-18",
   "sourceCommit": "9ddccfeeb958e19a953f2975daf56affde75f049",
   "currentNode": "initial-library-consolidation",
   "rootIds": [
@@ -273,19 +273,19 @@
       "parent": null,
       "title": "Data",
       "kind": "screen",
-      "status": "catalog",
+      "status": "in-progress",
       "requires": [
         "resource-access",
         "engine-registry",
         "jobs"
       ],
       "designId": "AV-004-D07",
-      "scope": "Approved Data Operations Center overview.",
+      "scope": "Approved Data Operations Center overview. v0.5 scoped Operations Center / agent authorization preview; rendered review and runtime acceptance pending.",
       "preview": {
         "designId": "AV-004-D07",
         "query": "",
         "entry": "Open design",
-        "scope": "Published design"
+        "scope": "Approved Data Operations Center overview. v0.5 scoped Operations Center / agent authorization preview; rendered review and runtime acceptance pending."
       },
       "dependencyRequirements": [
         {
@@ -5323,12 +5323,12 @@
         "engine-registry"
       ],
       "designId": "AV-004-D07",
-      "scope": "Approved overview/initial detail; deeper interactions only as required.",
+      "scope": "Approved overview/initial detail; deeper interactions only as required. v0.5 scoped Operations Center / agent authorization preview; rendered review and runtime acceptance pending.",
       "preview": {
         "designId": "AV-004-D07",
         "query": "area=agents",
         "entry": "Open Agent Control",
-        "scope": "Approved overview/initial detail; deeper interactions only as required."
+        "scope": "Approved overview/initial detail; deeper interactions only as required. v0.5 scoped Operations Center / agent authorization preview; rendered review and runtime acceptance pending."
       },
       "dependencyRequirements": [
         {
