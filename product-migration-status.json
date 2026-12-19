@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "data",
+  "currentNode": "tool-audio-separation",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -198,36 +198,36 @@
       "note": "Scoped Development editorial continuity and synthetic preflight verified; native transfer, listening and current Lock acceptance pending."
     },
     "stage-audio-and-content-analysis": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-visual-storyboard": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-visual-production": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-music-analysis": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-narrative-storyboard": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-lyrics-synchronization": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-visual-composition": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-creative-development": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-presentation-and-branding": {
       "status": "partial",
@@ -322,16 +322,16 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-audio-separation": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Current implementation in progress; no new acceptance yet."
     },
     "tool-subtitles": {
       "status": "partial",
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-delivery-manager": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "library-brand": {
       "status": "verified",
@@ -406,16 +406,16 @@
       "note": "Exact implementation coverage not yet assessed."
     },
     "stage-visual-concept": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-visual-collections": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-visual-collection": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-hook-studio-hook-alternatives-and-resolve-review": {
       "status": "unassessed",
@@ -446,32 +446,32 @@
       "note": "Exact implementation coverage not yet assessed."
     },
     "tool-aspect-ratio-adapter": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "tool-auto-reframe": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Development: explicit subject marks, fixed/variable preview; automatic detection and native placement pending."
     },
     "tool-image-sequence-composer": {
       "status": "unassessed",
       "note": "Exact implementation coverage not yet assessed."
     },
     "tool-audio-visualizer": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Development: measured RMS/peak, exact clock, Music/Speaker synthetic verification; automatic attribution not verified."
     },
     "tool-video-patcher": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "workflow-presets": {
       "status": "verified",
       "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "living-collections": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "initial-library-consolidation": {
       "status": "unassessed",
