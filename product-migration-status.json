@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "overview-new-video",
+  "currentNode": "stage-summary-storyboard",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -54,8 +54,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "overview-new-video": {
-      "status": "working",
-      "note": "Derived piece from exact source revision in progress; existing creation coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: derived pieces from exact historical revision, independent master/EN/ES references, revalidation and recovery; original approvals remain with source."
     },
     "overview-shared": {
       "status": "verified",
@@ -90,8 +90,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-summary-storyboard": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "Video Summary selected master and subtitle clock continuity in progress."
     },
     "stage-storyboard": {
       "status": "verified",
