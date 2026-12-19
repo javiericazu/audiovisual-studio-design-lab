@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-sound-design-sound-timeline-and-review",
+  "currentNode": "stage-final-assembly",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -98,8 +98,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-final-assembly": {
-      "status": "verified",
-      "note": "Scoped D15 Development: exact D13 picture and approved full D14 mix, separate D20 dialogue, decoded QA and recovery. Native correspondence, human master acceptance and destination delivery pending."
+      "status": "working",
+      "note": "Summary D15 assembly and QA in progress; existing editorial evidence retained."
     },
     "stage-storyboard-reviewed-storyboard": {
       "status": "verified",
@@ -114,8 +114,8 @@
       "note": "Scoped D13 Development: Summary Hook local B-roll treatment, exact decoded protected audio and unchanged EN/ES cues, review/recovery; 30fps, native application pending. Earlier coverage retained."
     },
     "stage-sound-design-sound-timeline-and-review": {
-      "status": "working",
-      "note": "Summary D13 to D14 selected treatment continuity in progress; existing V4 evidence retained."
+      "status": "verified",
+      "note": "Scoped D14 Development: Summary exact D13 picture, protected Hook audio, EN/ES alignment, independent full mix approval and recovery; AAC priming corrected. Native pending."
     },
     "stage-delivery-master-and-qa": {
       "status": "verified",
