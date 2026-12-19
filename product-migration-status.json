@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "initial-library-consolidation",
+  "currentNode": "resource-selector",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -386,8 +386,8 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "resource-selector": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Shared authorized selection and relink across resource families in progress."
     },
     "persistent-refs": {
       "status": "verified",
@@ -474,8 +474,8 @@
       "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "initial-library-consolidation": {
-      "status": "working",
-      "note": "Authorized-root inventory and reversible library consolidation implementation in progress; no real asset moves."
+      "status": "verified",
+      "note": "Scoped Development: local authorized references, identity/digest comparison, review, reversible internal publication and withdrawal. Physical consolidation, cloud reconciliation and visual acceptance pending."
     }
   }
 }
