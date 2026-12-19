@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-storyboard-editorial-lock",
+  "currentNode": "stage-visual-edit-treatments-and-previews",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -110,8 +110,8 @@
       "note": "Scoped D20 Development verification: exact D19 version, edited WAV digest, source/record cues, seven operations, review and recovery. English PCM input; word alignment and native correspondence pending."
     },
     "stage-visual-edit-treatments-and-previews": {
-      "status": "verified",
-      "note": "Scoped Development verification: independent D25 selected result to D13 contextual draft, exact reviewed stream/interval, rights, protected Master Audio, recovery. Equal duration 30fps; native placement and IN/OUT acceptance pending."
+      "status": "working",
+      "note": "Existing contextual compositor and D25 handoff verified; D21 continuity and proxy preparation in progress."
     },
     "stage-sound-design-sound-timeline-and-review": {
       "status": "verified",
@@ -246,8 +246,8 @@
       "note": "D18 local preflight verified: exact decoded frames/samples, explicit gaps, destination collision checks, seven operations. Native review, destination permissions, Shot/Record Time pending."
     },
     "stage-storyboard-editorial-lock": {
-      "status": "working",
-      "note": "D21 integration with selected D19/D20 evidence in progress; existing lock coverage retained."
+      "status": "partial",
+      "note": "D21 local integration verified: exact D19/D20, WAV digest, report recovery, synthetic approval blocked. Native comparison, reconciliation and approval pending authorized evidence."
     },
     "stage-multicam-edit-source-roles-and-synchronization": {
       "status": "verified",
