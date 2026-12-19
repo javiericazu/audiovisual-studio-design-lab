@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-delivery-subtitles-en-es",
+  "currentNode": "overview-deliveries",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -62,8 +62,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "overview-deliveries": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "D09 exact delivery status and pinned revision resume in progress."
     },
     "project-start": {
       "status": "verified",
@@ -122,8 +122,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-delivery-subtitles-en-es": {
-      "status": "working",
-      "note": "Editorial D15 to D30/D07 continuity in progress; existing EN/ES delivery evidence retained."
+      "status": "verified",
+      "note": "Scoped editorial D15/D30/D07 Development verification: accepted synthetic master, independent EN/ES versions and digests, exact package recovery and stale revalidation. Actual destination delivery pending."
     },
     "stage-delivery-destinations-and-receipts": {
       "status": "verified",
