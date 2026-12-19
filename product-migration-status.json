@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-final-assembly",
+  "currentNode": "stage-delivery-subtitles-en-es",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -98,8 +98,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-final-assembly": {
-      "status": "working",
-      "note": "D15 exact D13/D14/D20 continuity in progress; existing assembly evidence retained."
+      "status": "verified",
+      "note": "Scoped D15 Development: exact D13 picture and approved full D14 mix, separate D20 dialogue, decoded QA and recovery. Native correspondence, human master acceptance and destination delivery pending."
     },
     "stage-storyboard-reviewed-storyboard": {
       "status": "verified",
@@ -122,8 +122,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-delivery-subtitles-en-es": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "Editorial D15 to D30/D07 continuity in progress; existing EN/ES delivery evidence retained."
     },
     "stage-delivery-destinations-and-receipts": {
       "status": "verified",
