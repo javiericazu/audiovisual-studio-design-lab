@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "architectureVersion": "1.49",
-  "currentNode": "stage-presentation-and-branding",
+  "currentNode": "data",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
       "status": "partial",
-      "note": "Operations Center active in Production; full branch coverage incomplete."
+      "note": "Six Data areas Chrome/MCP smoke verified in cumulative candidate; D07 v0.5 review and native/provider acceptance pending; v0.4 Production retained."
     },
     "data-files": {
       "status": "partial",
@@ -230,8 +230,8 @@
       "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-presentation-and-branding": {
-      "status": "working",
-      "note": "Residual local Graphics render verification and cumulative release candidate in progress; native acceptance pending."
+      "status": "partial",
+      "note": "Fresh Remotion H264 48f/24fps verified, D31 recovery and Layout evidence retained; human creative review, native materialization and master correspondence pending."
     },
     "stage-storyboard-original-sources": {
       "status": "verified",
