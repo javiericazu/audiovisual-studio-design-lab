@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "data-jobs",
+  "currentNode": "data-engines",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -362,16 +362,16 @@
       "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "data-jobs": {
-      "status": "working",
-      "note": "Shared job journal terminal states, ownership and cancellation in progress."
+      "status": "verified",
+      "note": "Scoped Development: shared journal, ownership, cancellation request vs confirmed terminal state, persistent receipts and recovery for transfers and compatible Whisper/FFmpeg jobs. Generation/Codex retain separate controls."
     },
     "data-integrations": {
       "status": "partial",
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "data-engines": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Installed versions, effective authorization and compatible engine operations in progress."
     },
     "data-agents": {
       "status": "production",
