@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-storyboard-original-sources",
+  "currentNode": "stage-storyboard-ai-storyboard-draft",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -234,12 +234,12 @@
       "note": "Development plan, versioned branding, Layout decoded and handoff verified; fresh Remotion render interrupted, retained synthetic Graphics fixture used. Native assembly/master acceptance pending."
     },
     "stage-storyboard-original-sources": {
-      "status": "working",
-      "note": "Caption Intake and original source continuity in progress."
+      "status": "verified",
+      "note": "Scoped D22 Development verification: exact VTT cues, source stream/digest, versioned passages, D16/D17 candidate handoff and recovery. Native correspondence and cross-storage relink pending."
     },
     "stage-storyboard-ai-storyboard-draft": {
-      "status": "verified",
-      "note": "Scoped Development editorial continuity and synthetic preflight verified; native transfer, listening and current Lock acceptance pending."
+      "status": "working",
+      "note": "D17 versioned authoring from selected D22 candidates in progress."
     },
     "stage-storyboard-rough-cut-resolve-review": {
       "status": "verified",
