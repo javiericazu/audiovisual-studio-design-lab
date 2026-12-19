@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-cut-editor",
+  "currentNode": "tool-hook-studio",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -294,8 +294,8 @@
       "note": "Scoped Development verification: standalone scripts, versioned drafts, pinned extracts, review and selection, 15 typed operations. D16/D17 textual proposal only; timed editing and voice attribution pending."
     },
     "tool-cut-editor": {
-      "status": "working",
-      "note": "Standalone implementation in progress; existing editorial coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: 20 shared operations, exact source frame/sample boundaries, versioned alternatives, review and recovery. Native timeline and master equivalence pending."
     },
     "tool-visual-storyboard": {
       "status": "partial",
@@ -442,8 +442,8 @@
       "note": "Scoped Development verification: 15 shared operations, versioned research packages, pinned extracts, provenance, review and recovery. External search, OCR and timed cuts outside scope."
     },
     "tool-hook-studio": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "working",
+      "note": "Implementation in progress."
     },
     "tool-aspect-ratio-adapter": {
       "status": "verified",
