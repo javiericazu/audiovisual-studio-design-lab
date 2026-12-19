@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "overview-new-video",
+  "currentNode": "initial-library-consolidation",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -54,8 +54,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "overview-new-video": {
-      "status": "working",
-      "note": "Summary master derived piece continuity in progress; existing editorial derivation evidence retained."
+      "status": "verified",
+      "note": "Scoped D09/D10 Development: accepted Summary master and independent EN/ES references, source provenance and approvals, recovery; new piece native acceptance pending."
     },
     "overview-shared": {
       "status": "verified",
@@ -474,8 +474,8 @@
       "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "initial-library-consolidation": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "working",
+      "note": "Authorized-root inventory and reversible library consolidation implementation in progress; no real asset moves."
     }
   }
 }
