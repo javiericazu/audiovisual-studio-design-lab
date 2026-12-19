@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "data-agents",
+  "currentNode": "stage-presentation-and-branding",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -230,8 +230,8 @@
       "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-presentation-and-branding": {
-      "status": "partial",
-      "note": "Development plan, versioned branding, Layout decoded and handoff verified; fresh Remotion render interrupted, retained synthetic Graphics fixture used. Native assembly/master acceptance pending."
+      "status": "working",
+      "note": "Residual local Graphics render verification and cumulative release candidate in progress; native acceptance pending."
     },
     "stage-storyboard-original-sources": {
       "status": "verified",
@@ -374,8 +374,8 @@
       "note": "Scoped Development: six typed operations across 16 engines/services, installed versions, availability and authority distinct. FFmpeg/FFprobe observed; Whisper models simulated, provider/native checks pending."
     },
     "data-agents": {
-      "status": "working",
-      "note": "Agent identity, observed state and authorization receipts in progress."
+      "status": "verified",
+      "note": "Scoped Development: authenticated identity, observed state, effective authority and exact receipts; three typed operations, recovery and account isolation. Native runtime and Neo activation verification separate."
     },
     "data-system": {
       "status": "verified",
