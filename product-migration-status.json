@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-presentation-and-branding",
+  "currentNode": "stage-storyboard-original-sources",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -230,12 +230,12 @@
       "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-presentation-and-branding": {
-      "status": "working",
-      "note": "D31 implementation in progress; existing branding coverage retained."
+      "status": "partial",
+      "note": "Development plan, versioned branding, Layout decoded and handoff verified; fresh Remotion render interrupted, retained synthetic Graphics fixture used. Native assembly/master acceptance pending."
     },
     "stage-storyboard-original-sources": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Caption Intake and original source continuity in progress."
     },
     "stage-storyboard-ai-storyboard-draft": {
       "status": "verified",
