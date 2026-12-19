@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-sound-design-sound-timeline-and-review",
+  "currentNode": "stage-final-assembly",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -98,8 +98,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-final-assembly": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "D15 exact D13/D14/D20 continuity in progress; existing assembly evidence retained."
     },
     "stage-storyboard-reviewed-storyboard": {
       "status": "verified",
@@ -114,8 +114,8 @@
       "note": "Scoped D13 Development: exact D21 lock continuity, D20 WAV, proxy recovery and stale composition invalidation, existing D25 handoff retained. Native placement pending."
     },
     "stage-sound-design-sound-timeline-and-review": {
-      "status": "working",
-      "note": "D14 exact reviewed picture continuity in progress; existing V4 evidence retained."
+      "status": "verified",
+      "note": "Scoped D14 Development: exact D13 picture, D20 dialogue, D21 receipt, independent full mix approval and recovery. 30fps/48kHz, 120s previews; native transfer pending."
     },
     "stage-delivery-master-and-qa": {
       "status": "verified",
