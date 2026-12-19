@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-visual-edit-treatments-and-previews",
+  "currentNode": "stage-sound-design-sound-timeline-and-review",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -110,12 +110,12 @@
       "note": "Scoped D20 Development verification: exact D19 version, edited WAV digest, source/record cues, seven operations, review and recovery. English PCM input; word alignment and native correspondence pending."
     },
     "stage-visual-edit-treatments-and-previews": {
-      "status": "working",
-      "note": "Existing contextual compositor and D25 handoff verified; D21 continuity and proxy preparation in progress."
+      "status": "verified",
+      "note": "Scoped D13 Development: exact D21 lock continuity, D20 WAV, proxy recovery and stale composition invalidation, existing D25 handoff retained. Native placement pending."
     },
     "stage-sound-design-sound-timeline-and-review": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "D14 exact reviewed picture continuity in progress; existing V4 evidence retained."
     },
     "stage-delivery-master-and-qa": {
       "status": "verified",
