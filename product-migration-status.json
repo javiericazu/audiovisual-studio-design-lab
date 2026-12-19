@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-multicam-editor",
+  "currentNode": "data-agents",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -302,8 +302,8 @@
       "note": "Scoped Development verification: shared scene/shot editor, exact Hook/D17/D24 receipts, versioned references, 18 MCP operations, review and recovery. Execution and native placement pending."
     },
     "tool-multicam-editor": {
-      "status": "working",
-      "note": "Independent camera/audio inputs and participant framing in progress."
+      "status": "verified",
+      "note": "Scoped Development: standalone two/three participants, independent cameras/dialogue, framing, alternatives, preview and recovery. 30s stereo preview; native Resolve, Dialogue Leveler, Screen Share and 01_INTERVIEW OK separate."
     },
     "tool-generate-b-roll": {
       "status": "verified",
@@ -374,8 +374,8 @@
       "note": "Scoped Development: six typed operations across 16 engines/services, installed versions, availability and authority distinct. FFmpeg/FFprobe observed; Whisper models simulated, provider/native checks pending."
     },
     "data-agents": {
-      "status": "production",
-      "note": "Agent Control active and verified in delivered scope; broader capability coverage remains separate."
+      "status": "working",
+      "note": "Agent identity, observed state and authorization receipts in progress."
     },
     "data-system": {
       "status": "verified",
