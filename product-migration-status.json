@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-hook-studio",
+  "currentNode": "stage-visual-edit-treatments-and-previews",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -110,8 +110,8 @@
       "note": "Scoped D20 Development verification: exact D19 version, edited WAV digest, source/record cues, seven operations, review and recovery. English PCM input; word alignment and native correspondence pending."
     },
     "stage-visual-edit-treatments-and-previews": {
-      "status": "verified",
-      "note": "Scoped D13 Development: exact D21 lock continuity, D20 WAV, proxy recovery and stale composition invalidation, existing D25 handoff retained. Native placement pending."
+      "status": "working",
+      "note": "Existing D13 coverage retained; Summary Hook contextual treatment integration in progress."
     },
     "stage-sound-design-sound-timeline-and-review": {
       "status": "verified",
@@ -402,8 +402,8 @@
       "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "stage-hook-studio": {
-      "status": "working",
-      "note": "Existing local Hook coverage retained; Summary Hook subtitles and Visual Edit handoff in progress."
+      "status": "verified",
+      "note": "Scoped Development: Summary Hook selected alternative, independent EN/ES review, SRT/VTT, exact preview and protected audio handoff to D13. Native application pending."
     },
     "stage-visual-concept": {
       "status": "verified",
