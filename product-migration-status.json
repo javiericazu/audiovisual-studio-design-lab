@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-visual-edit-treatments-and-previews",
+  "currentNode": "tool-sound-design",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -110,8 +110,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-visual-edit-treatments-and-previews": {
-      "status": "working",
-      "note": "Existing verified contextual compositor retained; independent D25 result handoff in progress."
+      "status": "verified",
+      "note": "Scoped Development verification: independent D25 selected result to D13 contextual draft, exact reviewed stream/interval, rights, protected Master Audio, recovery. Equal duration 30fps; native placement and IN/OUT acceptance pending."
     },
     "stage-sound-design-sound-timeline-and-review": {
       "status": "verified",
@@ -314,8 +314,8 @@
       "note": "Scoped Development verification: protected Master Audio, pinned musical/lyric plans, exact clock, Lyric/Thematic previews and recovery. Hybrid-specific verification, sung alignment, native placement and master acceptance pending."
     },
     "tool-sound-design": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Standalone D14 implementation in progress; existing V4 and contextual coverage retained."
     },
     "tool-music-analyzer": {
       "status": "verified",
