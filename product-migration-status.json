@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-music-visual-composer",
+  "currentNode": "tool-music-analyzer",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -310,16 +310,16 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-music-visual-composer": {
-      "status": "working",
-      "note": "V1 implementation in progress; prior partial workflow coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: protected Master Audio, pinned musical/lyric plans, exact clock, Lyric/Thematic previews and recovery. Hybrid-specific verification, sung alignment, native placement and master acceptance pending."
     },
     "tool-sound-design": {
       "status": "partial",
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-music-analyzer": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Standalone implementation in progress; existing D26 coverage retained."
     },
     "tool-audio-separation": {
       "status": "partial",
