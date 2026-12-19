@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-visual-storyboard",
+  "currentNode": "tool-generate-b-roll",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -298,16 +298,16 @@
       "note": "Scoped Development verification: 20 shared operations, exact source frame/sample boundaries, versioned alternatives, review and recovery. Native timeline and master equivalence pending."
     },
     "tool-visual-storyboard": {
-      "status": "working",
-      "note": "Shared implementation in progress; existing D17/D24 coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: shared scene/shot editor, exact Hook/D17/D24 receipts, versioned references, 18 MCP operations, review and recovery. Execution and native placement pending."
     },
     "tool-multicam-editor": {
       "status": "partial",
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-generate-b-roll": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Independent D25 implementation in progress; existing recipe coverage retained."
     },
     "tool-music-visual-composer": {
       "status": "verified",
