@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-script-and-narrative",
+  "currentNode": "tool-content-research",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -290,8 +290,8 @@
       "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "tool-script-and-narrative": {
-      "status": "working",
-      "note": "Standalone implementation in progress; existing D23 coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: standalone scripts, versioned drafts, pinned extracts, review and selection, 15 typed operations. D16/D17 textual proposal only; timed editing and voice attribution pending."
     },
     "tool-cut-editor": {
       "status": "partial",
@@ -438,8 +438,8 @@
       "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "tool-content-research": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "working",
+      "note": "Standalone implementation in progress."
     },
     "tool-hook-studio": {
       "status": "unassessed",
