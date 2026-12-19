@@ -91,7 +91,7 @@
     },
     "stage-summary-storyboard": {
       "status": "working",
-      "note": "Video Summary selected master and subtitle clock continuity in progress."
+      "note": "Derived master source and subtitle clock verified in Development; D17/D18 selected cut preflight integration in progress."
     },
     "stage-storyboard": {
       "status": "verified",
