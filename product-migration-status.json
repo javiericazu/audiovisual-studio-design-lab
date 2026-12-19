@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-music-analyzer",
+  "currentNode": "tool-script-and-narrative",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -290,8 +290,8 @@
       "note": "Scoped Development planning, pinned workflow and entry coverage; specialized engines and native acceptance separate."
     },
     "tool-script-and-narrative": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Standalone implementation in progress; existing D23 coverage retained."
     },
     "tool-cut-editor": {
       "status": "partial",
@@ -318,8 +318,8 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-music-analyzer": {
-      "status": "working",
-      "note": "Standalone implementation in progress; existing D26 coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: versioned structure, exact stream and sample clock, provenance, review and recovery. Automatic beat/tempo/key detection, sung alignment and historical Fit Section pending."
     },
     "tool-audio-separation": {
       "status": "partial",
