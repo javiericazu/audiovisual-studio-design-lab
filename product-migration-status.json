@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-summary-storyboard",
+  "currentNode": "stage-hook-studio",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -90,8 +90,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-summary-storyboard": {
-      "status": "working",
-      "note": "Derived master source and D18 preflight with exact projected EN/ES cues verified in Development; local preview and Hook handoff in progress."
+      "status": "verified",
+      "note": "Scoped Development: derived source, D18 preflight, decoded local preview, EN/ES SRT/VTT and Hook handoff verified. Native correspondence and acceptance pending."
     },
     "stage-storyboard": {
       "status": "verified",
@@ -402,8 +402,8 @@
       "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "stage-hook-studio": {
-      "status": "verified",
-      "note": "Scoped local Development hook alternatives and review verified; native review pending."
+      "status": "working",
+      "note": "Existing local Hook coverage retained; Summary Hook subtitles and Visual Edit handoff in progress."
     },
     "stage-visual-concept": {
       "status": "verified",
