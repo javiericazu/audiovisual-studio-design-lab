@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-storyboard-rough-cut-resolve-review",
+  "currentNode": "stage-storyboard-reviewed-storyboard",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -102,8 +102,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-storyboard-reviewed-storyboard": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "D19 registered montage and authorized read fingerprint implementation in progress."
     },
     "stage-storyboard-reviewed-transcript": {
       "status": "verified",
@@ -242,8 +242,8 @@
       "note": "Scoped D17 Development verification: versioned Full Cards from pinned D22 candidates, exact source intervals, seven shared operations, handoff and recovery."
     },
     "stage-storyboard-rough-cut-resolve-review": {
-      "status": "working",
-      "note": "D18 local audiovisual preflight in progress; native Resolve review remains pending."
+      "status": "partial",
+      "note": "D18 local preflight verified: exact decoded frames/samples, explicit gaps, destination collision checks, seven operations. Native review, destination permissions, Shot/Record Time pending."
     },
     "stage-storyboard-editorial-lock": {
       "status": "verified",
