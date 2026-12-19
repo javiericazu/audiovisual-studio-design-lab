@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-image-sequence-composer",
+  "currentNode": "tool-music-visual-composer",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -310,8 +310,8 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-music-visual-composer": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "V1 implementation in progress; prior partial workflow coverage retained."
     },
     "tool-sound-design": {
       "status": "partial",
@@ -454,8 +454,8 @@
       "note": "Development: explicit subject marks, fixed/variable preview; automatic detection and native placement pending."
     },
     "tool-image-sequence-composer": {
-      "status": "working",
-      "note": "Implementation in progress."
+      "status": "verified",
+      "note": "Scoped Development verification: versioned images, exact intervals, cuts, gaps, fades, text, decoration and recovery. Animation, synced lyrics, individual frames and native placement pending."
     },
     "tool-audio-visualizer": {
       "status": "verified",
