@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-audio-separation",
+  "currentNode": "tool-image-sequence-composer",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -322,8 +322,8 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-audio-separation": {
-      "status": "working",
-      "note": "Current implementation in progress; no new acceptance yet."
+      "status": "partial",
+      "note": "Development verified: exact sample interval, A/B, output digest, review and recovery. Simulated provider only; real separation, music stems and native placement pending."
     },
     "tool-subtitles": {
       "status": "partial",
@@ -454,8 +454,8 @@
       "note": "Development: explicit subject marks, fixed/variable preview; automatic detection and native placement pending."
     },
     "tool-image-sequence-composer": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "working",
+      "note": "Implementation in progress."
     },
     "tool-audio-visualizer": {
       "status": "verified",
