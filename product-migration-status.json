@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-storyboard-reviewed-storyboard",
+  "currentNode": "stage-storyboard-reviewed-transcript",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -102,12 +102,12 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-storyboard-reviewed-storyboard": {
-      "status": "working",
-      "note": "D19 registered montage and authorized read fingerprint implementation in progress."
+      "status": "verified",
+      "note": "Scoped D19 Development verification: eight shared operations, registered montage, retained fingerprint, explicit audiovisual attestation, review/selection/recovery. Live Resolve read, native A/V link and multitrack reconstruction pending."
     },
     "stage-storyboard-reviewed-transcript": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "D20 exact Reviewed version and edited audio implementation in progress."
     },
     "stage-visual-edit-treatments-and-previews": {
       "status": "verified",
