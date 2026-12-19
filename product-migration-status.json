@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-sound-design",
+  "currentNode": "tool-subtitles",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -314,8 +314,8 @@
       "note": "Scoped Development verification: protected Master Audio, pinned musical/lyric plans, exact clock, Lyric/Thematic previews and recovery. Hybrid-specific verification, sung alignment, native placement and master acceptance pending."
     },
     "tool-sound-design": {
-      "status": "working",
-      "note": "Standalone D14 implementation in progress; existing V4 and contextual coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: standalone D14, shared V4 timeline/library/skills, protected PCM, independent mix receipts and recovery. Native transfer and master acceptance pending."
     },
     "tool-music-analyzer": {
       "status": "verified",
@@ -326,8 +326,8 @@
       "note": "Development verified: exact sample interval, A/B, output digest, review and recovery. Simulated provider only; real separation, music stems and native placement pending."
     },
     "tool-subtitles": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Standalone D30 implementation in progress; existing EN/ES delivery coverage retained."
     },
     "tool-delivery-manager": {
       "status": "verified",
