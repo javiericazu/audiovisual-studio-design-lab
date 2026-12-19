@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-delivery-subtitles-en-es",
+  "currentNode": "overview-new-video",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -54,8 +54,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "overview-new-video": {
-      "status": "verified",
-      "note": "Scoped Development verification: derived pieces from exact historical revision, independent master/EN/ES references, revalidation and recovery; original approvals remain with source."
+      "status": "working",
+      "note": "Summary master derived piece continuity in progress; existing editorial derivation evidence retained."
     },
     "overview-shared": {
       "status": "verified",
@@ -122,8 +122,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-delivery-subtitles-en-es": {
-      "status": "working",
-      "note": "Summary D30/D07 package continuity in progress; existing editorial evidence retained."
+      "status": "verified",
+      "note": "Scoped Summary D30/D07 Development: exact accepted synthetic master, four EN/ES SRT/VTT references, versioned destination packages and D09 recovery. Actual delivery and native correspondence pending."
     },
     "stage-delivery-destinations-and-receipts": {
       "status": "verified",
