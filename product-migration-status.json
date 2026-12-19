@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-subtitles",
+  "currentNode": "stage-presentation-and-branding",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -230,8 +230,8 @@
       "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-presentation-and-branding": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "D31 implementation in progress; existing branding coverage retained."
     },
     "stage-storyboard-original-sources": {
       "status": "partial",
@@ -326,8 +326,8 @@
       "note": "Development verified: exact sample interval, A/B, output digest, review and recovery. Simulated provider only; real separation, music stems and native placement pending."
     },
     "tool-subtitles": {
-      "status": "working",
-      "note": "Standalone D30 implementation in progress; existing EN/ES delivery coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: standalone EN/ES versions, source/master binding, independent timing/text provenance, review/recovery and D07 local package. Human synchronization/language review and provider execution pending."
     },
     "tool-delivery-manager": {
       "status": "verified",
