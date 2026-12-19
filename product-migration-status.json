@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "data-integrations",
+  "currentNode": "data-system",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -366,8 +366,8 @@
       "note": "Scoped Development: shared journal, ownership, cancellation request vs confirmed terminal state, persistent receipts and recovery for transfers and compatible Whisper/FFmpeg jobs. Generation/Codex retain separate controls."
     },
     "data-integrations": {
-      "status": "working",
-      "note": "Exact account identity, consent, renewal and authorized roots in progress."
+      "status": "verified",
+      "note": "Scoped Development: exact account identity, consent receipts, root review and renewal with scope reduction; simulated Google. Real Google/cloud writes and Dropbox approval pending."
     },
     "data-engines": {
       "status": "verified",
@@ -378,8 +378,8 @@
       "note": "Agent Control active and verified in delivered scope; broader capability coverage remains separate."
     },
     "data-system": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Backup coverage, integrity and disposable restoration in progress."
     },
     "storage-locations": {
       "status": "verified",
