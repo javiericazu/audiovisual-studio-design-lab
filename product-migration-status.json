@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "overview-deliveries",
+  "currentNode": "overview-new-video",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -54,16 +54,16 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "overview-new-video": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "Derived piece from exact source revision in progress; existing creation coverage retained."
     },
     "overview-shared": {
       "status": "verified",
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "overview-deliveries": {
-      "status": "working",
-      "note": "D09 exact delivery status and pinned revision resume in progress."
+      "status": "verified",
+      "note": "Scoped D09 Development: exact package status, recipient and receipt distinctions, Continue recovery and historical read-only stale state. Actual delivery pending."
     },
     "project-start": {
       "status": "verified",
