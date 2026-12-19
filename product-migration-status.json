@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "data-engines",
+  "currentNode": "data-integrations",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -366,12 +366,12 @@
       "note": "Scoped Development: shared journal, ownership, cancellation request vs confirmed terminal state, persistent receipts and recovery for transfers and compatible Whisper/FFmpeg jobs. Generation/Codex retain separate controls."
     },
     "data-integrations": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Exact account identity, consent, renewal and authorized roots in progress."
     },
     "data-engines": {
-      "status": "working",
-      "note": "Installed versions, effective authorization and compatible engine operations in progress."
+      "status": "verified",
+      "note": "Scoped Development: six typed operations across 16 engines/services, installed versions, availability and authority distinct. FFmpeg/FFprobe observed; Whisper models simulated, provider/native checks pending."
     },
     "data-agents": {
       "status": "production",
