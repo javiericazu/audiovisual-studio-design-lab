@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "data-system",
+  "currentNode": "tool-multicam-editor",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -302,8 +302,8 @@
       "note": "Scoped Development verification: shared scene/shot editor, exact Hook/D17/D24 receipts, versioned references, 18 MCP operations, review and recovery. Execution and native placement pending."
     },
     "tool-multicam-editor": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Independent camera/audio inputs and participant framing in progress."
     },
     "tool-generate-b-roll": {
       "status": "verified",
@@ -378,8 +378,8 @@
       "note": "Agent Control active and verified in delivered scope; broader capability coverage remains separate."
     },
     "data-system": {
-      "status": "working",
-      "note": "Backup coverage, integrity and disposable restoration in progress."
+      "status": "verified",
+      "note": "Scoped Development: SQLite/managed-file checkpoint integrity and isolated restore, exact bytes and inactive restored permissions. External originals/cloud/credentials/native recovery separate."
     },
     "storage-locations": {
       "status": "verified",
