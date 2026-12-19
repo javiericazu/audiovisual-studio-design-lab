@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "storage-locations",
+  "currentNode": "data-jobs",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -362,8 +362,8 @@
       "note": "Scoped Development verification of registered library records and contextual references; editable presets, living collections and physical consolidation remain separate."
     },
     "data-jobs": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Shared job journal terminal states, ownership and cancellation in progress."
     },
     "data-integrations": {
       "status": "partial",
@@ -382,8 +382,8 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "storage-locations": {
-      "status": "working",
-      "note": "Canonical location identity and effective authorization in progress."
+      "status": "verified",
+      "note": "Scoped Development: local folder/volume identity, effective authorization, revocation and read-only recovery. Drive simulated; native Trash and cross-volume move pending."
     },
     "resource-selector": {
       "status": "verified",
