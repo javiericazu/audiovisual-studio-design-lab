@@ -91,7 +91,7 @@
     },
     "stage-summary-storyboard": {
       "status": "working",
-      "note": "Derived master source and subtitle clock verified in Development; D17/D18 selected cut preflight integration in progress."
+      "note": "Derived master source and D18 preflight with exact projected EN/ES cues verified in Development; local preview and Hook handoff in progress."
     },
     "stage-storyboard": {
       "status": "verified",
