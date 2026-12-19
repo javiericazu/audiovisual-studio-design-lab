@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-generate-b-roll",
+  "currentNode": "stage-visual-edit-treatments-and-previews",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -110,8 +110,8 @@
       "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
     },
     "stage-visual-edit-treatments-and-previews": {
-      "status": "verified",
-      "note": "Scoped Development verification reported; full lifecycle and Production acceptance remain separate."
+      "status": "working",
+      "note": "Existing verified contextual compositor retained; independent D25 result handoff in progress."
     },
     "stage-sound-design-sound-timeline-and-review": {
       "status": "verified",
@@ -306,8 +306,8 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "tool-generate-b-roll": {
-      "status": "working",
-      "note": "Independent D25 implementation in progress; existing recipe coverage retained."
+      "status": "verified",
+      "note": "Scoped Development verification: 18 MCP operations, independent/versioned recipes, IN/OUT references, source intervals, review and recovery. Provider execution, visual join acceptance and native placement pending."
     },
     "tool-music-visual-composer": {
       "status": "verified",
