@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "tool-hook-studio",
+  "currentNode": "tool-visual-storyboard",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -298,8 +298,8 @@
       "note": "Scoped Development verification: 20 shared operations, exact source frame/sample boundaries, versioned alternatives, review and recovery. Native timeline and master equivalence pending."
     },
     "tool-visual-storyboard": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Shared implementation in progress; existing D17/D24 coverage retained."
     },
     "tool-multicam-editor": {
       "status": "partial",
@@ -402,8 +402,8 @@
       "note": "Scoped Development browser/MCP acceptance of Guide navigation or versioned format/workflow persistence; managed acceptance pending."
     },
     "stage-hook-studio": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "verified",
+      "note": "Scoped local Development hook alternatives and review verified; native review pending."
     },
     "stage-visual-concept": {
       "status": "verified",
@@ -418,8 +418,8 @@
       "note": "Scoped Development verification reported in cumulative migration; not full feature or Production acceptance."
     },
     "stage-hook-studio-hook-alternatives-and-resolve-review": {
-      "status": "unassessed",
-      "note": "Exact implementation coverage not yet assessed."
+      "status": "partial",
+      "note": "Local alternatives and review verified; native Resolve review pending."
     },
     "format-music-cinematic": {
       "status": "verified",
@@ -442,8 +442,8 @@
       "note": "Scoped Development verification: 15 shared operations, versioned research packages, pinned extracts, provenance, review and recovery. External search, OCR and timed cuts outside scope."
     },
     "tool-hook-studio": {
-      "status": "working",
-      "note": "Implementation in progress."
+      "status": "verified",
+      "note": "Scoped Development verification: 15 shared operations, three independent alternatives, exact cuts and citations, review/selection/recovery. Native review and final placement pending."
     },
     "tool-aspect-ratio-adapter": {
       "status": "verified",
