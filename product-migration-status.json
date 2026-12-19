@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "resource-selector",
+  "currentNode": "storage-locations",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -382,12 +382,12 @@
       "note": "Baseline implementation evidence reported; exact full scope not yet verified."
     },
     "storage-locations": {
-      "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified."
+      "status": "working",
+      "note": "Canonical location identity and effective authorization in progress."
     },
     "resource-selector": {
-      "status": "working",
-      "note": "Shared authorized selection and relink across resource families in progress."
+      "status": "verified",
+      "note": "Scoped Development: authorized local references, exact SHA-256, revisioned reversible relink, pinned transfers and recovery. Provider relink and reassignment of pinned project/tool references pending."
     },
     "persistent-refs": {
       "status": "verified",
