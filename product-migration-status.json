@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-19",
   "architectureVersion": "1.49",
-  "currentNode": "stage-visual-edit-treatments-and-previews",
+  "currentNode": "stage-sound-design-sound-timeline-and-review",
   "defaultStatus": "unassessed",
   "nodes": {
     "data": {
@@ -110,12 +110,12 @@
       "note": "Scoped D20 Development verification: exact D19 version, edited WAV digest, source/record cues, seven operations, review and recovery. English PCM input; word alignment and native correspondence pending."
     },
     "stage-visual-edit-treatments-and-previews": {
-      "status": "working",
-      "note": "Existing D13 coverage retained; Summary Hook contextual treatment integration in progress."
+      "status": "verified",
+      "note": "Scoped D13 Development: Summary Hook local B-roll treatment, exact decoded protected audio and unchanged EN/ES cues, review/recovery; 30fps, native application pending. Earlier coverage retained."
     },
     "stage-sound-design-sound-timeline-and-review": {
-      "status": "verified",
-      "note": "Scoped D14 Development: exact D13 picture, D20 dialogue, D21 receipt, independent full mix approval and recovery. 30fps/48kHz, 120s previews; native transfer pending."
+      "status": "working",
+      "note": "Summary D13 to D14 selected treatment continuity in progress; existing V4 evidence retained."
     },
     "stage-delivery-master-and-qa": {
       "status": "verified",
