@@ -258,8 +258,8 @@
       "note": "Scoped browser/MCP and adapter fixture verification of exact revision entry, source roles and framing. Native Resolve acceptance pending."
     },
     "stage-multicam-edit-01-interview-ok": {
-      "status": "partial",
-      "note": "22 Dec PM6: actual 383 browser review on candidate 382 VERIFIED_TECHNICAL for saved preview identity and technical checks; no native receipt or Fairlight observation. Baseline implementation evidence reported; exact full scope not yet verified. 22 Dec: Split 3 contextual preview and synthetic real Chrome playback/frames verified; native Fairlight/Resolve acceptance with representative interview remains pending. PM6 375/383: in-flight readback cannot update a superseded piece revision; integrated regression passed. Objective native readback and authorized audiovisual decision on the exact QA interview remain pending."
+      "status": "verified",
+      "note": "PM6 403: scoped synthetic Development acceptance recorded on exact 394, real Resolve 21.2.2.9 readback (402), 15 items at 30 fps [0,120), human playback and explicit ACCEPT revision 1, decision 49d5b9bd964ef1fe1ec32c43761b3bdd7ea08195a5301e59f144b9b799256733, observation f58ece62d96ad3e0bd3673d9b0d8a784655fc66165ce8ed44947b26354aafb7d. No real interview dialogue quality or Production acceptance. Prior notes historical. 22 Dec PM6: actual 383 browser review on candidate 382 VERIFIED_TECHNICAL for saved preview identity and technical checks; no native receipt or Fairlight observation. Baseline implementation evidence reported; exact full scope not yet verified. 22 Dec: Split 3 contextual preview and synthetic real Chrome playback/frames verified; native Fairlight/Resolve acceptance with representative interview remains pending. PM6 375/383: in-flight readback cannot update a superseded piece revision; integrated regression passed. Objective native readback and authorized audiovisual decision on the exact QA interview remain pending."
     },
     "format-multicam": {
       "status": "verified",
