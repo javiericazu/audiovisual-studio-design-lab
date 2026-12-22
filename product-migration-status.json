@@ -7,11 +7,11 @@
   "nodes": {
     "data": {
       "status": "partial",
-      "note": "Six Data areas Chrome/MCP smoke verified in cumulative candidate; D07 v0.5 review and native/provider acceptance pending; v0.4 Production retained. 22 Dec: retained directory restoration after timestamp drift verified in fixtures; native two-volume test still pending. Complete Development verification before Production promotion. 368: actual macOS Chrome and direct/cached HTTP MCP confirmed six-area navigation, exact synthetic job receipt, scope isolation and return. Motor acceptance and the File Manager native tree test remain separate."
+      "note": "Six Data areas Chrome/MCP smoke verified in cumulative candidate; D07 v0.5 review and native/provider acceptance pending; v0.4 Production retained. 22 Dec: retained directory restoration after timestamp drift verified in fixtures; native two-volume test still pending. Complete Development verification before Production promotion. 368: actual macOS Chrome and direct/cached HTTP MCP confirmed six-area navigation, exact synthetic job receipt, scope isolation and return. Motor acceptance and the File Manager native tree test remain separate. PM6 375–388: the cumulative Development regression passed 31/31 (383) and the frontend built successfully. Eight-view synthetic browser kit is sealed, not executed on the current candidate; native File Manager and provider/motor evidence remain separate."
     },
     "data-files": {
       "status": "partial",
-      "note": "Active Production scope; trash/restore and cross-volume recovery tests pending. 22 Dec: directory restoration identity/content contract implemented and fixture-tested; two real macOS volumes and actual cross-volume trash/restore acceptance pending."
+      "note": "Active Production scope; trash/restore and cross-volume recovery tests pending. 22 Dec: directory restoration identity/content contract implemented and fixture-tested; two real macOS volumes and actual cross-volume trash/restore acceptance pending. PM6 376/383: stale move/replace reference identities now reject even at the same warning count; focused tests and cumulative regression passed. The two-volume macOS APFS pilot remains pending; no new native acceptance."
     },
     "home": {
       "status": "verified",
@@ -231,7 +231,7 @@
     },
     "stage-presentation-and-branding": {
       "status": "partial",
-      "note": "Fresh Remotion H264 48f/24fps verified, D31 recovery and Layout evidence retained; human creative review, native materialization and master correspondence pending. 22 Dec: contextual graphics/block comparison implemented and UI/MCP checked on synthetic data; native materialization, master correspondence and representative review pending."
+      "note": "Fresh Remotion H264 48f/24fps verified, D31 recovery and Layout evidence retained; human creative review, native materialization and master correspondence pending. 22 Dec: contextual graphics/block comparison implemented and UI/MCP checked on synthetic data; native materialization, master correspondence and representative review pending. PM6 381–383: stale Graphics/collection rights and selection/role context guarded; integrated regression passed. 388 adds exact Final Assembly correspondence for supported external V1/A1 sequences, fixture-verified; overlays and other unsupported geometries remain unverified. Native QA and creative/master decisions remain separate."
     },
     "stage-storyboard-original-sources": {
       "status": "verified",
@@ -243,11 +243,11 @@
     },
     "stage-storyboard-rough-cut-resolve-review": {
       "status": "partial",
-      "note": "D18 local preflight verified: exact decoded frames/samples, explicit gaps, destination collision checks, seven operations. Native review, destination permissions, Shot/Record Time pending. 22 Dec: registered montage comparison (clips, tracks, source/record) implemented and UI/MCP checked on synthetic data; real native review remains pending."
+      "note": "D18 local preflight verified: exact decoded frames/samples, explicit gaps, destination collision checks, seven operations. Native review, destination permissions, Shot/Record Time pending. 22 Dec: registered montage comparison (clips, tracks, source/record) implemented and UI/MCP checked on synthetic data; real native review remains pending. PM6 379/383: in-flight review rejects a superseded piece or archived project; history and idempotent recovery preserved in fixtures. Exact native QA readback and audiovisual review still pending."
     },
     "stage-storyboard-editorial-lock": {
       "status": "partial",
-      "note": "D21 local integration verified: exact D19/D20, WAV digest, report recovery, synthetic approval blocked. Native comparison, reconciliation and approval pending authorized evidence. 22 Dec: report pagination and UI/MCP review verified with synthetic NO_RECORDED_LOCK reports; actual native comparison and authorized decision path remain pending."
+      "note": "D21 local integration verified: exact D19/D20, WAV digest, report recovery, synthetic approval blocked. Native comparison, reconciliation and approval pending authorized evidence. 22 Dec: report pagination and UI/MCP review verified with synthetic NO_RECORDED_LOCK reports; actual native comparison and authorized decision path remain pending. PM6 380/383: D18/D20 evidence revalidated at the write boundary; stale compare, approval and reconciliation rejected in fixtures. Native QA comparison and authorized decision still pending."
     },
     "stage-multicam-edit-source-roles-and-synchronization": {
       "status": "verified",
@@ -259,7 +259,7 @@
     },
     "stage-multicam-edit-01-interview-ok": {
       "status": "partial",
-      "note": "Baseline implementation evidence reported; exact full scope not yet verified. 22 Dec: Split 3 contextual preview and synthetic real Chrome playback/frames verified; native Fairlight/Resolve acceptance with representative interview remains pending."
+      "note": "Baseline implementation evidence reported; exact full scope not yet verified. 22 Dec: Split 3 contextual preview and synthetic real Chrome playback/frames verified; native Fairlight/Resolve acceptance with representative interview remains pending. PM6 375/383: in-flight readback cannot update a superseded piece revision; integrated regression passed. Objective native readback and authorized audiovisual decision on the exact QA interview remain pending."
     },
     "format-multicam": {
       "status": "verified",
@@ -323,7 +323,7 @@
     },
     "tool-audio-separation": {
       "status": "partial",
-      "note": "Development verified: exact sample interval, A/B, output digest, review and recovery. Simulated provider only; real separation, music stems and native placement pending. 22 Dec: exact WAV alignment and A/B offset checks verified with synthetic media, UI/MCP review checked; real provider separation, stems, native placement and listening remain pending. 367–368: original WAV job/digest/clock retained in new A/B review evidence; stale source rejected; actual Mac Chrome and HTTP MCP verified both WAV identities and legacy/current history. No listening, real provider or native acceptance claimed."
+      "note": "Development verified: exact sample interval, A/B, output digest, review and recovery. Simulated provider only; real separation, music stems and native placement pending. 22 Dec: exact WAV alignment and A/B offset checks verified with synthetic media, UI/MCP review checked; real provider separation, stems, native placement and listening remain pending. 367–368: original WAV job/digest/clock retained in new A/B review evidence; stale source rejected; actual Mac Chrome and HTTP MCP verified both WAV identities and legacy/current history. No listening, real provider or native acceptance claimed. PM6 377: real local FFmpeg synthetic extraction/replacement test confirmed that a changed source creates a new plan and cannot inherit an old A/B approval. No code change required. Auditory quality, real engine and native placement gates remain pending."
     },
     "tool-subtitles": {
       "status": "verified",
@@ -419,7 +419,7 @@
     },
     "stage-hook-studio-hook-alternatives-and-resolve-review": {
       "status": "partial",
-      "note": "Local alternatives and review verified; native Resolve review pending. 22 Dec: three alternative intervals and exact planning verified in UI/MCP synthetic review; actual Resolve review remains pending."
+      "note": "Local alternatives and review verified; native Resolve review pending. 22 Dec: three alternative intervals and exact planning verified in UI/MCP synthetic review; actual Resolve review remains pending. PM6 378/383: selection, preview and D11 freshness guards verified. 387 adds exact laboratory/final-copy preflight (rational clock, source/record, framing, tracks and links), tested with fixtures. Editable native materialization and authorized audiovisual review remain pending."
     },
     "format-music-cinematic": {
       "status": "verified",
