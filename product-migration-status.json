@@ -7,7 +7,7 @@
   "nodes": {
     "data": {
       "status": "partial",
-      "note": "Six Data areas Chrome/MCP smoke verified in cumulative candidate; D07 v0.5 review and native/provider acceptance pending; v0.4 Production retained. 22 Dec: retained directory restoration after timestamp drift verified in fixtures; native two-volume test still pending. Complete Development verification before Production promotion."
+      "note": "Six Data areas Chrome/MCP smoke verified in cumulative candidate; D07 v0.5 review and native/provider acceptance pending; v0.4 Production retained. 22 Dec: retained directory restoration after timestamp drift verified in fixtures; native two-volume test still pending. Complete Development verification before Production promotion. 368: actual macOS Chrome and direct/cached HTTP MCP confirmed six-area navigation, exact synthetic job receipt, scope isolation and return. Motor acceptance and the File Manager native tree test remain separate."
     },
     "data-files": {
       "status": "partial",
@@ -323,7 +323,7 @@
     },
     "tool-audio-separation": {
       "status": "partial",
-      "note": "Development verified: exact sample interval, A/B, output digest, review and recovery. Simulated provider only; real separation, music stems and native placement pending. 22 Dec: exact WAV alignment and A/B offset checks verified with synthetic media, UI/MCP review checked; real provider separation, stems, native placement and listening remain pending."
+      "note": "Development verified: exact sample interval, A/B, output digest, review and recovery. Simulated provider only; real separation, music stems and native placement pending. 22 Dec: exact WAV alignment and A/B offset checks verified with synthetic media, UI/MCP review checked; real provider separation, stems, native placement and listening remain pending. 367–368: original WAV job/digest/clock retained in new A/B review evidence; stale source rejected; actual Mac Chrome and HTTP MCP verified both WAV identities and legacy/current history. No listening, real provider or native acceptance claimed."
     },
     "tool-subtitles": {
       "status": "verified",
