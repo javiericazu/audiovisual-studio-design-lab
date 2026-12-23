@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "architectureVersion": "1.49",
   "currentNode": "data",
   "defaultStatus": "unassessed",
@@ -322,8 +322,8 @@
       "note": "Scoped Development verification: versioned structure, exact stream and sample clock, provenance, review and recovery. Automatic beat/tempo/key detection, sung alignment and historical Fit Section pending."
     },
     "tool-audio-separation": {
-      "status": "partial",
-      "note": "22 Dec PM6: actual 383 browser review on candidate 382 VERIFIED_TECHNICAL for two exact WAV identities, 48 kHz mono, 96000 samples and HTTP delivery; no listening or real separation acceptance. Development verified: exact sample interval, A/B, output digest, review and recovery. Simulated provider only; real separation, music stems and native placement pending. 22 Dec: exact WAV alignment and A/B offset checks verified with synthetic media, UI/MCP review checked; real provider separation, stems, native placement and listening remain pending. 367–368: original WAV job/digest/clock retained in new A/B review evidence; stale source rejected; actual Mac Chrome and HTTP MCP verified both WAV identities and legacy/current history. No listening, real provider or native acceptance claimed. PM6 377: real local FFmpeg synthetic extraction/replacement test confirmed that a changed source creates a new plan and cannot inherit an old A/B approval. No code change required. Auditory quality, real engine and native placement gates remain pending."
+      "status": "verified",
+      "note": "23 Dec PM6: Development scoped acceptance of real Resolve Voice Isolation on synthetic speech. Native 320 output retained, 323 technical correlation, 368/383 UI/HTTP and 377 freshness evidence; 415 human A/B APPROVED by Javier, revision 1, exact 384000 samples/channel at 48 kHz, original and isolated SHA verified, audible noise removed, intelligible, no perceptible defects. Receipt backups/pm4-product-407-checkpoint/run-407/resultado-415.json, signature 316b6a85e19e121c725a9ee554df3a2ec59c3a5b7102c172766f5652b983dd72. Selection not recorded; native placement unmapped; human dialogue, other stems/providers and Production not certified. Historical partial evidence superseded within this scope."
     },
     "tool-subtitles": {
       "status": "verified",
